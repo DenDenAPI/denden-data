@@ -24,7 +24,9 @@ affiliations:
 - type: location
   slug: g-2
   status: current
+  revealed_chapter: 302
 residences:
 - type: location
   slug: g-2
   status: current
+  revealed_chapter: 302

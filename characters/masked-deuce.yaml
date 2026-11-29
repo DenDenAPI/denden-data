@@ -13,8 +13,6 @@ first_appearance:
   chapter: 552
   episode: 461
 occupations:
-- name: Journalist
-  status: current
 - name: Pirate
   status: former
   revealed_chapter: 552

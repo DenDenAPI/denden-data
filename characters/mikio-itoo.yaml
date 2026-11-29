@@ -18,6 +18,3 @@ birthday:
   month: 3
   day: 26
   revealed_chapter: 916
-bounties:
-- amount: 1000000
-  status: current

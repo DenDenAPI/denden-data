@@ -13,10 +13,6 @@ first_appearance:
 origin:
   location: calm-belt
   revealed_chapter: 947
-residences:
-- type: location
-  slug: amazon-lily
-  status: current
 birthday:
   month: 2
   day: 29

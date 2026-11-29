@@ -23,10 +23,6 @@ affiliations:
   slug: golden-lion-pirates
   status: current
   revealed_chapter: 565
-residences:
-- type: location
-  slug: merveille
-  status: current
 birthday:
   month: 12
   day: 5

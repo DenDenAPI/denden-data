@@ -29,3 +29,5 @@ affiliations:
 - type: crew
   slug: red-hair-pirates
   status: current
+  kind: alliance
+  revealed_chapter: 1079

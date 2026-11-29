@@ -14,7 +14,8 @@ first_appearance:
   episode: 209
 occupations:
 - name: Pet
-  status: current
+  status: former
+  revealed_chapter: 306
 affiliations:
 - type: crew
   slug: foxy-pirates

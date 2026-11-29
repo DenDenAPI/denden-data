@@ -25,9 +25,6 @@ origin:
   revealed_chapter: 922
 residences:
 - type: location
-  slug: mary-geoise
-  status: current
-- type: location
   slug: sabaody-archipelago
   status: former
   revealed_chapter: 499

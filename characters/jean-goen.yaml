@@ -26,3 +26,5 @@ birthday:
 bounties:
 - amount: 15000000
   status: current
+  minimum: true
+  revealed_chapter: 526

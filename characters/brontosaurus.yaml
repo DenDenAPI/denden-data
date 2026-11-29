@@ -7,7 +7,8 @@ canon: manga
 gender: male
 species:
 - animal
-status: deceased
+status: unknown
+status_revealed_chapter: 115
 first_appearance:
   chapter: 115
 origin:

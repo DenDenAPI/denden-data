@@ -22,10 +22,6 @@ social_ranks:
 - name: World Noble
   status: current
   revealed_chapter: 625
-affiliations:
-- type: organization
-  slug: world-government
-  status: current
 residences:
 - type: location
   slug: mary-geoise
