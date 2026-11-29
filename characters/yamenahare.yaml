@@ -14,7 +14,9 @@ first_appearance:
 occupations:
 - name: Manservant
   status: current
+  revealed_chapter: 469
 residences:
 - type: location
   slug: pucci
   status: current
+  revealed_chapter: 657

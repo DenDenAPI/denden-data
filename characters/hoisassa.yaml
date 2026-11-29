@@ -15,11 +15,12 @@ first_appearance:
 occupations:
 - name: Retainer
   status: former
-  revealed_chapter: 1017
+  revealed_chapter: 1119
 affiliations:
 - type: organization
   slug: kurozumi-family
   status: former
+  revealed_chapter: 942
 residences:
 - type: location
   slug: flower-capital

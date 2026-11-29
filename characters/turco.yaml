@@ -23,13 +23,18 @@ affiliations:
   revealed_chapter: 598
 origin:
   region: East Blue
+  revealed_chapter: 922
 birthday:
   month: 10
   day: 29
+  revealed_chapter: 922
 blood_type: X
+blood_type_revealed_chapter: 922
 ages:
 - years: 45
   period: other
+  revealed_chapter: 922
 heights:
 - cm: 258
   period: other
+  revealed_chapter: 922

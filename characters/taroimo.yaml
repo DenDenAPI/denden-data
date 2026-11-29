@@ -16,8 +16,10 @@ first_appearance:
 occupations:
 - name: Cyborg animal
   status: current
+  revealed_chapter: 523
 - name: Pet
   status: current
+  revealed_chapter: 523
 birthday:
   month: 10
   day: 16

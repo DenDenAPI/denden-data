@@ -28,6 +28,7 @@ residences:
 - type: location
   slug: cactus-island
   status: current
+  revealed_chapter: 107
 birthday:
   month: 12
   day: 11

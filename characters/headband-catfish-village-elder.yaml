@@ -14,8 +14,10 @@ first_appearance:
 occupations:
 - name: Village Chief
   status: current
+  revealed_chapter: 214
 - name: Carpenter
   status: current
+  revealed_chapter: 214
 residences:
 - type: location
   slug: headband-catfish-village

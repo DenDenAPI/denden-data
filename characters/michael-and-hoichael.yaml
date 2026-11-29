@@ -15,10 +15,12 @@ first_appearance:
 occupations:
 - name: Elementary school students
   status: current
+  revealed_chapter: 432
 residences:
 - type: location
   slug: water-7
   status: current
+  revealed_chapter: 432
 birthday:
   month: 7
   day: 18

@@ -12,6 +12,7 @@ first_appearance:
 occupations:
 - name: Figarland Shamrock's sword
   status: current
+  revealed_chapter: 1138
 affiliations:
 - type: organization
   slug: knights-of-god

@@ -16,6 +16,7 @@ occupations:
   revealed_chapter: 930
 - name: Minister of Jam
   status: current
+  revealed_chapter: 930
 affiliations:
 - type: organization
   slug: charlotte-family
@@ -29,6 +30,7 @@ residences:
 - type: location
   slug: jam-island
   status: current
+  revealed_chapter: 930
 ages:
 - years: 32
   period: other

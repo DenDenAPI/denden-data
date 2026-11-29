@@ -15,6 +15,7 @@ first_appearance:
 occupations:
 - name: Salesperson
   status: current
+  revealed_chapter: 97
 affiliations:
 - type: location
   slug: loguetown
@@ -27,6 +28,7 @@ residences:
 - type: location
   slug: loguetown
   status: current
+  revealed_chapter: 97
 birthday:
   month: 9
   day: 23

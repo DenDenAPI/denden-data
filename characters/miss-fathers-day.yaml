@@ -14,9 +14,11 @@ first_appearance:
   episode: 124
 aliases:
 - en: Miss Father's Day
+  revealed_chapter: 205
 occupations:
 - name: Frontier Agent
   status: current
+  revealed_chapter: 205
 - name: Sniper
   status: current
   revealed_chapter: 205

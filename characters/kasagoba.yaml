@@ -27,3 +27,4 @@ residences:
 - type: location
   slug: fish-man-district
   status: former
+  revealed_chapter: 608

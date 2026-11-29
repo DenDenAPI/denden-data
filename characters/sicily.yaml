@@ -14,6 +14,7 @@ first_appearance:
 occupations:
 - name: Rear Admiral
   status: current
+  revealed_chapter: 504
 affiliations:
 - type: organization
   slug: marines

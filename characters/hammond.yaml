@@ -18,6 +18,7 @@ occupations:
   revealed_chapter: 607
 - name: Combatant
   status: current
+  revealed_chapter: 607
 affiliations:
 - type: crew
   slug: new-fish-man-pirates

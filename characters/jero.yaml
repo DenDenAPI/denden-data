@@ -15,10 +15,12 @@ first_appearance:
 occupations:
 - name: Marine Officer
   status: current
+  revealed_chapter: 676
 affiliations:
 - type: organization
   slug: marines
   status: current
+  revealed_chapter: 676
 - type: location
   slug: g-5
   status: current
@@ -27,3 +29,4 @@ residences:
 - type: location
   slug: g-5
   status: current
+  revealed_chapter: 681

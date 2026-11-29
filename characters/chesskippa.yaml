@@ -20,5 +20,7 @@ epithets:
 occupations:
 - name: Pirate
   status: current
+  revealed_chapter: 398
 - name: Captain
   status: current
+  revealed_chapter: 398

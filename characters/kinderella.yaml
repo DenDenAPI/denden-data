@@ -16,11 +16,14 @@ epithets:
 - en: Miss Universe
   ja: ミス・ユニバース
   romaji: Misu Yunibāsu
+  revealed_chapter: 906
 occupations:
 - name: Miss Universe
   status: current
+  revealed_chapter: 906
 - name: Queen of the Evil Black Drum Kingdom
   status: current
+  revealed_chapter: 635
 affiliations:
 - type: location
   slug: evil-black-drum-kingdom

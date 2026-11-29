@@ -15,6 +15,7 @@ first_appearance:
 occupations:
 - name: Queen of the Goa Kingdom
   status: current
+  revealed_chapter: 823
 - name: Princess of the Goa Kingdom
   status: former
 affiliations:
@@ -30,3 +31,4 @@ residences:
 birthday:
   month: 7
   day: 31
+  revealed_chapter: 906

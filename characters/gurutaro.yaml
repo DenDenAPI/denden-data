@@ -15,8 +15,10 @@ first_appearance:
 occupations:
 - name: Samurai
   status: current
+  revealed_chapter: 960
 - name: Retainer
   status: current
+  revealed_chapter: 960
 affiliations:
 - type: organization
   slug: mimawarigumi
@@ -25,6 +27,7 @@ affiliations:
 - type: organization
   slug: kouzuki-family
   status: current
+  revealed_chapter: 1130
 residences:
 - type: location
   slug: wano-country

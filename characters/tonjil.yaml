@@ -14,6 +14,7 @@ first_appearance:
 occupations:
 - name: Nomad
   status: current
+  revealed_chapter: 650
 origin:
   location: long-ring-long-land
   region: Grand Line

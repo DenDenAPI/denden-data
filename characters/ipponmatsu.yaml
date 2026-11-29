@@ -14,6 +14,7 @@ first_appearance:
 occupations:
 - name: Arms Shop Proprietor
   status: current
+  revealed_chapter: 97
 affiliations:
 - type: location
   slug: loguetown

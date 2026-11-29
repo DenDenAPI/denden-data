@@ -25,6 +25,7 @@ residences:
 - type: location
   slug: sabaody-archipelago
   status: current
+  revealed_chapter: 883
 marine_rating:
   stars: 2
   minimum: true

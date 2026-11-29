@@ -15,20 +15,27 @@ first_appearance:
 occupations:
 - name: Queen dowager of the Sorbet Kingdom
   status: current
+  revealed_chapter: 1099
 origin:
   location: sorbet-kingdom
   region: South Blue
+  revealed_chapter: 1130
 residences:
 - type: location
   slug: sorbet-kingdom
   status: current
+  revealed_chapter: 1099
 birthday:
   month: 5
   day: 21
+  revealed_chapter: 1130
 blood_type: XF
+blood_type_revealed_chapter: 1130
 ages:
 - years: 76
   period: other
+  revealed_chapter: 1130
 heights:
 - cm: 73
   period: other
+  revealed_chapter: 1130

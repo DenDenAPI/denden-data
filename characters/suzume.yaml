@@ -16,3 +16,4 @@ residences:
 - type: location
   slug: enies-lobby
   status: current
+  revealed_chapter: 401

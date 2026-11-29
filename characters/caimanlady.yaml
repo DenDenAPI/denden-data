@@ -15,8 +15,10 @@ first_appearance:
 occupations:
 - name: Gifter
   status: current
+  revealed_chapter: 1016
 - name: Mary
   status: current
+  revealed_chapter: 1005
 affiliations:
 - type: crew
   slug: beasts-pirates

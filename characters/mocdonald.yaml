@@ -13,6 +13,7 @@ first_appearance:
 occupations:
 - name: Wild Zombie
   status: current
+  revealed_chapter: 447
 affiliations:
 - type: crew
   slug: thriller-bark-pirates

@@ -23,6 +23,7 @@ occupations:
   revealed_chapter: 860
 - name: Warehouseman
   status: current
+  revealed_chapter: 860
 birthday:
   month: 8
   day: 14

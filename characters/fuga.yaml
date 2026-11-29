@@ -23,6 +23,7 @@ residences:
 - type: location
   slug: onigashima
   status: current
+  revealed_chapter: 991
 birthday:
   month: 2
   day: 5

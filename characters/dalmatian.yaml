@@ -15,10 +15,12 @@ first_appearance:
 occupations:
 - name: Vice Admiral
   status: current
+  revealed_chapter: 657
 affiliations:
 - type: organization
   slug: marines
   status: current
+  revealed_chapter: 553
 birthday:
   month: 11
   day: 1

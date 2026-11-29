@@ -15,7 +15,9 @@ first_appearance:
 occupations:
 - name: Soldier Zombies
   status: current
+  revealed_chapter: 449
 affiliations:
 - type: crew
   slug: thriller-bark-pirates
   status: current
+  revealed_chapter: 449

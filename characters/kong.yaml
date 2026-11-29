@@ -13,14 +13,17 @@ first_appearance:
 occupations:
 - name: Commander-in-Chief
   status: current
+  revealed_chapter: 594
 - name: Fleet Admiral
   status: former
+  revealed_chapter: 565
 - name: Admiral
   status: former
 affiliations:
 - type: organization
   slug: world-government
   status: current
+  revealed_chapter: 594
 - type: organization
   slug: marines
   status: former
@@ -32,3 +35,4 @@ residences:
 birthday:
   month: 5
   day: 9
+  revealed_chapter: 657

@@ -12,9 +12,11 @@ first_appearance:
 occupations:
 - name: Debt Collector
   status: current
+  revealed_chapter: 480
 ages:
 - years: 38
   period: debut
   revealed_chapter: 263
 - years: 40
   period: post_timeskip
+  revealed_chapter: 598

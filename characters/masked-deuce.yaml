@@ -20,8 +20,10 @@ occupations:
   revealed_chapter: 552
 - name: Doctor
   status: former
+  revealed_chapter: 906
 - name: Explorer
   status: former
+  revealed_chapter: 906
 affiliations:
 - type: crew
   slug: spade-pirates
@@ -30,3 +32,4 @@ affiliations:
 - type: crew
   slug: whitebeard-pirates
   status: current
+  revealed_chapter: 906

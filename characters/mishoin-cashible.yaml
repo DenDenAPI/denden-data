@@ -15,6 +15,7 @@ first_appearance:
 occupations:
 - name: Bull Rental Salesman
   status: current
+  revealed_chapter: 324
 residences:
 - type: location
   slug: water-7

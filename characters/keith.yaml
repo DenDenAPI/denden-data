@@ -16,6 +16,7 @@ affiliations:
 - type: location
   slug: mokomo-dukedom
   status: current
+  revealed_chapter: 809
 - type: organization
   slug: guardians
   status: current

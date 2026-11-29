@@ -15,6 +15,7 @@ first_appearance:
 occupations:
 - name: Pet
   status: current
+  revealed_chapter: 598
 affiliations:
 - type: crew
   slug: fake-straw-hat-crew
@@ -22,12 +23,16 @@ affiliations:
   revealed_chapter: 598
 origin:
   region: East Blue
+  revealed_chapter: 922
 birthday:
   month: 4
   day: 10
+  revealed_chapter: 922
 ages:
 - years: 13
   period: other
+  revealed_chapter: 922
 heights:
 - cm: 103
   period: other
+  revealed_chapter: 922

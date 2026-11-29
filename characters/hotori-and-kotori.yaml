@@ -15,6 +15,7 @@ first_appearance:
 occupations:
 - name: Lieutenants of the Divine Soldiers
   status: current
+  revealed_chapter: 261
 origin:
   location: birka
   region: Sky Island

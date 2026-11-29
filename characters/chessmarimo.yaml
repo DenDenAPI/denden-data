@@ -15,6 +15,7 @@ first_appearance:
 occupations:
 - name: Servant of Wapol
   status: current
+  revealed_chapter: 147
 - name: Pirate
   status: current
   revealed_chapter: 147

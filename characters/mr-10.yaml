@@ -13,10 +13,13 @@ first_appearance:
   chapter: 155
 aliases:
 - en: Mr. 10
+  revealed_chapter: 155
 occupations:
 - name: Frontier Agent
   status: current
+  revealed_chapter: 155
 affiliations:
 - type: organization
   slug: baroque-works
   status: former
+  revealed_chapter: 155

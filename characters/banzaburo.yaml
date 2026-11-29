@@ -14,12 +14,15 @@ first_appearance:
 occupations:
 - name: Retainer of the Kouzuki Family
   status: current
+  revealed_chapter: 960
 - name: Food taster
   status: current
+  revealed_chapter: 971
 affiliations:
 - type: organization
   slug: kouzuki-family
   status: current
+  revealed_chapter: 960
 residences:
 - type: location
   slug: wano-country

@@ -18,10 +18,12 @@ occupations:
   revealed_chapter: 930
 - name: Minister of Mix
   status: current
+  revealed_chapter: 930
 affiliations:
 - type: organization
   slug: charlotte-family
   status: current
+  revealed_chapter: 894
 - type: crew
   slug: big-mom-pirates
   status: current
@@ -30,6 +32,8 @@ residences:
 - type: location
   slug: sanshoku-island
   status: current
+  revealed_chapter: 930
 ages:
 - years: 27
   period: other
+  revealed_chapter: 930

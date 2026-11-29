@@ -20,6 +20,7 @@ affiliations:
 - type: organization
   slug: cipher-pol
   status: current
+  revealed_chapter: 371
 origin:
   location: karate-island
   region: South Blue

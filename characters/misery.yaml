@@ -15,8 +15,10 @@ first_appearance:
 occupations:
 - name: Living Weapon
   status: current
+  revealed_chapter: 1040
 - name: Servant
   status: current
+  revealed_chapter: 1040
 affiliations:
 - type: crew
   slug: big-mom-pirates

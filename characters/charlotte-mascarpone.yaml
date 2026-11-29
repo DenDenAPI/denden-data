@@ -18,6 +18,7 @@ occupations:
   revealed_chapter: 930
 - name: Minister of Tableware
   status: current
+  revealed_chapter: 930
 affiliations:
 - type: organization
   slug: charlotte-family
@@ -31,6 +32,7 @@ residences:
 - type: location
   slug: cutlery-island
   status: current
+  revealed_chapter: 930
 birthday:
   month: 2
   day: 27
@@ -38,3 +40,4 @@ birthday:
 ages:
 - years: 20
   period: other
+  revealed_chapter: 930

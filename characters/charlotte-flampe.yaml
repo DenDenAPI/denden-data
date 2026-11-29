@@ -18,8 +18,10 @@ occupations:
   revealed_chapter: 930
 - name: Minister of Honey
   status: current
+  revealed_chapter: 920
 - name: Special Attack Unit Captain
   status: current
+  revealed_chapter: 891
 - name: Katakuri Fan Club President
   status: current
   revealed_chapter: 891
@@ -40,6 +42,7 @@ residences:
 - type: location
   slug: rokumitsu-island
   status: current
+  revealed_chapter: 920
 birthday:
   month: 2
   day: 11

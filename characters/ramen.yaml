@@ -24,3 +24,4 @@ residences:
 - type: location
   slug: kano-country
   status: current
+  revealed_chapter: 908
