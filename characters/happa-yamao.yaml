@@ -15,8 +15,10 @@ first_appearance:
 occupations:
 - name: Carpenter
   status: current
+  revealed_chapter: 771
 - name: Bandit
   status: former
+  revealed_chapter: 771
 residences:
 - type: location
   slug: water-7
@@ -25,3 +27,4 @@ residences:
 - type: location
   slug: pucci
   status: former
+  revealed_chapter: 771

@@ -15,6 +15,7 @@ first_appearance:
 occupations:
 - name: Pirates
   status: current
+  revealed_chapter: 9
 affiliations:
 - type: crew
   slug: buggy-pirates
@@ -23,9 +24,11 @@ affiliations:
 - type: crew
   slug: buggy-and-alvida-alliance
   status: current
+  revealed_chapter: 98
 - type: organization
   slug: buggys-delivery
   status: current
+  revealed_chapter: 803
 origin:
   region: East Blue
   revealed_chapter: 919
@@ -33,6 +36,7 @@ residences:
 - type: location
   slug: karai-bari-island
   status: current
+  revealed_chapter: 803
 birthday:
   month: 2
   day: 25

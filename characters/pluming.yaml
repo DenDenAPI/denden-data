@@ -25,3 +25,4 @@ residences:
 - type: location
   slug: mary-geoise
   status: current
+  revealed_chapter: 1083

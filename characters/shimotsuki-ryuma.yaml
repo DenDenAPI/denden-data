@@ -16,6 +16,7 @@ epithets:
 - en: Legendary Samurai
   ja: 伝説の侍
   romaji: Densetsu no Samurai
+  revealed_chapter: 1023
 - en: Sword God
   ja: 刀神様
   romaji: Tōjin-sama
@@ -23,9 +24,11 @@ epithets:
 - en: Ryuma de King
   ja: リューマ・ド・キング
   romaji: Ryūma do Kingu
+  revealed_chapter: 1023
 occupations:
 - name: Samurai
   status: current
+  revealed_chapter: 1023
 affiliations:
 - type: location
   slug: wano-country
@@ -34,6 +37,7 @@ affiliations:
 - type: organization
   slug: shimotsuki-family
   status: current
+  revealed_chapter: 1023
 origin:
   location: wano-country
   revealed_chapter: 1023

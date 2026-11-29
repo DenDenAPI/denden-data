@@ -12,6 +12,7 @@ first_appearance:
 occupations:
 - name: Ukkari Hot-Springs Resort Transportation
   status: current
+  revealed_chapter: 342
 affiliations:
 - type: location
   slug: ukkari-hot-spring-island

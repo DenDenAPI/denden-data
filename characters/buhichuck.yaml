@@ -15,7 +15,9 @@ first_appearance:
 occupations:
 - name: Surprise Zombie Boss
   status: current
+  revealed_chapter: 447
 affiliations:
 - type: crew
   slug: thriller-bark-pirates
   status: current
+  revealed_chapter: 447

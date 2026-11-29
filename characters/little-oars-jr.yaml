@@ -44,6 +44,8 @@ ages:
 heights:
 - cm: 6000
   period: other
+  revealed_chapter: 926
 bounties:
 - amount: 550000000
   status: current
+  revealed_chapter: 926

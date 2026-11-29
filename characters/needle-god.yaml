@@ -15,3 +15,4 @@ residences:
 - type: location
   slug: land-of-gods
   status: current
+  revealed_chapter: 1129

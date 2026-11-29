@@ -28,3 +28,4 @@ residences:
 - type: location
   slug: cocoyasi-village
   status: current
+  revealed_chapter: 79

@@ -14,12 +14,15 @@ first_appearance:
 occupations:
 - name: Ninja
   status: current
+  revealed_chapter: 955
 - name: Retainer
   status: current
+  revealed_chapter: 1124
 affiliations:
 - type: organization
   slug: kouzuki-family
   status: current
+  revealed_chapter: 955
 residences:
 - type: location
   slug: wano-country

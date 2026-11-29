@@ -14,10 +14,13 @@ first_appearance:
 occupations:
 - name: Judges
   status: current
+  revealed_chapter: 164
 affiliations:
 - type: organization
   slug: marines
   status: current
+  revealed_chapter: 164
 - type: organization
   slug: world-government
   status: current
+  revealed_chapter: 164

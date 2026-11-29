@@ -18,6 +18,7 @@ occupations:
   revealed_chapter: 850
 - name: Explorer
   status: former
+  revealed_chapter: 850
 affiliations:
 - type: crew
   slug: nox-pirates

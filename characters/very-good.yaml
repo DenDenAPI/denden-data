@@ -15,6 +15,7 @@ first_appearance:
 occupations:
 - name: Marine Captain
   status: current
+  revealed_chapter: 450
 affiliations:
 - type: organization
   slug: marines

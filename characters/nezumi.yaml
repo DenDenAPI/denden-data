@@ -18,6 +18,7 @@ occupations:
   revealed_chapter: 69
 - name: Marine Commander
   status: former
+  revealed_chapter: 1186
 affiliations:
 - type: organization
   slug: marines

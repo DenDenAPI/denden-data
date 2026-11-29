@@ -15,6 +15,7 @@ affiliations:
 - type: location
   slug: mokomo-dukedom
   status: current
+  revealed_chapter: 807
 residences:
 - type: location
   slug: zou

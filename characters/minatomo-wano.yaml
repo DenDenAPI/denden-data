@@ -15,7 +15,9 @@ first_appearance:
 occupations:
 - name: Carpenter
   status: current
+  revealed_chapter: 909
 residences:
 - type: location
   slug: wano-country
   status: current
+  revealed_chapter: 909

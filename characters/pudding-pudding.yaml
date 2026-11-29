@@ -32,6 +32,7 @@ residences:
 - type: location
   slug: 77th-branch
   status: current
+  revealed_chapter: 75
 birthday:
   month: 5
   day: 16

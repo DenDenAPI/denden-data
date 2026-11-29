@@ -15,7 +15,9 @@ first_appearance:
 occupations:
 - name: Waitress
   status: current
+  revealed_chapter: 379
 affiliations:
 - type: organization
   slug: world-government
   status: current
+  revealed_chapter: 379

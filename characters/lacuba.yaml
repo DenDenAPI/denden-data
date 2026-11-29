@@ -18,6 +18,7 @@ occupations:
   revealed_chapter: 502
 - name: Captain
   status: former
+  revealed_chapter: 502
 social_ranks:
 - name: Slave
   status: former
@@ -32,3 +33,4 @@ birthday:
 bounties:
 - amount: 17000000
   status: current
+  revealed_chapter: 502

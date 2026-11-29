@@ -14,7 +14,9 @@ first_appearance:
 occupations:
 - name: Hairstylist
   status: current
+  revealed_chapter: 966
 residences:
 - type: location
   slug: dressrosa
   status: current
+  revealed_chapter: 966

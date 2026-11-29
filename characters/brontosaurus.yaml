@@ -18,6 +18,7 @@ residences:
 - type: location
   slug: little-garden
   status: current
+  revealed_chapter: 115
 birthday:
   month: 11
   day: 19

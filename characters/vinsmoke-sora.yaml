@@ -20,6 +20,7 @@ affiliations:
 - type: organization
   slug: vinsmoke-family
   status: current
+  revealed_chapter: 852
 - type: location
   slug: germa-kingdom
   status: current

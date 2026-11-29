@@ -52,3 +52,4 @@ heights:
 bounties:
 - amount: 7000000
   status: current
+  revealed_chapter: 919

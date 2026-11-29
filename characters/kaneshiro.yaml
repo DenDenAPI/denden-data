@@ -39,6 +39,7 @@ residences:
 - type: location
   slug: arlong-park
   status: former
+  revealed_chapter: 75
 birthday:
   month: 12
   day: 2

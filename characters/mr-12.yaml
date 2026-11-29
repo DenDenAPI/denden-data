@@ -11,9 +11,11 @@ first_appearance:
   chapter: 155
 aliases:
 - en: Mr. 12
+  revealed_chapter: 155
 occupations:
 - name: Frontier Agent
   status: current
+  revealed_chapter: 155
 affiliations:
 - type: organization
   slug: baroque-works

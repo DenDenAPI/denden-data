@@ -14,12 +14,16 @@ first_appearance:
   episode: 124
 aliases:
 - en: Mr. 7
+  revealed_chapter: 205
 occupations:
 - name: Frontier Agent
   status: former
+  revealed_chapter: 205
 - name: Sniper
   status: current
+  revealed_chapter: 205
 affiliations:
 - type: organization
   slug: baroque-works
   status: former
+  revealed_chapter: 205

@@ -20,6 +20,7 @@ affiliations:
 - type: organization
   slug: wci-31
   status: current
+  revealed_chapter: 880
 - type: crew
   slug: big-mom-pirates
   status: current

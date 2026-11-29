@@ -15,11 +15,14 @@ first_appearance:
 occupations:
 - name: Musician
   status: current
+  revealed_chapter: 501
 - name: Pirate
   status: current
+  revealed_chapter: 501
 social_ranks:
 - name: Slave
   status: current
+  revealed_chapter: 501
 origin:
   region: West Blue
   revealed_chapter: 501

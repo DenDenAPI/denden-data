@@ -15,6 +15,7 @@ first_appearance:
 occupations:
 - name: Kaya's security guards
   status: current
+  revealed_chapter: 24
 origin:
   location: syrup-village
   region: East Blue

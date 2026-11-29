@@ -16,9 +16,11 @@ epithets:
 - en: Hippie the Skull Curry
   ja: ヒッピー・ザ・ドクロカレー
   romaji: Hippī za Dokurokarē
+  revealed_chapter: 1122
 occupations:
 - name: Pirate Captain
   status: current
+  revealed_chapter: 1122
 affiliations:
 - type: crew
   slug: endurance-curry-pirates

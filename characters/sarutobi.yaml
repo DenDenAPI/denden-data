@@ -26,6 +26,7 @@ affiliations:
 - type: organization
   slug: orochi-oniwabanshu
   status: former
+  revealed_chapter: 931
 origin:
   location: wano-country
   region: Grand Line
@@ -34,6 +35,7 @@ residences:
 - type: location
   slug: flower-capital
   status: current
+  revealed_chapter: 931
 - type: location
   slug: wano-country
   status: current
@@ -41,10 +43,13 @@ residences:
 birthday:
   month: 3
   day: 12
+  revealed_chapter: 1023
 blood_type: F
+blood_type_revealed_chapter: 1023
 ages:
 - years: 45
   period: other
+  revealed_chapter: 1023
 heights:
 - cm: 378
   period: other

@@ -20,12 +20,14 @@ affiliations:
 - type: organization
   slug: charlotte-family
   status: current
+  revealed_chapter: 930
 - type: crew
   slug: big-mom-pirates
   status: current
   revealed_chapter: 860
 origin:
   region: Grand Line
+  revealed_chapter: 930
 residences:
 - type: location
   slug: totto-land
@@ -34,6 +36,8 @@ residences:
 birthday:
   month: 2
   day: 28
+  revealed_chapter: 930
 ages:
 - years: 45
   period: other
+  revealed_chapter: 930

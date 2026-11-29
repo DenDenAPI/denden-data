@@ -14,10 +14,12 @@ first_appearance:
 occupations:
 - name: Commodore
   status: current
+  revealed_chapter: 657
 affiliations:
 - type: organization
   slug: marines
   status: current
+  revealed_chapter: 531
 origin:
   region: West Blue
   revealed_chapter: 938

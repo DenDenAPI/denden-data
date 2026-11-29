@@ -32,6 +32,7 @@ residences:
 - type: location
   slug: ice-island
   status: current
+  revealed_chapter: 930
 birthday:
   month: 12
   day: 16
@@ -39,3 +40,4 @@ birthday:
 ages:
 - years: 40
   period: other
+  revealed_chapter: 930

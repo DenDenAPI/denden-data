@@ -13,6 +13,7 @@ first_appearance:
 occupations:
 - name: Fishmonger
   status: current
+  revealed_chapter: 98
 origin:
   region: East Blue
   revealed_chapter: 938
@@ -20,6 +21,7 @@ residences:
 - type: location
   slug: loguetown
   status: current
+  revealed_chapter: 98
 birthday:
   month: 3
   day: 22

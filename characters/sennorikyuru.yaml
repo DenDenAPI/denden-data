@@ -15,6 +15,7 @@ first_appearance:
 occupations:
 - name: Master of Tea Ceremonies
   status: current
+  revealed_chapter: 1064
 - name: Cook
   status: current
   revealed_chapter: 1053

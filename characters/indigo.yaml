@@ -14,12 +14,15 @@ first_appearance:
 occupations:
 - name: Pirate
   status: current
+  revealed_chapter: 565
 - name: Scientist
   status: current
+  revealed_chapter: 565
 affiliations:
 - type: crew
   slug: golden-lion-pirates
   status: current
+  revealed_chapter: 565
 residences:
 - type: location
   slug: merveille
@@ -27,3 +30,4 @@ residences:
 birthday:
   month: 12
   day: 5
+  revealed_chapter: 657

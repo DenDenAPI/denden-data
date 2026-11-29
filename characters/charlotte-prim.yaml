@@ -20,6 +20,7 @@ affiliations:
 - type: organization
   slug: charlotte-family
   status: current
+  revealed_chapter: 930
 - type: crew
   slug: big-mom-pirates
   status: current
@@ -31,6 +32,8 @@ origin:
 birthday:
   month: 7
   day: 22
+  revealed_chapter: 930
 ages:
 - years: 29
   period: other
+  revealed_chapter: 930

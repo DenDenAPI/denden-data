@@ -15,10 +15,12 @@ first_appearance:
 occupations:
 - name: Pirates
   status: current
+  revealed_chapter: 96
 affiliations:
 - type: crew
   slug: yes-pirates
   status: current
+  revealed_chapter: 96
 origin:
   location: loguetown
   region: East Blue

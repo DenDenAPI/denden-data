@@ -17,6 +17,7 @@ occupations:
   revealed_chapter: 673
 - name: Bio-Chemical weapon of mass destruction
   status: current
+  revealed_chapter: 673
 birthday:
   month: 7
   day: 18

@@ -15,7 +15,9 @@ first_appearance:
 occupations:
 - name: Queen of the Arabasta Kingdom
   status: current
+  revealed_chapter: 215
 affiliations:
 - type: location
   slug: arabasta-kingdom
   status: current
+  revealed_chapter: 215

@@ -16,3 +16,4 @@ residences:
 - type: location
   slug: foolshout-island
   status: current
+  revealed_chapter: 623

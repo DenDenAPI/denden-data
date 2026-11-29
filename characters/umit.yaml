@@ -23,6 +23,7 @@ occupations:
   revealed_chapter: 860
 - name: Shipping Magnate
   status: current
+  revealed_chapter: 860
 affiliations:
 - type: organization
   slug: umit-shipping

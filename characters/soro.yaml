@@ -23,6 +23,7 @@ residences:
 - type: location
   slug: shells-town
   status: current
+  revealed_chapter: 3
 birthday:
   month: 11
   day: 11

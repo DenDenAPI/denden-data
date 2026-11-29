@@ -23,7 +23,9 @@ affiliations:
 - type: crew
   slug: big-mom-pirates
   status: current
+  revealed_chapter: 849
 residences:
 - type: location
   slug: whole-cake-island
   status: current
+  revealed_chapter: 849

@@ -12,9 +12,11 @@ first_appearance:
   episode: 91
 aliases:
 - en: Mr. 6
+  revealed_chapter: 155
 occupations:
 - name: Frontier Agent
   status: current
+  revealed_chapter: 155
 affiliations:
 - type: organization
   slug: baroque-works

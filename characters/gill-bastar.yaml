@@ -34,6 +34,7 @@ residences:
 - type: location
   slug: hachinosu
   status: former
+  revealed_chapter: 1161
 bounties:
 - amount: 970000000
   status: current

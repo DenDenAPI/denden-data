@@ -15,7 +15,9 @@ first_appearance:
 occupations:
 - name: Shoeshiner
   status: current
+  revealed_chapter: 167
 residences:
 - type: location
   slug: nanohana
   status: current
+  revealed_chapter: 172

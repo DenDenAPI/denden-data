@@ -16,6 +16,7 @@ occupations:
   revealed_chapter: 452
 - name: Commander of the Spider Mice
   status: current
+  revealed_chapter: 452
 affiliations:
 - type: crew
   slug: thriller-bark-pirates

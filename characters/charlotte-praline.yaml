@@ -15,6 +15,7 @@ first_appearance:
 occupations:
 - name: Minister of Design
   status: former
+  revealed_chapter: 920
 - name: Pirate
   status: current
   revealed_chapter: 830
@@ -39,6 +40,7 @@ residences:
 - type: location
   slug: unique-island
   status: former
+  revealed_chapter: 920
 birthday:
   month: 7
   day: 22
@@ -48,6 +50,7 @@ blood_type_revealed_chapter: 950
 ages:
 - years: 29
   period: other
+  revealed_chapter: 930
 heights:
 - cm: 800
   period: other

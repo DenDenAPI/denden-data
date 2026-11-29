@@ -23,6 +23,7 @@ affiliations:
   revealed_chapter: 616
 origin:
   region: East Blue
+  revealed_chapter: 3
 residences:
 - type: location
   slug: shells-town

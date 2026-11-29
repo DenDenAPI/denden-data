@@ -15,7 +15,9 @@ first_appearance:
 occupations:
 - name: Restaurant Owner
   status: current
+  revealed_chapter: 915
 residences:
 - type: location
   slug: kuri
   status: current
+  revealed_chapter: 915

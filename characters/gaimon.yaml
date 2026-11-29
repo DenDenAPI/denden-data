@@ -26,6 +26,7 @@ residences:
 - type: location
   slug: island-of-rare-animals
   status: current
+  revealed_chapter: 22
 birthday:
   month: 8
   day: 5

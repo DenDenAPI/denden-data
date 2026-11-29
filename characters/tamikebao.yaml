@@ -22,6 +22,7 @@ affiliations:
 - type: organization
   slug: kurozumi-family
   status: current
+  revealed_chapter: 1124
 residences:
 - type: location
   slug: wano-country
