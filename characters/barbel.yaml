@@ -24,4 +24,5 @@ affiliations:
 residences:
 - type: location
   slug: hachinosu
-  status: current
+  status: former
+  revealed_chapter: 1156

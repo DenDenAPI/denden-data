@@ -13,8 +13,6 @@ first_appearance:
   chapter: 450
   episode: 344
 occupations:
-- name: Outlaw
-  status: current
 - name: Pirate
   status: current
   revealed_chapter: 1153
@@ -35,6 +33,3 @@ residences:
   slug: hachinosu
   status: former
   revealed_chapter: 1161
-bounties:
-- amount: 970000000
-  status: current

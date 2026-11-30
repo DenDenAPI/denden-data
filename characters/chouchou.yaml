@@ -18,6 +18,7 @@ occupations:
   revealed_chapter: 13
 - name: Pet Shop Keeper
   status: current
+  revealed_chapter: 12
 origin:
   location: organ-islands
   region: East Blue

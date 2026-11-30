@@ -16,10 +16,6 @@ occupations:
 - name: King
   status: current
   revealed_chapter: 908
-affiliations:
-- type: crew
-  slug: happo-navy
-  status: current
 residences:
 - type: location
   slug: kano-country

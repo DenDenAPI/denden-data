@@ -12,7 +12,3 @@ status_revealed_chapter: 707
 first_appearance:
   chapter: 707
   episode: 636
-affiliations:
-- type: location
-  slug: corrida-colosseum
-  status: current

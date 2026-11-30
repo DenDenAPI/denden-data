@@ -21,7 +21,3 @@ affiliations:
   slug: marines
   status: current
   revealed_chapter: 483
-bounties:
-- amount: 100000
-  status: current
-  minimum: true

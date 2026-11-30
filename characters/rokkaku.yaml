@@ -32,7 +32,3 @@ birthday:
   month: 6
   day: 19
   revealed_chapter: 919
-bounties:
-- amount: 1000000
-  status: current
-  minimum: true

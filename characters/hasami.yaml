@@ -17,6 +17,8 @@ affiliations:
 - type: location
   slug: ukkari-hot-spring-island
   status: current
+  kind: service
+  revealed_chapter: 342
 residences:
 - type: location
   slug: arabasta-kingdom

@@ -12,9 +12,6 @@ status_revealed_chapter: 4
 first_appearance:
   chapter: 4
   episode: 2
-occupations:
-- name: Bartender
-  status: current
 origin:
   region: East Blue
   revealed_chapter: 919

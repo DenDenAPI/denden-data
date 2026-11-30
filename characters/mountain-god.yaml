@@ -9,9 +9,6 @@ status_revealed_chapter: 963
 first_appearance:
   chapter: 960
   episode: 960
-occupations:
-- name: Retainer
-  status: current
 affiliations:
 - type: organization
   slug: kouzuki-family

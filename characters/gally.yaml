@@ -27,8 +27,6 @@ affiliations:
   status: current
   revealed_chapter: 902
 bounties:
-- amount: 5000000
-  status: current
 - amount: 3450000
   status: current
   canon: movie

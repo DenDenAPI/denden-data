@@ -27,7 +27,3 @@ residences:
 - type: location
   slug: g-1
   status: current
-bounties:
-- amount: 1000000
-  status: current
-  minimum: true

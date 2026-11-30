@@ -13,14 +13,16 @@ first_appearance:
   chapter: 738
   episode: 671
 occupations:
-- name: Pirate
-  status: current
 - name: Captain
   status: current
+  revealed_chapter: 747
 affiliations:
 - type: location
   slug: doerena-kingdom
   status: current
+  revealed_chapter: 747
 - type: crew
   slug: donquixote-pirates
   status: current
+  kind: collaboration
+  revealed_chapter: 747

@@ -14,7 +14,8 @@ first_appearance:
   episode: 960
 occupations:
 - name: Yakuza
-  status: current
+  status: former
+  revealed_chapter: 960
 residences:
 - type: location
   slug: flower-capital

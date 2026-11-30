@@ -17,7 +17,8 @@ occupations:
   status: current
   revealed_chapter: 440
 - name: Cook
-  status: current
+  status: former
+  revealed_chapter: 906
 affiliations:
 - type: crew
   slug: whitebeard-pirates
