@@ -20,9 +20,6 @@ affiliations:
   slug: marines
   status: current
   revealed_chapter: 98
-- type: location
-  slug: loguetown
-  status: current
 origin:
   region: East Blue
   revealed_chapter: 938
@@ -35,7 +32,3 @@ birthday:
   month: 12
   day: 26
   revealed_chapter: 938
-bounties:
-- amount: 100000
-  status: current
-  minimum: true

@@ -20,6 +20,8 @@ affiliations:
 - type: organization
   slug: riku-family
   status: current
+  kind: family
+  revealed_chapter: 742
 birthday:
   month: 10
   day: 28

@@ -13,6 +13,8 @@ affiliations:
 - type: organization
   slug: kurozumi-family
   status: current
+  kind: service
+  revealed_chapter: 1030
 origin:
   location: onigashima
   region: Grand Line

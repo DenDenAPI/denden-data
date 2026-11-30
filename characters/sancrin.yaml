@@ -19,7 +19,3 @@ occupations:
 - name: Manager
   status: former
   revealed_chapter: 596
-residences:
-- type: location
-  slug: kenzan-island
-  status: current

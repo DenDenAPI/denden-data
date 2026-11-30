@@ -22,7 +22,9 @@ occupations:
 affiliations:
 - type: crew
   slug: thriller-bark-pirates
-  status: current
+  status: former
+  kind: service
+  revealed_chapter: 489
 origin:
   region: West Blue
   revealed_chapter: 947

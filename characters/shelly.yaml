@@ -16,10 +16,6 @@ occupations:
 - name: Pet
   status: current
   revealed_chapter: 304
-affiliations:
-- type: crew
-  slug: foxy-pirates
-  status: current
 birthday:
   month: 10
   day: 31

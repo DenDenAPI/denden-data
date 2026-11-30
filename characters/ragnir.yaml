@@ -12,6 +12,7 @@ first_appearance:
 occupations:
 - name: Loki's warhammer
   status: current
+  revealed_chapter: 1141
 - name: 'guardian of the Ryu Ryu no Mi, Model: Nidhöggr'
   status: former
   revealed_chapter: 1170

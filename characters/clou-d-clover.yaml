@@ -23,7 +23,8 @@ occupations:
   status: current
   revealed_chapter: 391
 - name: archaeologist of the Tree of Knowledge
-  status: current
+  status: former
+  revealed_chapter: 398
 - name: Explorer
   status: former
   revealed_chapter: 1066

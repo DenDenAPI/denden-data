@@ -29,6 +29,7 @@ aliases:
 occupations:
 - name: Warrior Monk
   status: current
+  revealed_chapter: 953
 - name: Highway Robber
   status: current
   revealed_chapter: 937

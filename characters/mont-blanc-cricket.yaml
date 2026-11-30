@@ -27,6 +27,8 @@ affiliations:
 - type: organization
   slug: mont-blanc-family
   status: current
+  kind: family
+  revealed_chapter: 228
 origin:
   region: North Blue
   revealed_chapter: 931

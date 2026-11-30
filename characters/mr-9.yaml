@@ -20,7 +20,8 @@ occupations:
   status: former
   revealed_chapter: 103
 - name: Bounty Hunter
-  status: current
+  status: former
+  revealed_chapter: 632
 affiliations:
 - type: organization
   slug: baroque-works

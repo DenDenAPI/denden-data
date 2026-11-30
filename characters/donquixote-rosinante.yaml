@@ -23,7 +23,8 @@ occupations:
   status: current
   revealed_chapter: 764
 - name: Pirate Elite Officer
-  status: current
+  status: former
+  revealed_chapter: 766
 social_ranks:
 - name: World Noble
   status: former
@@ -37,9 +38,6 @@ affiliations:
   slug: donquixote-pirates
   status: current
   revealed_chapter: 761
-- type: organization
-  slug: world-government
-  status: former
 origin:
   location: red-line
   revealed_chapter: 941
