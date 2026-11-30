@@ -18,6 +18,7 @@ occupations:
   revealed_chapter: 823
 - name: Princess of the Goa Kingdom
   status: former
+  revealed_chapter: 905
 affiliations:
 - type: location
   slug: goa-kingdom
