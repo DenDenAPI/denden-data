@@ -18,6 +18,7 @@ occupations:
   revealed_chapter: 400
 - name: Pet
   status: current
+  revealed_chapter: 400
 affiliations:
 - type: organization
   slug: cp9

@@ -14,7 +14,8 @@ first_appearance:
   episode: 32
 occupations:
 - name: Mikan Farmer
-  status: current
+  status: former
+  revealed_chapter: 79
 - name: Marine Officer
   status: former
   revealed_chapter: 78
@@ -30,7 +31,8 @@ origin:
 residences:
 - type: location
   slug: cocoyasi-village
-  status: current
+  status: former
+  revealed_chapter: 79
 birthday:
   month: 12
   day: 3

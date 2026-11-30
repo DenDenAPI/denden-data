@@ -49,7 +49,3 @@ heights:
 - cm: 201
   period: other
   revealed_chapter: 919
-bounties:
-- amount: 7000000
-  status: current
-  revealed_chapter: 919

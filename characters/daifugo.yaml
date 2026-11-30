@@ -27,3 +27,5 @@ affiliations:
 - type: organization
   slug: ninja-pirate-mink-samurai-alliance
   status: former
+  kind: collaboration
+  revealed_chapter: 1018

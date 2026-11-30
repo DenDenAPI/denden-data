@@ -35,6 +35,8 @@ affiliations:
 - type: organization
   slug: mont-blanc-family
   status: current
+  kind: family
+  revealed_chapter: 286
 origin:
   location: lvneel-kingdom
   region: North Blue

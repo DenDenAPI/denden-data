@@ -24,8 +24,6 @@ occupations:
 - name: Slave trader
   status: former
   revealed_chapter: 492
-- name: Mafia
-  status: current
 affiliations:
 - type: organization
   slug: rosy-life-riders

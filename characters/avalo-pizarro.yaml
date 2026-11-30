@@ -35,6 +35,8 @@ affiliations:
 - type: location
   slug: impel-down
   status: former
+  kind: captivity
+  revealed_chapter: 577
 origin:
   region: North Blue
   revealed_chapter: 922

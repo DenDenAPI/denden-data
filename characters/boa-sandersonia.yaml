@@ -34,6 +34,8 @@ residences:
 - type: location
   slug: mary-geoise
   status: former
+  kind: captivity
+  revealed_chapter: 521
 birthday:
   month: 9
   day: 3

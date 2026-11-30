@@ -24,8 +24,10 @@ occupations:
   revealed_chapter: 1096
 - name: Scientist
   status: former
+  revealed_chapter: 1073
 - name: Science Robber
-  status: current
+  status: former
+  revealed_chapter: 1155
 affiliations:
 - type: crew
   slug: rocks-pirates

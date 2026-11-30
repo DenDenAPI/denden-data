@@ -35,7 +35,8 @@ occupations:
   status: current
   revealed_chapter: 867
 - name: Caretaker of Sheep's House
-  status: current
+  status: former
+  revealed_chapter: 867
 origin:
   region: West Blue
   revealed_chapter: 950

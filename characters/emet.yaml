@@ -33,3 +33,5 @@ residences:
 ages:
 - years: 900
   period: other
+  minimum: true
+  revealed_chapter: 1120
