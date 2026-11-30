@@ -12,9 +12,6 @@ status_revealed_chapter: 652
 first_appearance:
   chapter: 652
   episode: 589
-occupations:
-- name: Marine Officer
-  status: current
 affiliations:
 - type: organization
   slug: marines
@@ -24,7 +21,3 @@ affiliations:
   slug: g-5
   status: current
   revealed_chapter: 681
-residences:
-- type: location
-  slug: g-5
-  status: current

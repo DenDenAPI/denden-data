@@ -16,7 +16,3 @@ occupations:
 - name: Organ Trader
   status: current
   revealed_chapter: 860
-affiliations:
-- type: organization
-  slug: organ-dealing-assassination-group
-  status: current

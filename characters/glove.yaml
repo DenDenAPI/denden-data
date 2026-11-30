@@ -16,8 +16,6 @@ occupations:
 - name: Marine
   status: current
   revealed_chapter: 427
-- name: Commander
-  status: current
 affiliations:
 - type: organization
   slug: marines

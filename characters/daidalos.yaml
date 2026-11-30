@@ -12,7 +12,3 @@ first_appearance:
 origin:
   location: ryugu-kingdom
   region: Grand Line
-residences:
-- type: location
-  slug: fish-man-district
-  status: current
