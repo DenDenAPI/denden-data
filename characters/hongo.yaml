@@ -21,6 +21,7 @@ occupations:
   revealed_chapter: 1
 - name: Doctor
   status: current
+  revealed_chapter: 1055
 affiliations:
 - type: crew
   slug: red-hair-pirates

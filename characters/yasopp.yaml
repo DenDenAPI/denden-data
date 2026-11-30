@@ -40,6 +40,7 @@ residences:
 - type: location
   slug: syrup-village
   status: former
+  revealed_chapter: 25
 birthday:
   month: 8
   day: 2

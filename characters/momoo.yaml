@@ -23,6 +23,7 @@ occupations:
   revealed_chapter: 73
 - name: Caribou Pirates' steed
   status: former
+  revealed_chapter: 603
 affiliations:
 - type: crew
   slug: arlong-pirates

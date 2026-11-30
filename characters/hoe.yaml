@@ -14,8 +14,10 @@ first_appearance:
 occupations:
 - name: Neptune's transportation
   status: current
+  revealed_chapter: 611
 - name: pet
   status: current
+  revealed_chapter: 612
 affiliations:
 - type: location
   slug: fish-man-island
@@ -25,6 +27,7 @@ residences:
 - type: location
   slug: ryugu-palace
   status: current
+  revealed_chapter: 612
 birthday:
   month: 9
   day: 13

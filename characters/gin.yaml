@@ -16,12 +16,14 @@ epithets:
 - en: Gin the "Man-Demon"
   ja: 鬼人のギン
   romaji: Kijin no Gin
+  revealed_chapter: 61
 occupations:
 - name: Pirate
   status: current
   revealed_chapter: 46
 - name: Combat Commander
   status: current
+  revealed_chapter: 59
 affiliations:
 - type: crew
   slug: krieg-pirates
@@ -50,3 +52,4 @@ heights:
 bounties:
 - amount: 12000000
   status: current
+  revealed_chapter: 919

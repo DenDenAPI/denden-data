@@ -37,18 +37,23 @@ affiliations:
   revealed_chapter: 1073
 origin:
   region: Grand Line
+  revealed_chapter: 947
 residences:
 - type: location
   slug: hachinosu
   status: former
+  revealed_chapter: 1157
 birthday:
   month: 4
   day: 12
   revealed_chapter: 895
 blood_type: S
+blood_type_revealed_chapter: 947
 ages:
 - years: 76
   period: other
+  revealed_chapter: 947
 heights:
 - cm: 68
   period: other
+  revealed_chapter: 947

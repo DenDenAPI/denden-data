@@ -32,6 +32,7 @@ affiliations:
 - type: organization
   slug: charlotte-family
   status: current
+  revealed_chapter: 835
 - type: crew
   slug: big-mom-pirates
   status: current

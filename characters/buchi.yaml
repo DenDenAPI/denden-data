@@ -23,6 +23,7 @@ occupations:
   revealed_chapter: 919
 - name: Ship Guard
   status: current
+  revealed_chapter: 32
 affiliations:
 - type: crew
   slug: black-cat-pirates

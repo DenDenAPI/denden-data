@@ -18,6 +18,7 @@ occupations:
   revealed_chapter: 930
 - name: Minister of Essence
   status: current
+  revealed_chapter: 930
 affiliations:
 - type: organization
   slug: charlotte-family
@@ -31,6 +32,7 @@ residences:
 - type: location
   slug: flavor-island
   status: current
+  revealed_chapter: 930
 ages:
 - years: 34
   period: other

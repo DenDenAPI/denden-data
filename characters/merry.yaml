@@ -15,6 +15,7 @@ first_appearance:
 occupations:
 - name: Butler
   status: current
+  revealed_chapter: 24
 origin:
   location: syrup-village
   region: East Blue
@@ -23,6 +24,7 @@ residences:
 - type: location
   slug: syrup-village
   status: current
+  revealed_chapter: 24
 birthday:
   month: 1
   day: 22

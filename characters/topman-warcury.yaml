@@ -22,6 +22,7 @@ occupations:
   revealed_chapter: 233
 - name: Warrior God of Justice
   status: current
+  revealed_chapter: 1086
 affiliations:
 - type: organization
   slug: five-elders

@@ -15,6 +15,7 @@ first_appearance:
 occupations:
 - name: Battle Pet
   status: current
+  revealed_chapter: 248
 birthday:
   month: 2
   day: 3

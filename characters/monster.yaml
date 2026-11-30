@@ -18,8 +18,10 @@ occupations:
   revealed_chapter: 837
 - name: Senior Officer
   status: current
+  revealed_chapter: 1055
 - name: Musician
   status: current
+  revealed_chapter: 1055
 affiliations:
 - type: crew
   slug: red-hair-pirates

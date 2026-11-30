@@ -25,25 +25,32 @@ affiliations:
 - type: crew
   slug: maelstrom-spider-pirates
   status: current
+  revealed_chapter: 551
 - type: crew
   slug: whitebeard-pirates
   status: current
   revealed_chapter: 551
 origin:
   region: Grand Line
+  revealed_chapter: 926
 birthday:
   month: 9
   day: 6
   revealed_chapter: 657
 blood_type: F
+blood_type_revealed_chapter: 926
 ages:
 - years: 50
   period: debut
+  revealed_chapter: 926
 - years: 52
   period: post_timeskip
+  revealed_chapter: 926
 heights:
 - cm: 228
   period: other
+  revealed_chapter: 926
 bounties:
 - amount: 210000000
   status: current
+  revealed_chapter: 926

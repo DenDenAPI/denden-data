@@ -30,11 +30,15 @@ birthday:
   day: 16
   revealed_chapter: 883
 blood_type: F
+blood_type_revealed_chapter: 916
 ages:
 - years: 73
   period: debut
+  revealed_chapter: 916
 - years: 75
   period: post_timeskip
+  revealed_chapter: 916
 heights:
 - cm: 172
   period: other
+  revealed_chapter: 916

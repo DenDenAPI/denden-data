@@ -18,6 +18,7 @@ occupations:
   revealed_chapter: 889
 - name: Vice-chief
   status: current
+  revealed_chapter: 739
 affiliations:
 - type: location
   slug: tontatta-kingdom

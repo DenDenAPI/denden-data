@@ -14,6 +14,7 @@ first_appearance:
 occupations:
 - name: Helmsman
   status: current
+  revealed_chapter: 984
 affiliations:
 - type: crew
   slug: heart-pirates
@@ -22,6 +23,8 @@ affiliations:
 - type: organization
   slug: ninja-pirate-mink-samurai-alliance
   status: former
+  revealed_chapter: 977
 origin:
   location: welbems-island
   region: North Blue
+  revealed_chapter: 975

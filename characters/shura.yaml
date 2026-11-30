@@ -23,16 +23,21 @@ occupations:
 origin:
   location: birka
   region: Sky Island
+  revealed_chapter: 938
 birthday:
   month: 9
   day: 20
   revealed_chapter: 657
 blood_type: S
+blood_type_revealed_chapter: 938
 ages:
 - years: 31
   period: debut
+  revealed_chapter: 938
 - years: 33
   period: post_timeskip
+  revealed_chapter: 938
 heights:
 - cm: 191
   period: other
+  revealed_chapter: 938

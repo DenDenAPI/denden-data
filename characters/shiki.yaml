@@ -7,6 +7,7 @@ gender: male
 species:
 - human
 status: alive
+status_revealed_chapter: 1175
 first_appearance:
   chapter: 0
   episode: 425
@@ -14,14 +15,18 @@ epithets:
 - en: Shiki the Golden Lion
   ja: 金獅子のシキ
   romaji: Kinjishi no Shiki
+  revealed_chapter: 530
 - en: The Flying Pirate
   ja: 空飛ぶ海賊
   romaji: Soratobu Kaizoku
+  revealed_chapter: 530
 occupations:
 - name: Pirate Captain/Admiral
   status: current
+  revealed_chapter: 691
 - name: Prisoner of the Great Prison
   status: former
+  revealed_chapter: 530
 - name: Mobster
   status: current
 affiliations:
@@ -38,6 +43,7 @@ affiliations:
   status: former
 origin:
   location: yano-country
+  revealed_chapter: 1175
 residences:
 - type: location
   slug: hachinosu
@@ -49,8 +55,10 @@ residences:
 birthday:
   month: 3
   day: 20
+  revealed_chapter: 657
 ages:
 - years: 71
   period: other
 - years: 73
   period: post_timeskip
+  revealed_chapter: 1175

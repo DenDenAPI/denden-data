@@ -38,6 +38,7 @@ occupations:
   status: current
 origin:
   region: West Blue
+  revealed_chapter: 950
 residences:
 - type: location
   slug: elbaph
@@ -52,6 +53,8 @@ birthday:
   day: 21
   revealed_chapter: 895
 blood_type: S
+blood_type_revealed_chapter: 950
 heights:
 - cm: 185
   period: other
+  revealed_chapter: 950

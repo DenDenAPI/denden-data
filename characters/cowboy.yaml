@@ -13,6 +13,7 @@ first_appearance:
 occupations:
 - name: Royal Transport
   status: current
+  revealed_chapter: 181
 - name: Member of the Super Spot-Billed Duck Troops
   status: current
   revealed_chapter: 180
@@ -31,9 +32,12 @@ residences:
   status: current
   revealed_chapter: 180
 blood_type: F
+blood_type_revealed_chapter: 926
 ages:
 - years: 16
   period: other
+  revealed_chapter: 926
 heights:
 - cm: 155
   period: other
+  revealed_chapter: 926

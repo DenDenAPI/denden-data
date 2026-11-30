@@ -15,8 +15,10 @@ first_appearance:
 occupations:
 - name: Dismantler
   status: current
+  revealed_chapter: 437
 - name: Bounty Hunter
   status: current
+  revealed_chapter: 437
 affiliations:
 - type: organization
   slug: franky-family

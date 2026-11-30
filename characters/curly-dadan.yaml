@@ -15,8 +15,10 @@ first_appearance:
 occupations:
 - name: Mountain Bandit Boss
   status: current
+  revealed_chapter: 582
 - name: Caretaker of Monkey D. Luffy, Portgas D. Ace and Sabo
   status: former
+  revealed_chapter: 587
 affiliations:
 - type: organization
   slug: dadan-family
@@ -29,6 +31,7 @@ residences:
 - type: location
   slug: mt-colubo
   status: current
+  revealed_chapter: 582
 birthday:
   month: 8
   day: 30
@@ -52,3 +55,4 @@ heights:
 bounties:
 - amount: 7800000
   status: current
+  revealed_chapter: 926

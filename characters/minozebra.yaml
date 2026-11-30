@@ -13,13 +13,16 @@ first_appearance:
 occupations:
 - name: Jailer Beast
   status: current
+  revealed_chapter: 536
 affiliations:
 - type: location
   slug: impel-down
   status: current
+  revealed_chapter: 536
 - type: organization
   slug: world-government
   status: current
+  revealed_chapter: 544
 birthday:
   month: 3
   day: 7

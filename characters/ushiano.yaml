@@ -15,6 +15,7 @@ first_appearance:
 occupations:
 - name: West Army Deputy Commander
   status: current
+  revealed_chapter: 1082
 affiliations:
 - type: organization
   slug: revolutionary-army
@@ -24,6 +25,7 @@ residences:
 - type: location
   slug: baltigo
   status: former
+  revealed_chapter: 905
 - type: location
   slug: momoiro-island
   status: current

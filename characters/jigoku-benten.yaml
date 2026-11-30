@@ -26,6 +26,7 @@ affiliations:
 - type: organization
   slug: orochi-oniwabanshu
   status: former
+  revealed_chapter: 931
 - type: organization
   slug: kurozumi-family
   status: former
@@ -38,6 +39,7 @@ residences:
 - type: location
   slug: flower-capital
   status: current
+  revealed_chapter: 971
 - type: location
   slug: wano-country
   status: current
@@ -45,10 +47,13 @@ residences:
 birthday:
   month: 10
   day: 18
+  revealed_chapter: 1023
 blood_type: X
+blood_type_revealed_chapter: 1023
 ages:
 - years: 21
   period: other
+  revealed_chapter: 1023
 heights:
 - cm: 225
   period: other

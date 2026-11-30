@@ -32,6 +32,7 @@ residences:
 - type: location
   slug: noko-island
   status: current
+  revealed_chapter: 930
 birthday:
   month: 9
   day: 29
@@ -39,3 +40,4 @@ birthday:
 ages:
 - years: 46
   period: other
+  revealed_chapter: 930

@@ -30,6 +30,7 @@ residences:
 - type: location
   slug: loguetown
   status: current
+  revealed_chapter: 100
 birthday:
   month: 12
   day: 26

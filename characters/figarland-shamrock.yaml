@@ -19,6 +19,7 @@ aliases:
 occupations:
 - name: Commander of Knights of God
   status: current
+  revealed_chapter: 1137
 affiliations:
 - type: organization
   slug: knights-of-god
@@ -44,3 +45,4 @@ birthday:
 ages:
 - years: 39
   period: other
+  revealed_chapter: 1158
