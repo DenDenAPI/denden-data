@@ -15,6 +15,7 @@ first_appearance:
 occupations:
 - name: Pet
   status: current
+  revealed_chapter: 304
 affiliations:
 - type: crew
   slug: foxy-pirates

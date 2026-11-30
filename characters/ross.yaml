@@ -15,6 +15,7 @@ first_appearance:
 occupations:
 - name: Combatant
   status: current
+  revealed_chapter: 231
 - name: Swordsman
   status: current
   revealed_chapter: 231

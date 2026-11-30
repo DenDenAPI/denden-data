@@ -19,8 +19,10 @@ epithets:
 occupations:
 - name: Living Weapon
   status: current
+  revealed_chapter: 1011
 - name: Servant
   status: current
+  revealed_chapter: 1011
 affiliations:
 - type: crew
   slug: big-mom-pirates

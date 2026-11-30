@@ -17,6 +17,7 @@ occupations:
   status: current
 - name: Marine Officer
   status: former
+  revealed_chapter: 78
 affiliations:
 - type: organization
   slug: marines

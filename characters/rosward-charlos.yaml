@@ -27,6 +27,7 @@ residences:
 - type: location
   slug: mary-geoise
   status: current
+  revealed_chapter: 908
 birthday:
   month: 6
   day: 1

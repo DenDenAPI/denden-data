@@ -15,6 +15,7 @@ first_appearance:
 occupations:
 - name: 11th Division Commander
   status: current
+  revealed_chapter: 586
 - name: Pirate
   status: current
   revealed_chapter: 562

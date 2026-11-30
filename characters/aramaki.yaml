@@ -38,6 +38,7 @@ residences:
 - type: location
   slug: taya-kingdom
   status: former
+  revealed_chapter: 1130
 birthday:
   month: 2
   day: 29

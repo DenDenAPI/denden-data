@@ -17,11 +17,14 @@ aliases:
   revealed_chapter: 514
   cover_until: 516
 - en: Granny Nyon
+  revealed_chapter: 514
 occupations:
 - name: Empress of Amazon Lily
   status: former
+  revealed_chapter: 517
 - name: Pirate Captain
   status: former
+  revealed_chapter: 1157
 affiliations:
 - type: crew
   slug: kuja-pirates
@@ -38,6 +41,7 @@ residences:
 - type: location
   slug: hachinosu
   status: former
+  revealed_chapter: 1157
 - type: location
   slug: amazon-lily
   status: current

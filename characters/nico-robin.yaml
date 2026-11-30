@@ -49,6 +49,7 @@ occupations:
   revealed_chapter: 169
 - name: Geisha
   status: former
+  revealed_chapter: 909
 social_ranks:
 - name: Slave
   status: former

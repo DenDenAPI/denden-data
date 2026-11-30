@@ -28,6 +28,7 @@ residences:
 - type: location
   slug: baltigo
   status: former
+  revealed_chapter: 904
 - type: location
   slug: momoiro-island
   status: current
@@ -49,3 +50,4 @@ heights:
 bounties:
 - amount: 457000000
   status: current
+  revealed_chapter: 1017

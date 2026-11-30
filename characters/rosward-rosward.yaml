@@ -15,6 +15,7 @@ first_appearance:
 social_ranks:
 - name: World Noble
   status: current
+  revealed_chapter: 497
 affiliations:
 - type: organization
   slug: world-government
@@ -26,6 +27,7 @@ residences:
 - type: location
   slug: mary-geoise
   status: current
+  revealed_chapter: 908
 birthday:
   month: 6
   day: 28

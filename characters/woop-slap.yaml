@@ -24,6 +24,7 @@ affiliations:
 origin:
   location: goa-kingdom
   region: East Blue
+  revealed_chapter: 589
 residences:
 - type: location
   slug: foosha-village

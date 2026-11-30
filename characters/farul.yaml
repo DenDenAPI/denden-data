@@ -14,6 +14,7 @@ first_appearance:
 occupations:
 - name: Cavendish's steed
   status: current
+  revealed_chapter: 722
 affiliations:
 - type: crew
   slug: beautiful-pirates
@@ -22,6 +23,7 @@ affiliations:
 - type: crew
   slug: straw-hat-grand-fleet
   status: current
+  revealed_chapter: 800
 birthday:
   month: 8
   day: 29

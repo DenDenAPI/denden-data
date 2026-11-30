@@ -28,6 +28,7 @@ affiliations:
 birthday:
   month: 1
   day: 23
+  revealed_chapter: 930
 ages:
 - years: 42
   period: other

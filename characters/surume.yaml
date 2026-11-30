@@ -15,9 +15,11 @@ first_appearance:
 occupations:
 - name: Pet
   status: current
+  revealed_chapter: 606
 social_ranks:
 - name: Slave
   status: former
+  revealed_chapter: 636
 affiliations:
 - type: crew
   slug: new-fish-man-pirates

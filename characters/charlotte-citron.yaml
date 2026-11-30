@@ -18,6 +18,7 @@ occupations:
   revealed_chapter: 930
 - name: Minister of Eggs
   status: current
+  revealed_chapter: 920
 affiliations:
 - type: organization
   slug: charlotte-family
@@ -34,6 +35,7 @@ residences:
 - type: location
   slug: kimi-island
   status: current
+  revealed_chapter: 920
 birthday:
   month: 10
   day: 12
@@ -41,3 +43,4 @@ birthday:
 ages:
 - years: 35
   period: other
+  revealed_chapter: 930

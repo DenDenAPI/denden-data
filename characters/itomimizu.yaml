@@ -18,6 +18,7 @@ occupations:
   revealed_chapter: 312
 - name: Announcer
   status: current
+  revealed_chapter: 306
 affiliations:
 - type: crew
   slug: foxy-pirates

@@ -26,6 +26,7 @@ occupations:
   status: current
 - name: Explorer
   status: former
+  revealed_chapter: 1066
 origin:
   location: ohara
   region: West Blue

@@ -18,8 +18,10 @@ occupations:
   revealed_chapter: 306
 - name: Mount
   status: current
+  revealed_chapter: 306
 - name: Pet
   status: current
+  revealed_chapter: 306
 affiliations:
 - type: crew
   slug: foxy-pirates

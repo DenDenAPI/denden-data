@@ -15,8 +15,10 @@ first_appearance:
 occupations:
 - name: Vice Admiral
   status: current
+  revealed_chapter: 290
 - name: Base Commander of G-2
   status: current
+  revealed_chapter: 303
 affiliations:
 - type: organization
   slug: marines

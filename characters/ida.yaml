@@ -30,6 +30,7 @@ residences:
 - type: location
   slug: bunt-kingdom
   status: former
+  revealed_chapter: 1153
 - type: location
   slug: samuwanai-island
   status: former

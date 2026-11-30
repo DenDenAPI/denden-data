@@ -16,9 +16,11 @@ epithets:
 - en: Marriage Proposal Lola
   ja: 求婚のローラ
   romaji: Kyūkon no Rōra
+  revealed_chapter: 476
 occupations:
 - name: Pirate Captain
   status: current
+  revealed_chapter: 476
 - name: Minister of Chocolate
   status: former
   revealed_chapter: 879
@@ -34,6 +36,7 @@ affiliations:
 - type: organization
   slug: thriller-bark-victims-association
   status: former
+  revealed_chapter: 476
 origin:
   location: totto-land
   region: Grand Line
@@ -63,3 +66,4 @@ heights:
 bounties:
 - amount: 24000000
   status: current
+  revealed_chapter: 947

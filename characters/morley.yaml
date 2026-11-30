@@ -22,6 +22,7 @@ occupations:
   revealed_chapter: 904
 - name: Pirate
   status: former
+  revealed_chapter: 926
 - name: Prisoner of Impel Down
   status: former
   revealed_chapter: 926
@@ -37,6 +38,7 @@ residences:
 - type: location
   slug: baltigo
   status: former
+  revealed_chapter: 904
 - type: location
   slug: momoiro-island
   status: current
@@ -58,3 +60,4 @@ heights:
 bounties:
 - amount: 293000000
   status: current
+  revealed_chapter: 1017

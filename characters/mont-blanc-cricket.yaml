@@ -18,6 +18,7 @@ occupations:
   revealed_chapter: 231
 - name: Captain
   status: former
+  revealed_chapter: 228
 affiliations:
 - type: crew
   slug: saruyama-alliance
@@ -54,3 +55,4 @@ heights:
 bounties:
 - amount: 25000000
   status: current
+  revealed_chapter: 931

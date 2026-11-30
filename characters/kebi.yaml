@@ -15,11 +15,14 @@ first_appearance:
 occupations:
 - name: Rebel
   status: former
+  revealed_chapter: 182
 affiliations:
 - type: organization
   slug: sand-sand-clan
   status: former
+  revealed_chapter: 163
 residences:
 - type: location
   slug: arabasta-kingdom
   status: current
+  revealed_chapter: 167

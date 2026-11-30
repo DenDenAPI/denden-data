@@ -14,6 +14,7 @@ first_appearance:
 occupations:
 - name: Digger
   status: current
+  revealed_chapter: 712
 affiliations:
 - type: location
   slug: ukkari-hot-spring-island
@@ -23,6 +24,7 @@ residences:
 - type: location
   slug: ukkari-hot-spring-island
   status: current
+  revealed_chapter: 712
 birthday:
   month: 8
   day: 4

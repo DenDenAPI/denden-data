@@ -39,6 +39,7 @@ residences:
 - type: location
   slug: flower-capital
   status: current
+  revealed_chapter: 971
 - type: location
   slug: wano-country
   status: current
@@ -46,10 +47,13 @@ residences:
 birthday:
   month: 5
   day: 12
+  revealed_chapter: 1023
 blood_type: S
+blood_type_revealed_chapter: 1023
 ages:
 - years: 42
   period: other
+  revealed_chapter: 1023
 heights:
 - cm: 436
   period: other

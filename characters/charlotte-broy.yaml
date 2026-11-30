@@ -18,10 +18,12 @@ occupations:
   revealed_chapter: 930
 - name: Minister of Meringue
   status: current
+  revealed_chapter: 920
 affiliations:
 - type: organization
   slug: charlotte-family
   status: current
+  revealed_chapter: 930
 - type: crew
   slug: big-mom-pirates
   status: current
@@ -33,6 +35,7 @@ residences:
 - type: location
   slug: milenge-island
   status: current
+  revealed_chapter: 920
 birthday:
   month: 3
   day: 6
@@ -40,3 +43,4 @@ birthday:
 ages:
 - years: 43
   period: other
+  revealed_chapter: 930

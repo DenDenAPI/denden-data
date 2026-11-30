@@ -14,8 +14,10 @@ first_appearance:
 occupations:
 - name: Dancer
   status: current
+  revealed_chapter: 537
 - name: Prisoner of the Great Prison
   status: former
+  revealed_chapter: 541
 affiliations:
 - type: location
   slug: impel-down

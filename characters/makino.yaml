@@ -18,6 +18,7 @@ occupations:
   revealed_chapter: 916
 - name: Bartender
   status: current
+  revealed_chapter: 1
 affiliations:
 - type: location
   slug: foosha-village

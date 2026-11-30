@@ -21,6 +21,7 @@ occupations:
   revealed_chapter: 552
 - name: Sniper
   status: current
+  revealed_chapter: 562
 affiliations:
 - type: crew
   slug: whitebeard-pirates

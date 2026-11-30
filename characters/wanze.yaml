@@ -28,18 +28,24 @@ affiliations:
 - type: organization
   slug: cipher-pol
   status: current
+  revealed_chapter: 368
 origin:
   region: West Blue
+  revealed_chapter: 944
 birthday:
   month: 9
   day: 4
   revealed_chapter: 657
 blood_type: F
+blood_type_revealed_chapter: 944
 ages:
 - years: 26
   period: debut
+  revealed_chapter: 944
 - years: 28
   period: post_timeskip
+  revealed_chapter: 944
 heights:
 - cm: 173
   period: other
+  revealed_chapter: 944

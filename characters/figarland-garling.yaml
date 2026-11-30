@@ -18,10 +18,13 @@ occupations:
   revealed_chapter: 1086
 - name: Supreme Commander of Knights of God
   status: current
+  revealed_chapter: 1086
 - name: Commander of Knights of God
   status: former
+  revealed_chapter: 1167
 - name: Warrior God of Science and Defense
   status: current
+  revealed_chapter: 1125
 social_ranks:
 - name: World Noble
   status: current

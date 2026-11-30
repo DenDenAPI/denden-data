@@ -20,10 +20,13 @@ epithets:
 occupations:
 - name: Titanic Captain
   status: current
+  revealed_chapter: 922
 - name: Prisoner of the Great Prison
   status: former
+  revealed_chapter: 577
 - name: King
   status: former
+  revealed_chapter: 922
 affiliations:
 - type: crew
   slug: blackbeard-pirates

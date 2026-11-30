@@ -29,6 +29,7 @@ residences:
 - type: location
   slug: elbaph
   status: former
+  revealed_chapter: 1157
 birthday:
   month: 5
   day: 19

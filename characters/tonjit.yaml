@@ -21,16 +21,21 @@ occupations:
 origin:
   location: long-ring-long-land
   region: Grand Line
+  revealed_chapter: 941
 birthday:
   month: 10
   day: 2
   revealed_chapter: 657
 blood_type: F
+blood_type_revealed_chapter: 941
 ages:
 - years: 61
   period: debut
+  revealed_chapter: 941
 - years: 63
   period: post_timeskip
+  revealed_chapter: 941
 heights:
 - cm: 118
   period: other
+  revealed_chapter: 941

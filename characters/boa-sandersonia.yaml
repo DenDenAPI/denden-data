@@ -13,6 +13,7 @@ first_appearance:
 occupations:
 - name: Ruler of Amazon Lily
   status: current
+  revealed_chapter: 517
 social_ranks:
 - name: Slave
   status: former
@@ -53,3 +54,4 @@ heights:
 bounties:
 - amount: 40000000
   status: current
+  revealed_chapter: 926

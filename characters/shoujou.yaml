@@ -16,9 +16,11 @@ epithets:
 - en: '"Sonar King" Shoujou'
   ja: 海底探索王ショウジョウ
   romaji: Kaitei Tansaku Ō Shōjō
+  revealed_chapter: 226
 occupations:
 - name: Pirate
   status: current
+  revealed_chapter: 226
 - name: Big Boss
   status: current
   revealed_chapter: 226
