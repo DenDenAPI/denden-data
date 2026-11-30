@@ -6,6 +6,7 @@ name:
 canon: manga
 gender: male
 status: deceased
+status_revealed_chapter: 1188
 first_appearance:
   chapter: 628
   episode: 548

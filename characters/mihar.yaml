@@ -20,6 +20,7 @@ epithets:
 occupations:
 - name: Teacher
   status: former
+  revealed_chapter: 873
 - name: Pirate Officer
   status: current
 - name: Sniper

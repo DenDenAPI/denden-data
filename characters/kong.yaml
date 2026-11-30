@@ -20,6 +20,7 @@ occupations:
   revealed_chapter: 565
 - name: Admiral
   status: former
+  revealed_chapter: 1157
 affiliations:
 - type: organization
   slug: world-government

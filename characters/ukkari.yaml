@@ -15,6 +15,7 @@ first_appearance:
 occupations:
 - name: Marine Seaman Recruit
   status: current
+  revealed_chapter: 240
 affiliations:
 - type: organization
   slug: marines

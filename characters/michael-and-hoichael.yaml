@@ -28,5 +28,6 @@ birthday:
 ages:
 - years: 12
   period: debut
+  revealed_chapter: 432
 - years: 14
   period: post_timeskip

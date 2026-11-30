@@ -19,6 +19,7 @@ affiliations:
 - type: organization
   slug: marines
   status: current
+  revealed_chapter: 652
 - type: location
   slug: g-5
   status: current

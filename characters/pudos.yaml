@@ -17,3 +17,4 @@ occupations:
   status: current
 - name: Prisoner Mine Guard
   status: current
+  revealed_chapter: 924

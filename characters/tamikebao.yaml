@@ -15,6 +15,7 @@ first_appearance:
 occupations:
 - name: Retainer
   status: current
+  revealed_chapter: 1124
 - name: Checkpoint Guard
   status: current
   revealed_chapter: 1124
