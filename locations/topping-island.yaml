@@ -3,9 +3,10 @@ name:
   en: Topping Island
   ja: トッピング島
   romaji: Toppingu-tō
-canon: anime_only
+canon: other
 first_appearance:
   episode: 868
+  revealed_chapter: 930
 parent: totto-land
 affiliations:
 - type: crew

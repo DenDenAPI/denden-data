@@ -41,6 +41,7 @@ residences:
   slug: unique-island
   status: former
   revealed_chapter: 920
+  kind: governance
 birthday:
   month: 7
   day: 22

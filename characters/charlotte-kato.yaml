@@ -33,6 +33,7 @@ residences:
   slug: tanega-island
   status: current
   revealed_chapter: 930
+  kind: governance
 ages:
 - years: 28
   period: other

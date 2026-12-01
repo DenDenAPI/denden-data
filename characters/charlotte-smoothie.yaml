@@ -37,6 +37,7 @@ residences:
   slug: 100-island
   status: current
   revealed_chapter: 920
+  kind: governance
 birthday:
   month: 10
   day: 12

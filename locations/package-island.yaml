@@ -3,9 +3,10 @@ name:
   en: Package Island
   ja: パッケージ島
   romaji: Pakkēji-tō
-canon: anime_only
+canon: other
 first_appearance:
   episode: 845
+  revealed_chapter: 930
 parent: totto-land
 affiliations:
 - type: crew

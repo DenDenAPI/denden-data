@@ -4,6 +4,8 @@ name:
   ja: タネガ島
   romaji: Tanega-shima
 canon: other
+first_appearance:
+  revealed_chapter: 930
 parent: totto-land
 affiliations:
 - type: crew

@@ -4,6 +4,8 @@ name:
   ja: キーボ 島
   romaji: Kībo-tō
 canon: other
+first_appearance:
+  revealed_chapter: 920
 parent: totto-land
 affiliations:
 - type: crew

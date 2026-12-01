@@ -33,6 +33,7 @@ residences:
   slug: black-island
   status: current
   revealed_chapter: 930
+  kind: governance
 birthday:
   month: 1
   day: 23

@@ -33,6 +33,7 @@ residences:
   slug: topping-island
   status: current
   revealed_chapter: 930
+  kind: governance
 ages:
 - years: 36
   period: other

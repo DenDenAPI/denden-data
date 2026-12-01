@@ -33,6 +33,7 @@ residences:
   slug: noko-island
   status: current
   revealed_chapter: 930
+  kind: governance
 birthday:
   month: 9
   day: 29
