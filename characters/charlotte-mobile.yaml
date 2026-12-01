@@ -33,6 +33,7 @@ residences:
   slug: futoru-island
   status: current
   revealed_chapter: 930
+  kind: governance
 birthday:
   month: 11
   day: 17

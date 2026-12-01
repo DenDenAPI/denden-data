@@ -33,6 +33,7 @@ residences:
   slug: loving-island
   status: current
   revealed_chapter: 920
+  kind: governance
 birthday:
   month: 12
   day: 16

@@ -33,6 +33,7 @@ residences:
   slug: sanshoku-island
   status: current
   revealed_chapter: 930
+  kind: governance
 ages:
 - years: 27
   period: other

@@ -3,9 +3,10 @@ name:
   en: Futoru Island
   ja: フトル島
   romaji: Futoru-tō
-canon: anime_only
+canon: other
 first_appearance:
   episode: 868
+  revealed_chapter: 930
 parent: totto-land
 affiliations:
 - type: crew
