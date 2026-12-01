@@ -46,7 +46,8 @@ affiliations:
 origin:
   location: satsuruzo-kingdom
   region: East Blue
-  revealed_chapter: 916
+  revealed_chapter: 1130
+  region_revealed_chapter: 916
 residences:
 - type: location
   slug: shells-town
