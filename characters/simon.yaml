@@ -14,12 +14,12 @@ epithets:
   romaji: Kamigakari no Saimon
 occupations:
 - name: Pirate Captain/Admiral
-  status: current
+  status: former
 affiliations:
 - type: crew
   slug: simon-pirates
-  status: current
+  status: former
 residences:
 - type: location
   slug: nanatsu-islands
-  status: current
+  status: former

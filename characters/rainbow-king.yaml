@@ -10,8 +10,8 @@ species:
 status: deceased
 occupations:
 - name: King
-  status: current
+  status: former
 residences:
 - type: location
   slug: rainbow-island
-  status: current
+  status: former

@@ -15,7 +15,7 @@ origin:
 residences:
 - type: location
   slug: warship-island
-  status: current
+  status: former
 ages:
 - years: 1
   period: other

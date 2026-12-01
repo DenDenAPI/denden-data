@@ -14,15 +14,15 @@ epithets:
   romaji: Yumemi no Nifutaru
 occupations:
 - name: Pirate Officer
-  status: current
+  status: former
 - name: Archaeologist
-  status: current
+  status: former
 - name: Scientist
-  status: current
+  status: former
 affiliations:
 - type: crew
   slug: simon-pirates
-  status: current
+  status: former
 bounties:
 - amount: 30000000
   status: current

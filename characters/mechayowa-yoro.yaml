@@ -16,8 +16,8 @@ occupations:
 affiliations:
 - type: crew
   slug: makiguso-pirates
-  status: current
+  status: former
 residences:
 - type: location
   slug: gacha-gacha-island
-  status: current
+  status: former

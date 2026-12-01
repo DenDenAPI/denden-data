@@ -31,8 +31,3 @@ affiliations:
   slug: marines
   status: former
   revealed_chapter: 765
-residences:
-- type: location
-  slug: minion-island
-  status: current
-  revealed_chapter: 766

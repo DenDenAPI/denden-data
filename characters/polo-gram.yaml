@@ -18,8 +18,9 @@ occupations:
 affiliations:
 - type: crew
   slug: whitebeard-pirates
-  status: current
+  status: former
   revealed_chapter: 1186
+  kind: collaboration
 - type: crew
   slug: polo-pirates
   status: former

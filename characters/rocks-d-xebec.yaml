@@ -28,8 +28,9 @@ origin:
 residences:
 - type: location
   slug: hachinosu
-  status: current
-  revealed_chapter: 957
+  status: former
+  revealed_chapter: 1157
+  kind: base
 heights:
 - cm: 435
   period: other

@@ -14,13 +14,13 @@ epithets:
   romaji: Ōgon no Dai Kaizoku
 occupations:
 - name: Pirate Captain/Admiral
-  status: current
+  status: former
 origin:
   region: East Blue
 residences:
 - type: location
   slug: gold-island
-  status: current
+  status: former
 bounties:
 - amount: 60000000
   status: former

@@ -8,12 +8,12 @@ species:
 status: deceased
 occupations:
 - name: Bounty Hunter
-  status: current
+  status: former
 affiliations:
 - type: organization
   slug: baroque-works
-  status: current
+  status: former
 residences:
 - type: location
   slug: cactus-island
-  status: current
+  status: former

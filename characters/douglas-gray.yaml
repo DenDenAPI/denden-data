@@ -10,10 +10,10 @@ species:
 status: deceased
 occupations:
 - name: General of Galzforce
-  status: current
+  status: former
 - name: Commander
   status: former
 residences:
 - type: location
   slug: galzburg
-  status: current
+  status: former

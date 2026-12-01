@@ -12,10 +12,10 @@ first_appearance:
   episode: 55
 occupations:
 - name: King
-  status: current
+  status: former
 origin:
   region: East Blue
 residences:
 - type: location
   slug: lost-island
-  status: current
+  status: former

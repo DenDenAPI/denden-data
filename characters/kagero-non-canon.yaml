@@ -10,8 +10,8 @@ status: deceased
 affiliations:
 - type: location
   slug: jail-island
-  status: current
+  status: former
 residences:
 - type: location
   slug: jail-island
-  status: current
+  status: former

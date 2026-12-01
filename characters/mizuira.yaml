@@ -12,10 +12,6 @@ status_revealed_chapter: 397
 first_appearance:
   chapter: 391
   episode: 275
-occupations:
-- name: Civilian
-  status: current
-  revealed_chapter: 397
 affiliations:
 - type: location
   slug: ohara

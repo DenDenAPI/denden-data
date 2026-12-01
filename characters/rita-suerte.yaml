@@ -8,13 +8,13 @@ gender: female
 status: deceased
 occupations:
 - name: First Sky Priestess
-  status: current
+  status: former
 - name: Scientist
-  status: current
+  status: former
 residences:
 - type: location
   slug: waford
-  status: current
+  status: former
 heights:
 - cm: 157
   period: other
