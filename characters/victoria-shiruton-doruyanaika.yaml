@@ -8,3 +8,6 @@ gender: female
 species:
 - human
 status: deceased
+status_revealed_chapter: 1064
+first_appearance:
+  volume: 87

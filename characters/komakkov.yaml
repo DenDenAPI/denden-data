@@ -8,14 +8,19 @@ gender: male
 species:
 - human
 status: alive
+first_appearance:
+  volume: 108
 epithets:
 - en: '"Winter Cuisine" Komakkov'
   ja: 冬料理のコマッコフ
   romaji: Fuyu Ryōri no Komakkofu
+  revealed_chapter: 1109
 occupations:
 - name: Cook
   status: current
+  revealed_chapter: 1109
 affiliations:
 - type: organization
   slug: marines
   status: current
+  revealed_chapter: 1109

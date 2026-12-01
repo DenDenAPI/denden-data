@@ -8,9 +8,12 @@ gender: male
 species:
 - human
 status: alive
+first_appearance:
+  volume: 11
 occupations:
 - name: Carpenter
   status: current
+  revealed_chapter: 114
 origin:
   location: conomi-islands
   region: East Blue
@@ -18,3 +21,4 @@ residences:
 - type: location
   slug: cocoyasi-village
   status: current
+  revealed_chapter: 114
