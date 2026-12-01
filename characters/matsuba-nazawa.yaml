@@ -10,7 +10,7 @@ species:
 status: deceased
 occupations:
 - name: Village headman
-  status: current
+  status: former
 affiliations:
 - type: organization
   slug: nazawa-family
@@ -18,4 +18,4 @@ affiliations:
 residences:
 - type: location
   slug: nazawaka-city
-  status: current
+  status: former

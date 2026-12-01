@@ -9,11 +9,11 @@ status: deceased
 affiliations:
 - type: organization
   slug: baroque-works
-  status: current
+  status: former
 residences:
 - type: location
   slug: cactus-island
-  status: current
+  status: former
 occupations:
 - name: Gravedigger
-  status: current
+  status: former

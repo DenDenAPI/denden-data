@@ -9,8 +9,8 @@ species:
 status: deceased
 occupations:
 - name: Sniper
-  status: current
+  status: former
 affiliations:
 - type: crew
   slug: red-arrows-pirates
-  status: current
+  status: former

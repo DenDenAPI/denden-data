@@ -10,8 +10,8 @@ species:
 status: deceased
 occupations:
 - name: Chef
-  status: current
+  status: former
 affiliations:
 - type: crew
   slug: red-arrows-pirates
-  status: current
+  status: former

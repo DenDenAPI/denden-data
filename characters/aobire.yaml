@@ -11,11 +11,11 @@ first_appearance:
   episode: 317
 occupations:
 - name: Family pet
-  status: current
+  status: former
 residences:
 - type: location
   slug: tsui-village
-  status: current
+  status: former
 - type: location
   slug: water-7
-  status: current
+  status: former

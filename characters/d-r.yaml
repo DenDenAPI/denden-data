@@ -7,9 +7,9 @@ canon: other
 status: deceased
 occupations:
 - name: Criminal
-  status: current
+  status: former
 - name: Swordsman
-  status: current
+  status: former
 bounties:
 - amount: 1800000
   status: former

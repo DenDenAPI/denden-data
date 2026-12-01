@@ -9,10 +9,10 @@ species:
 status: deceased
 occupations:
 - name: Sea monster
-  status: current
+  status: former
 affiliations:
 - type: crew
   slug: ganzack-pirates
-  status: current
+  status: former
 origin:
   region: East Blue

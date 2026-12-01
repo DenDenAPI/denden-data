@@ -8,12 +8,12 @@ species:
 status: deceased
 occupations:
 - name: Bartender
-  status: current
+  status: former
 affiliations:
 - type: location
   slug: water-7
-  status: current
+  status: former
 residences:
 - type: location
   slug: water-7
-  status: current
+  status: former

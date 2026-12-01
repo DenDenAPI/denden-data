@@ -28,11 +28,6 @@ affiliations:
 origin:
   region: East Blue
   revealed_chapter: 928
-residences:
-- type: location
-  slug: 77th-branch
-  status: current
-  revealed_chapter: 75
 birthday:
   month: 5
   day: 16

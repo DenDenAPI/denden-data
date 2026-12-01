@@ -10,7 +10,7 @@ species:
 status: deceased
 occupations:
 - name: Daimyo
-  status: current
+  status: former
 affiliations:
 - type: organization
   slug: hitaki-family
@@ -18,4 +18,4 @@ affiliations:
 residences:
 - type: location
   slug: yo
-  status: current
+  status: former

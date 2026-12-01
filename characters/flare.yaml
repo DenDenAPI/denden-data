@@ -10,8 +10,8 @@ species:
 status: deceased
 occupations:
 - name: Waitress
-  status: current
+  status: former
 affiliations:
 - type: location
   slug: g-rard
-  status: current
+  status: former

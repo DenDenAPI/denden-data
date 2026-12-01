@@ -8,8 +8,8 @@ gender: male
 status: deceased
 occupations:
 - name: Navigator
-  status: current
+  status: former
 residences:
 - type: location
   slug: waford
-  status: current
+  status: former
