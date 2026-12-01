@@ -10,10 +10,13 @@ species:
 status: alive
 first_appearance:
   episode: 51
+  volume: 7
 occupations:
 - name: Carpenter
   status: current
+  revealed_chapter: 78
 ages:
 - years: 55
   period: other
   minimum: true
+  revealed_chapter: 1076

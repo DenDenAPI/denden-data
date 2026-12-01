@@ -5,10 +5,15 @@ name:
   romaji: Ēesue Muāru
 canon: manga
 status: alive
+first_appearance:
+  volume: 105
 occupations:
 - name: Okaki artisan
   status: current
+  revealed_chapter: 1076
 affiliations:
 - type: organization
   slug: marines
   status: current
+  kind: collaboration
+  revealed_chapter: 1076

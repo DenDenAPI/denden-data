@@ -7,6 +7,9 @@ canon: manga
 species:
 - animal
 status: unknown
+first_appearance:
+  volume: 66
 occupations:
 - name: Pet
   status: current
+  revealed_chapter: 664

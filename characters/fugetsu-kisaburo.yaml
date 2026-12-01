@@ -6,9 +6,12 @@ name:
 canon: manga
 gender: male
 status: unknown
+first_appearance:
+  volume: 109
 occupations:
 - name: Swordsmith
   status: current
+  revealed_chapter: 1119
 residences:
 - type: location
   slug: wano-country

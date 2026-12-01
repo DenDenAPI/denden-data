@@ -8,7 +8,11 @@ gender: male
 species:
 - human
 status: alive
+status_revealed_chapter: 1153
+first_appearance:
+  volume: 112
 residences:
 - type: location
   slug: pants-hazard
   status: current
+  revealed_chapter: 1153

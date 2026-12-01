@@ -8,15 +8,20 @@ gender: male
 species:
 - human
 status: deceased
+status_revealed_chapter: 1141
 first_appearance:
   episode: 1134
+  volume: 109
 epithets:
 - en: King of Lizards
   ja: トカゲの王
   romaji: Tokage no Ō
+  revealed_chapter: 1119
 occupations:
 - name: Pirate
   status: former
+  revealed_chapter: 1119
 heights:
 - cm: 514
   period: other
+  revealed_chapter: 1119

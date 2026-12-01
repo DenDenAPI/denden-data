@@ -8,13 +8,17 @@ gender: male
 species:
 - mink
 status: alive
+first_appearance:
+  volume: 110
 epithets:
 - en: Emperor of the Fashion World
   ja: ファッション界の帝王
   romaji: Fasshon-kai no Teiō
+  revealed_chapter: 1130
 occupations:
 - name: Fashion designer
   status: current
+  revealed_chapter: 1130
 residences:
 - type: location
   slug: nagagutsu-kingdom
