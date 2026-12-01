@@ -25,12 +25,12 @@ aliases:
   cover_until: 153
 occupations:
 - name: Pirate Captain
-  status: current
+  status: former
   revealed_chapter: 1
 affiliations:
 - type: crew
   slug: roger-pirates
-  status: current
+  status: former
   revealed_chapter: 434
 origin:
   location: loguetown

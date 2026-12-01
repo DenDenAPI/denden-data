@@ -13,8 +13,8 @@ first_appearance:
   chapter: 1162
 occupations:
 - name: Pirate Captain
-  status: current
-  revealed_chapter: 1165
+  status: former
+  revealed_chapter: 1186
 affiliations:
 - type: crew
   slug: whitebeard-pirates
@@ -22,5 +22,5 @@ affiliations:
   revealed_chapter: 1186
 - type: crew
   slug: polo-pirates
-  status: current
-  revealed_chapter: 1165
+  status: former
+  revealed_chapter: 1186

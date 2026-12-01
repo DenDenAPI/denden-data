@@ -13,11 +13,11 @@ first_appearance:
   episode: 594
 occupations:
 - name: Pet
-  status: current
-  revealed_chapter: 673
+  status: former
+  revealed_chapter: 676
 - name: Bio-Chemical weapon of mass destruction
-  status: current
-  revealed_chapter: 673
+  status: former
+  revealed_chapter: 676
 birthday:
   month: 7
   day: 18

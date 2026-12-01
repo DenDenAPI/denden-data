@@ -19,8 +19,8 @@ epithets:
   revealed_chapter: 814
 occupations:
 - name: Captain of the Guardians
-  status: current
-  revealed_chapter: 814
+  status: former
+  revealed_chapter: 877
 - name: Pirate Captain
   status: former
   revealed_chapter: 846
@@ -30,16 +30,16 @@ occupations:
 affiliations:
 - type: location
   slug: mokomo-dukedom
-  status: current
-  revealed_chapter: 814
+  status: former
+  revealed_chapter: 877
 - type: organization
   slug: guardians
-  status: current
-  revealed_chapter: 809
+  status: former
+  revealed_chapter: 877
 - type: organization
   slug: ninja-pirate-mink-samurai-alliance
-  status: current
-  revealed_chapter: 819
+  status: former
+  revealed_chapter: 877
 - type: crew
   slug: nox-pirates
   status: former
@@ -50,8 +50,8 @@ origin:
 residences:
 - type: location
   slug: zou
-  status: current
-  revealed_chapter: 814
+  status: former
+  revealed_chapter: 877
 birthday:
   month: 6
   day: 16

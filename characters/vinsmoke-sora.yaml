@@ -14,7 +14,7 @@ first_appearance:
   episode: 803
 occupations:
 - name: Queen of the Germa Kingdom
-  status: current
+  status: former
   revealed_chapter: 841
 affiliations:
 - type: organization
@@ -23,7 +23,7 @@ affiliations:
   revealed_chapter: 852
 - type: location
   slug: germa-kingdom
-  status: current
+  status: former
   revealed_chapter: 841
 birthday:
   month: 7

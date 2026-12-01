@@ -14,15 +14,15 @@ first_appearance:
   episode: 10
 occupations:
 - name: Shipwright
-  status: current
+  status: former
   revealed_chapter: 240
 - name: Pirate
-  status: current
+  status: former
   revealed_chapter: 240
 affiliations:
 - type: crew
   slug: black-cat-pirates
-  status: current
+  status: former
   revealed_chapter: 240
 origin:
   region: East Blue

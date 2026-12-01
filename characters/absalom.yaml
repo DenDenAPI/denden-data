@@ -24,22 +24,22 @@ aliases:
   revealed_chapter: 715
 occupations:
 - name: Reporter
-  status: current
-  revealed_chapter: 715
+  status: former
+  revealed_chapter: 925
 - name: Pirate
-  status: current
-  revealed_chapter: 463
+  status: former
+  revealed_chapter: 925
 - name: Soldier Zombies
-  status: current
-  revealed_chapter: 449
+  status: former
+  revealed_chapter: 483
 - name: General Zombies Commander
   status: former
   revealed_chapter: 449
 affiliations:
 - type: crew
   slug: thriller-bark-pirates
-  status: current
-  revealed_chapter: 455
+  status: former
+  revealed_chapter: 925
 origin:
   region: West Blue
   revealed_chapter: 947

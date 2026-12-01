@@ -14,19 +14,19 @@ first_appearance:
   episode: 704
 occupations:
 - name: Pirate
-  status: current
-  revealed_chapter: 765
+  status: former
+  revealed_chapter: 767
 - name: Captain
-  status: current
-  revealed_chapter: 766
+  status: former
+  revealed_chapter: 767
 - name: Marine Officer
   status: former
   revealed_chapter: 765
 affiliations:
 - type: crew
   slug: barrels-pirates
-  status: current
-  revealed_chapter: 765
+  status: former
+  revealed_chapter: 767
 - type: organization
   slug: marines
   status: former

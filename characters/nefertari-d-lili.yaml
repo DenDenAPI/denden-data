@@ -14,22 +14,22 @@ first_appearance:
   episode: 1118
 occupations:
 - name: Queen of the Arabasta Kingdom
-  status: current
-  revealed_chapter: 1084
+  status: former
+  revealed_chapter: 1085
 affiliations:
 - type: location
   slug: arabasta-kingdom
-  status: current
+  status: former
   revealed_chapter: 1116
 - type: organization
   slug: world-government
-  status: current
-  revealed_chapter: 1084
+  status: former
+  revealed_chapter: 1085
 origin:
   region: Grand Line
   revealed_chapter: 1084
 residences:
 - type: location
   slug: arabasta-kingdom
-  status: current
-  revealed_chapter: 1084
+  status: former
+  revealed_chapter: 1085

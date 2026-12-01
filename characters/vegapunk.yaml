@@ -25,8 +25,8 @@ aliases:
   revealed_chapter: 1062
 occupations:
 - name: Scientist
-  status: current
-  revealed_chapter: 684
+  status: former
+  revealed_chapter: 1113
 affiliations:
 - type: organization
   slug: mads
@@ -43,8 +43,8 @@ origin:
 residences:
 - type: location
   slug: egghead
-  status: current
-  revealed_chapter: 1061
+  status: former
+  revealed_chapter: 1113
   kind: base
 - type: location
   slug: punk-hazard

@@ -14,10 +14,10 @@ first_appearance:
   episode: 379
 occupations:
 - name: Pirate
-  status: current
+  status: former
   revealed_chapter: 487
 affiliations:
 - type: crew
   slug: rumbar-pirates
-  status: current
+  status: former
   revealed_chapter: 487

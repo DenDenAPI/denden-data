@@ -14,8 +14,8 @@ first_appearance:
   episode: 85
 occupations:
 - name: Doctor
-  status: current
-  revealed_chapter: 141
+  status: former
+  revealed_chapter: 144
 - name: Thief
   status: former
   revealed_chapter: 143
@@ -26,8 +26,8 @@ origin:
 residences:
 - type: location
   slug: drum-island
-  status: current
-  revealed_chapter: 142
+  status: former
+  revealed_chapter: 144
 birthday:
   month: 1
   day: 12

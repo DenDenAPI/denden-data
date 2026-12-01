@@ -24,30 +24,30 @@ aliases:
   revealed_chapter: 924
 occupations:
 - name: Bandit
-  status: current
-  revealed_chapter: 924
+  status: former
+  revealed_chapter: 1052
 - name: Retainer of the Kouzuki Family
-  status: current
-  revealed_chapter: 925
+  status: former
+  revealed_chapter: 1052
 - name: Yakuza Boss
   status: former
   revealed_chapter: 968
 - name: Samurai
-  status: current
-  revealed_chapter: 921
+  status: former
+  revealed_chapter: 1052
 affiliations:
 - type: organization
   slug: mt-atama-thieves
-  status: current
-  revealed_chapter: 924
+  status: former
+  revealed_chapter: 1052
 - type: organization
   slug: kouzuki-family
-  status: current
-  revealed_chapter: 925
+  status: former
+  revealed_chapter: 1052
 - type: organization
   slug: nine-red-scabbards
-  status: current
-  revealed_chapter: 939
+  status: former
+  revealed_chapter: 1052
 - type: organization
   slug: ninja-pirate-mink-samurai-alliance
   status: former

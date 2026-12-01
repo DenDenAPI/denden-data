@@ -33,24 +33,24 @@ aliases:
   cover_until: 233
 occupations:
 - name: Pirate Captain
-  status: current
-  revealed_chapter: 234
+  status: former
+  revealed_chapter: 576
 - name: Emperor
-  status: current
-  revealed_chapter: 432
+  status: former
+  revealed_chapter: 576
 affiliations:
 - type: crew
   slug: whitebeard-pirates
-  status: current
-  revealed_chapter: 159
+  status: former
+  revealed_chapter: 576
 - type: crew
   slug: rocks-pirates
   status: former
   revealed_chapter: 957
 - type: organization
   slug: four-emperors
-  status: current
-  revealed_chapter: 432
+  status: former
+  revealed_chapter: 576
 origin:
   region: Grand Line
   revealed_chapter: 909

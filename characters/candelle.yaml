@@ -13,7 +13,7 @@ first_appearance:
   chapter: 1183
 occupations:
 - name: Queen of Esperia
-  status: current
+  status: former
   revealed_chapter: 1185
 - name: Captain of Esperia Battle Convoy
   status: former
@@ -21,10 +21,10 @@ occupations:
 affiliations:
 - type: location
   slug: esperia-kingdom
-  status: current
+  status: former
   revealed_chapter: 1185
 residences:
 - type: location
   slug: esperia-kingdom
-  status: current
-  revealed_chapter: 1183
+  status: former
+  revealed_chapter: 1185

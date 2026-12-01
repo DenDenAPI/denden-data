@@ -25,7 +25,7 @@ social_ranks:
 residences:
 - type: location
   slug: mary-geoise
-  status: current
+  status: former
   revealed_chapter: 1086
 birthday:
   month: 12

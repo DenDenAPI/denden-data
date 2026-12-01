@@ -17,10 +17,10 @@ aliases:
   revealed_chapter: 190
 occupations:
 - name: Frontier Agent
-  status: current
+  status: former
   revealed_chapter: 190
 affiliations:
 - type: organization
   slug: baroque-works
-  status: current
+  status: former
   revealed_chapter: 190

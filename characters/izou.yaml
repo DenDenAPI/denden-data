@@ -17,11 +17,11 @@ occupations:
   status: former
   revealed_chapter: 586
 - name: Samurai
-  status: current
-  revealed_chapter: 962
+  status: former
+  revealed_chapter: 1052
 - name: Retainer of the Kouzuki Family
-  status: current
-  revealed_chapter: 962
+  status: former
+  revealed_chapter: 1052
 affiliations:
 - type: crew
   slug: whitebeard-pirates
@@ -29,12 +29,12 @@ affiliations:
   revealed_chapter: 553
 - type: organization
   slug: kouzuki-family
-  status: current
-  revealed_chapter: 962
+  status: former
+  revealed_chapter: 1052
 - type: organization
   slug: ninja-pirate-mink-samurai-alliance
-  status: current
-  revealed_chapter: 984
+  status: former
+  revealed_chapter: 1052
 origin:
   location: wano-country
   region: Grand Line

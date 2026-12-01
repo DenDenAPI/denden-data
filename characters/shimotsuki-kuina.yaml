@@ -13,7 +13,7 @@ first_appearance:
   episode: 2
 occupations:
 - name: Trainee Swordsman
-  status: current
+  status: former
   revealed_chapter: 5
 affiliations:
 - type: organization
@@ -26,7 +26,7 @@ origin:
 residences:
 - type: location
   slug: shimotsuki-village
-  status: current
+  status: former
   revealed_chapter: 589
 birthday:
   month: 9

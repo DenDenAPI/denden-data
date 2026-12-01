@@ -14,16 +14,16 @@ first_appearance:
   episode: 344
 occupations:
 - name: Pirate
-  status: current
-  revealed_chapter: 1153
+  status: former
+  revealed_chapter: 1161
 - name: General Zombie
-  status: current
-  revealed_chapter: 450
+  status: former
+  revealed_chapter: 481
 affiliations:
 - type: crew
   slug: thriller-bark-pirates
-  status: current
-  revealed_chapter: 450
+  status: former
+  revealed_chapter: 481
 - type: crew
   slug: rocks-pirates
   status: former

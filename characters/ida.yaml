@@ -13,8 +13,8 @@ first_appearance:
   chapter: 1153
 occupations:
 - name: Bartender
-  status: current
-  revealed_chapter: 1154
+  status: former
+  revealed_chapter: 1168
 - name: Circus Performer
   status: former
   revealed_chapter: 1153
@@ -25,8 +25,8 @@ origin:
 residences:
 - type: location
   slug: elbaph
-  status: current
-  revealed_chapter: 1153
+  status: former
+  revealed_chapter: 1168
 - type: location
   slug: bunt-kingdom
   status: former

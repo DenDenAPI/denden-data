@@ -14,12 +14,12 @@ first_appearance:
   episode: 958
 occupations:
 - name: Pirate Captain
-  status: current
+  status: former
   revealed_chapter: 957
 affiliations:
 - type: crew
   slug: rocks-pirates
-  status: current
+  status: former
   revealed_chapter: 957
 origin:
   location: god-valley

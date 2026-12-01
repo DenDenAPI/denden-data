@@ -14,5 +14,5 @@ first_appearance:
 residences:
 - type: location
   slug: god-valley
-  status: current
-  revealed_chapter: 1158
+  status: former
+  revealed_chapter: 1160

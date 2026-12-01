@@ -14,10 +14,10 @@ first_appearance:
   episode: 120
 occupations:
 - name: Soldiers
-  status: current
+  status: former
   revealed_chapter: 196
 affiliations:
 - type: organization
   slug: royal-guard
-  status: current
+  status: former
   revealed_chapter: 233

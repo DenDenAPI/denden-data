@@ -19,5 +19,5 @@ aliases:
 residences:
 - type: location
   slug: land-of-gods
-  status: current
+  status: former
   revealed_chapter: 1129

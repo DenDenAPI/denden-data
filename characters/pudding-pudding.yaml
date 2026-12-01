@@ -14,16 +14,16 @@ first_appearance:
   episode: 34
 occupations:
 - name: Marine Commodore
-  status: current
+  status: former
   revealed_chapter: 75
 affiliations:
 - type: organization
   slug: marines
-  status: current
+  status: former
   revealed_chapter: 75
 - type: location
   slug: 77th-branch
-  status: current
+  status: former
   revealed_chapter: 75
 origin:
   region: East Blue

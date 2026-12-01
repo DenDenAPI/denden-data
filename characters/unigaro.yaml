@@ -14,10 +14,10 @@ first_appearance:
   episode: 340
 occupations:
 - name: Wild Zombie
-  status: current
-  revealed_chapter: 447
+  status: former
+  revealed_chapter: 481
 affiliations:
 - type: crew
   slug: thriller-bark-pirates
-  status: current
-  revealed_chapter: 446
+  status: former
+  revealed_chapter: 481
