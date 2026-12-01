@@ -18,8 +18,8 @@ occupations:
 affiliations:
 - type: location
   slug: wano-country
-  status: current
-  revealed_chapter: 927
+  status: former
+  revealed_chapter: 1048
 - type: crew
   slug: beasts-pirates
   status: former
@@ -31,8 +31,8 @@ origin:
 residences:
 - type: location
   slug: wano-country
-  status: current
-  revealed_chapter: 927
+  status: former
+  revealed_chapter: 1048
 birthday:
   month: 9
   day: 23

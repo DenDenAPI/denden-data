@@ -32,8 +32,8 @@ aliases:
   revealed_chapter: 867
 occupations:
 - name: Child Trafficker
-  status: current
-  revealed_chapter: 867
+  status: former
+  revealed_chapter: 868
 - name: Caretaker of Sheep's House
   status: former
   revealed_chapter: 867
@@ -47,7 +47,7 @@ residences:
   revealed_chapter: 866
 - type: location
   slug: whole-cake-island
-  status: current
+  status: former
   revealed_chapter: 868
 birthday:
   month: 12

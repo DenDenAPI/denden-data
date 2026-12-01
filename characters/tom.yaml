@@ -14,13 +14,13 @@ first_appearance:
   episode: 248
 occupations:
 - name: Shipwright
-  status: current
-  revealed_chapter: 352
+  status: former
+  revealed_chapter: 379
 affiliations:
 - type: organization
   slug: toms-workers
-  status: current
-  revealed_chapter: 353
+  status: former
+  revealed_chapter: 379
 origin:
   location: ryugu-kingdom
   region: Grand Line
@@ -28,8 +28,8 @@ origin:
 residences:
 - type: location
   slug: water-7
-  status: current
-  revealed_chapter: 353
+  status: former
+  revealed_chapter: 379
 - type: location
   slug: fish-man-island
   status: former

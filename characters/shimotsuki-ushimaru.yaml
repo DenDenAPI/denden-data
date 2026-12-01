@@ -13,10 +13,10 @@ first_appearance:
   episode: 954
 occupations:
 - name: Daimyo of Ringo
-  status: current
+  status: former
   revealed_chapter: 953
 - name: Samurai
-  status: current
+  status: former
   revealed_chapter: 953
 origin:
   location: wano-country
@@ -25,7 +25,7 @@ origin:
 residences:
 - type: location
   slug: wano-country
-  status: current
+  status: former
   revealed_chapter: 953
 birthday:
   month: 11

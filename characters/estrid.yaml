@@ -11,7 +11,7 @@ first_appearance:
   chapter: 1153
 occupations:
 - name: Queen of the Warland Kingdom
-  status: current
+  status: former
   revealed_chapter: 1153
 origin:
   region: Grand Line
@@ -19,7 +19,7 @@ origin:
 residences:
 - type: location
   slug: elbaph
-  status: current
+  status: former
   revealed_chapter: 1167
 - type: location
   slug: sun-world

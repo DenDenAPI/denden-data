@@ -19,10 +19,10 @@ epithets:
   revealed_chapter: 920
 occupations:
 - name: Samurai
-  status: current
+  status: former
   revealed_chapter: 920
 - name: Daimyo
-  status: current
+  status: former
   revealed_chapter: 920
 - name: Pirate
   status: former
@@ -50,7 +50,7 @@ origin:
 residences:
 - type: location
   slug: wano-country
-  status: current
+  status: former
   revealed_chapter: 920
 birthday:
   month: 2

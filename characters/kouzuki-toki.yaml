@@ -21,6 +21,7 @@ affiliations:
   slug: amatsuki-family
   status: current
   revealed_chapter: 964
+  kind: family
 - type: crew
   slug: whitebeard-pirates
   status: former
@@ -33,8 +34,8 @@ affiliations:
 residences:
 - type: location
   slug: wano-country
-  status: current
-  revealed_chapter: 919
+  status: former
+  revealed_chapter: 928
 birthday:
   month: 1
   day: 19

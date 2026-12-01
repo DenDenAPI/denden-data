@@ -14,7 +14,7 @@ first_appearance:
   episode: 6
 occupations:
 - name: Pet Shop Owner
-  status: current
+  status: former
   revealed_chapter: 12
 origin:
   location: orange-town
@@ -23,7 +23,7 @@ origin:
 residences:
 - type: location
   slug: orange-town
-  status: current
+  status: former
   revealed_chapter: 12
 birthday:
   month: 5

@@ -14,19 +14,19 @@ first_appearance:
   episode: 581
 occupations:
 - name: Caesar's secretary
-  status: current
-  revealed_chapter: 672
+  status: former
+  revealed_chapter: 694
 - name: Doflamingo's spy
-  status: current
-  revealed_chapter: 672
+  status: former
+  revealed_chapter: 694
 - name: Pirate Officer
-  status: current
+  status: former
   revealed_chapter: 732
 affiliations:
 - type: crew
   slug: donquixote-pirates
-  status: current
-  revealed_chapter: 673
+  status: former
+  revealed_chapter: 694
 origin:
   region: North Blue
   revealed_chapter: 938

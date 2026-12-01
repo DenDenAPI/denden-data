@@ -27,12 +27,12 @@ epithets:
   revealed_chapter: 1023
 occupations:
 - name: Samurai
-  status: current
+  status: former
   revealed_chapter: 1023
 affiliations:
 - type: location
   slug: wano-country
-  status: current
+  status: former
   revealed_chapter: 1023
 - type: organization
   slug: shimotsuki-family

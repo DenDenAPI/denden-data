@@ -19,15 +19,15 @@ epithets:
   revealed_chapter: 1130
 occupations:
 - name: Retainer
-  status: current
+  status: former
   revealed_chapter: 1130
 affiliations:
 - type: organization
   slug: kurozumi-family
-  status: current
+  status: former
   revealed_chapter: 1130
 residences:
 - type: location
   slug: wano-country
-  status: current
+  status: former
   revealed_chapter: 971

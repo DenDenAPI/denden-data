@@ -14,13 +14,13 @@ first_appearance:
   episode: 579
 occupations:
 - name: Guard
-  status: current
-  revealed_chapter: 655
+  status: former
+  revealed_chapter: 656
 residences:
 - type: location
   slug: punk-hazard
-  status: current
-  revealed_chapter: 655
+  status: former
+  revealed_chapter: 656
 birthday:
   month: 6
   day: 3

@@ -20,8 +20,8 @@ aliases:
   cover_until: 762
 occupations:
 - name: Marine Commander
-  status: current
-  revealed_chapter: 764
+  status: former
+  revealed_chapter: 767
 - name: Pirate Elite Officer
   status: former
   revealed_chapter: 766
@@ -32,12 +32,12 @@ social_ranks:
 affiliations:
 - type: organization
   slug: marines
-  status: current
-  revealed_chapter: 764
+  status: former
+  revealed_chapter: 767
 - type: crew
   slug: donquixote-pirates
-  status: current
-  revealed_chapter: 761
+  status: former
+  revealed_chapter: 766
 origin:
   location: red-line
   revealed_chapter: 941

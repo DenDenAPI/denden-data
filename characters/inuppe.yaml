@@ -14,8 +14,8 @@ first_appearance:
   episode: 345
 occupations:
 - name: Wild Zombie
-  status: current
-  revealed_chapter: 451
+  status: former
+  revealed_chapter: 481
 birthday:
   month: 12
   day: 16

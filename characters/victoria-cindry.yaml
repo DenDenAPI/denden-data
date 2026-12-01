@@ -15,11 +15,11 @@ first_appearance:
   episode: 340
 occupations:
 - name: Actress
-  status: current
+  status: former
   revealed_chapter: 448
 - name: Soldier Zombie
-  status: current
-  revealed_chapter: 450
+  status: former
+  revealed_chapter: 481
 affiliations:
 - type: crew
   slug: thriller-bark-pirates

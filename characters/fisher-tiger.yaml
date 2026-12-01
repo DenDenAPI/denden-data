@@ -23,13 +23,13 @@ epithets:
   revealed_chapter: 521
 occupations:
 - name: Adventurer
-  status: current
-  revealed_chapter: 521
+  status: former
+  revealed_chapter: 609
 - name: Pirate
-  status: current
-  revealed_chapter: 521
+  status: former
+  revealed_chapter: 609
 - name: Captain
-  status: current
+  status: former
   revealed_chapter: 620
 - name: De-facto Leader of Fish-Man District
   status: former
@@ -41,7 +41,7 @@ social_ranks:
 affiliations:
 - type: crew
   slug: sun-pirates
-  status: current
+  status: former
   revealed_chapter: 620
 - type: location
   slug: fish-man-district

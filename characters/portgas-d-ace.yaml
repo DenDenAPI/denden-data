@@ -19,11 +19,11 @@ epithets:
   revealed_chapter: 159
 occupations:
 - name: 2nd Division Commander
-  status: current
-  revealed_chapter: 157
+  status: former
+  revealed_chapter: 574
 - name: Pirate
-  status: current
-  revealed_chapter: 157
+  status: former
+  revealed_chapter: 574
 - name: Captain
   status: former
   revealed_chapter: 551
@@ -36,8 +36,8 @@ occupations:
 affiliations:
 - type: crew
   slug: whitebeard-pirates
-  status: current
-  revealed_chapter: 157
+  status: former
+  revealed_chapter: 574
 - type: crew
   slug: spade-pirates
   status: former

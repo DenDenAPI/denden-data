@@ -19,5 +19,5 @@ occupations:
 residences:
 - type: location
   slug: flower-capital
-  status: current
+  status: former
   revealed_chapter: 960

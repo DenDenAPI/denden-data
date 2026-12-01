@@ -14,7 +14,7 @@ first_appearance:
   episode: 325
 occupations:
 - name: 4th Division Commander
-  status: current
+  status: former
   revealed_chapter: 440
 - name: Cook
   status: former
@@ -22,7 +22,7 @@ occupations:
 affiliations:
 - type: crew
   slug: whitebeard-pirates
-  status: current
+  status: former
   revealed_chapter: 440
 origin:
   region: North Blue

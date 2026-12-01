@@ -18,16 +18,16 @@ epithets:
   revealed_chapter: 1155
 occupations:
 - name: Pirate
-  status: current
-  revealed_chapter: 1155
+  status: former
+  revealed_chapter: 1159
 - name: Gangster
-  status: current
-  revealed_chapter: 1155
+  status: former
+  revealed_chapter: 1159
 affiliations:
 - type: crew
   slug: rocks-pirates
-  status: current
-  revealed_chapter: 1155
+  status: former
+  revealed_chapter: 1159
 origin:
   region: West Blue
   revealed_chapter: 1155

@@ -19,18 +19,18 @@ epithets:
   revealed_chapter: 286
 occupations:
 - name: Explorer
-  status: current
+  status: former
   revealed_chapter: 287
 - name: Botanist
-  status: current
+  status: former
   revealed_chapter: 288
 - name: Admiral
-  status: current
+  status: former
   revealed_chapter: 286
 affiliations:
 - type: location
   slug: lvneel-kingdom
-  status: current
+  status: former
   revealed_chapter: 292
 - type: organization
   slug: mont-blanc-family

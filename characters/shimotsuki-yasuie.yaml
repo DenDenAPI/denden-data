@@ -37,8 +37,8 @@ origin:
 residences:
 - type: location
   slug: flower-capital
-  status: current
-  revealed_chapter: 929
+  status: former
+  revealed_chapter: 942
 - type: location
   slug: hakumai
   status: former

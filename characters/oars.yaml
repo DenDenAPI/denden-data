@@ -24,16 +24,16 @@ epithets:
   revealed_chapter: 470
 occupations:
 - name: Special Zombie
-  status: current
-  revealed_chapter: 460
+  status: former
+  revealed_chapter: 481
 - name: Leader of clan of evil giants
   status: former
   revealed_chapter: 456
 affiliations:
 - type: crew
   slug: thriller-bark-pirates
-  status: current
-  revealed_chapter: 457
+  status: former
+  revealed_chapter: 481
 origin:
   region: North Blue
   revealed_chapter: 947

@@ -32,14 +32,14 @@ occupations:
   status: former
   revealed_chapter: 974
 - name: Spy of the Kurozumi Family
-  status: current
-  revealed_chapter: 974
+  status: former
+  revealed_chapter: 1030
 - name: Samurai
-  status: current
-  revealed_chapter: 700
+  status: former
+  revealed_chapter: 1030
 - name: Retainer of the Kouzuki Family
-  status: current
-  revealed_chapter: 816
+  status: former
+  revealed_chapter: 974
 affiliations:
 - type: organization
   slug: kurozumi-family
@@ -47,16 +47,16 @@ affiliations:
   revealed_chapter: 974
 - type: organization
   slug: kouzuki-family
-  status: current
-  revealed_chapter: 816
+  status: former
+  revealed_chapter: 974
 - type: organization
   slug: nine-red-scabbards
-  status: current
-  revealed_chapter: 939
+  status: former
+  revealed_chapter: 974
 - type: organization
   slug: ninja-pirate-mink-samurai-alliance
-  status: current
-  revealed_chapter: 819
+  status: former
+  revealed_chapter: 974
 - type: crew
   slug: beasts-pirates
   status: former

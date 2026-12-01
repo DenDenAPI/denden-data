@@ -19,22 +19,22 @@ epithets:
   revealed_chapter: 371
 occupations:
 - name: Marine Vice Admiral
-  status: current
+  status: former
   revealed_chapter: 1082
 - name: Marine Rear Admiral
-  status: current
-  revealed_chapter: 1002
+  status: former
+  revealed_chapter: 1082
 - name: Marine Captain
-  status: current
-  revealed_chapter: 365
+  status: former
+  revealed_chapter: 1082
 - name: Knight
   status: former
   revealed_chapter: 365
 affiliations:
 - type: organization
   slug: marines
-  status: current
-  revealed_chapter: 365
+  status: former
+  revealed_chapter: 1082
 origin:
   region: Grand Line
   revealed_chapter: 944

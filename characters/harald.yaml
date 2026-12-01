@@ -12,10 +12,10 @@ first_appearance:
   episode: 1166
 occupations:
 - name: King of the Warland Kingdom
-  status: current
+  status: former
   revealed_chapter: 1136
 - name: Knight of God
-  status: current
+  status: former
   revealed_chapter: 1168
 - name: Devoted Blade of God
   status: former
@@ -23,7 +23,7 @@ occupations:
 affiliations:
 - type: organization
   slug: knights-of-god
-  status: current
+  status: former
   revealed_chapter: 1167
 origin:
   region: Grand Line
@@ -31,5 +31,5 @@ origin:
 residences:
 - type: location
   slug: elbaph
-  status: current
+  status: former
   revealed_chapter: 1136

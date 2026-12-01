@@ -14,8 +14,8 @@ first_appearance:
 affiliations:
 - type: location
   slug: wano-country
-  status: current
-  revealed_chapter: 965
+  status: former
+  revealed_chapter: 1124
 origin:
   location: wano-country
   region: Grand Line
@@ -23,8 +23,8 @@ origin:
 residences:
 - type: location
   slug: wano-country
-  status: current
-  revealed_chapter: 971
+  status: former
+  revealed_chapter: 1124
 birthday:
   month: 8
   day: 23
@@ -37,5 +37,5 @@ heights:
   revealed_chapter: 1124
 occupations:
 - name: Biwa hōshi
-  status: current
-  revealed_chapter: 969
+  status: former
+  revealed_chapter: 1124
