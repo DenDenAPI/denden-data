@@ -4,6 +4,8 @@ name:
   ja: ササキ海賊団
   romaji: Sasaki Kaizokudan
 canon: manga
+first_appearance:
+  revealed_chapter: 1023
 status: disbanded
 captains:
 - character: sasaki

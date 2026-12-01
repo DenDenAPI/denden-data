@@ -4,6 +4,8 @@ name:
   ja: ヤキガシ島
   romaji: Yakigashi-tō
 canon: manga
+first_appearance:
+  volume: 87
 parent: totto-land
 affiliations:
 - type: crew

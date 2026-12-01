@@ -53,7 +53,8 @@ affiliations:
 origin:
   location: shade-port
   region: Grand Line
-  revealed_chapter: 931
+  revealed_chapter: 1130
+  region_revealed_chapter: 931
 residences:
 - type: location
   slug: hachinosu
