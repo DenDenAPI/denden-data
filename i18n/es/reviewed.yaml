@@ -1,4 +1,22 @@
 # Terms or codes, by glossary section, whose Spanish text a person has reviewed.
+aliases:
+- '''Gangster'' Gastino'
+- Bridge Warrior Monk
+- Elder Nyon
+- Five Elders Member
+- Giant Hat Figure
+- God
+- Grandpa Hyo
+- Granny Nyon
+- Hooded Visitor
+- Kamazo the Manslayer
+- Man in the Tavern
+- Masked Man
+- One-Legged Toy Soldier
+- Roger's Crewmate
+- Sun God
+- The Invincible Gladiator
+- Whitebeard
 arc_kinds:
 - cover_story
 - filler
@@ -70,6 +88,112 @@ character_statuses:
 - unknown
 crew_statuses:
 - disbanded
+crews:
+- A O Pirates
+- Acumate Pirates
+- Alvida Pirates
+- Amigo Pirates
+- Ancient Pirates
+- Arlong Pirates
+- BIG Pirates
+- Banzai Pirates
+- Barbar Pirates
+- Barrels Pirates
+- Barto Club
+- Bayan Pirates
+- Beardless Pirates
+- Bellamy Pirates
+- Big Mom Pirates
+- Black Cat Pirates
+- Blackbeard Pirates
+- Bluejam Pirates
+- Bonney Pirates
+- Bourgeois Pirates
+- Breed Pirates
+- Buggy Pirates
+- Buggy and Alvida Alliance
+- Camel Pirates
+- Candy Pirates
+- Caribou Pirates
+- Cook Pirates
+- Dance Pirates
+- Dondoko Pirates
+- Donquixote Pirates
+- Drake Pirates
+- Eldoraggo Pirates
+- Fake Straw Hat Crew
+- Fallen Monk Pirates
+- Fanged Toad Pirates
+- Festival Pirates
+- Fire Tank Pirates
+- Fischer's Pirates
+- Flying Pirates
+- Foxy Pirates
+- Gally Pirates
+- Ganzack Pirates
+- Gasparde Pirates
+- Golden Lion Pirates
+- Gyro Pirates
+- Hawkins Pirates
+- Heart Pirates
+- Hokahoka Pirates
+- Hunger Pirates
+- Ideo Pirates
+- Insect Pirates
+- Jellyfish Pirates
+- Kid Pirates
+- Krieg Pirates
+- Kuja Pirates
+- Little Pirates
+- Long Long Pirates
+- Macro Pirates
+- Mad Dog Pirates
+- Masira Pirates
+- Mussel Pirates
+- Mustache Pirates
+- Naguri Pirates
+- Naniwa Pirates
+- New Fish-Man Pirates
+- Night Butterfly Pirates
+- Nisenise Pirates
+- On Air Pirates
+- Opera Pirates
+- Otearai Pirates
+- Phoenix Pirates
+- Polo Pirates
+- Puddle Pirates
+- Pumpkin Pirates
+- Red Arrows Pirates
+- Red Hair Pirates
+- Rocks Pirates
+- Roger Pirates
+- Rolling Pirates
+- Roshio Pirates
+- Rumbar Pirates
+- Saruyama Alliance
+- Shoujou Pirates
+- Simon Pirates
+- Social Club
+- Space Pirates
+- Straw Hat Grand Fleet
+- Straw Hat Pirates
+- Sun Pirates
+- Sweet Pirates
+- Takotopus Pirates
+- Tearoom Pirates
+- Thriller Bark Pirates
+- Tired Pirates
+- Tomcat Pirates
+- Tongari Pirates
+- Tontatta Pirates
+- Treasure Pirates
+- Tulip Pirates
+- Usopp Pirates
+- Wetton Pirates
+- Whitebeard Pirates
+- World Pirates
+- Yes Pirates
+- Zenny Pirates
 episode_kinds:
 - regular
 - special
@@ -89,6 +213,62 @@ organization_statuses:
 - destroyed
 - disbanded
 - unknown
+organizations:
+- Accino Family
+- Amatsuki Family
+- Bavette Family
+- Bounty Hunter
+- Buggy's Delivery
+- Charlotte Family
+- Chinjao Family
+- Cidre Guild
+- Dadan Family
+- Divine Squad
+- Figarland Family
+- Five Elders
+- Four Emperors
+- Franky Family
+- Fugetsu Family
+- Galley-La Company
+- Giant Squad
+- Gorgon Sisters
+- Guardians
+- Hitaki Family
+- Hyougoro Family
+- Ikidaore Family
+- Inuarashi Musketeer Squad
+- Kouzuki Family
+- Kurokoma Family
+- Kurozumi Family
+- Kyoshiro Family
+- Laotour Bandits
+- Marines
+- Mont Blanc Family
+- Moulon Family
+- Nazawa Family
+- Neptune Family
+- Nerona Family
+- Omoino Family
+- Orenami Fanclub
+- Prison Escape Team
+- Revolutionary Army
+- Riku Family
+- Rimoshifu Family
+- Rosward Family
+- Royal Guard
+- Ruluka Government
+- Satchels Family
+- Shepherd Family
+- Shimotsuki Family
+- Super Spot-Billed Duck Troops
+- Three Great Powers
+- Thriller Bark Victim's Association
+- Umit Shipping
+- Uzuki Family
+- Vinsmoke Family
+- World Government
+- World Noble
+- Zona Family
 periods:
 - debut
 - other
@@ -136,6 +316,17 @@ sagas:
 ship_statuses:
 - destroyed
 - unknown
+ships:
+- Drum Castle Ropeway
+- Fish-Man Karate Dojo
+- Flying Gas Balloon
+- Island Ship
+- Jet Board
+- Judicial Ship
+- Marine Ships
+- Sand Sled
+- Ship
+- Totto Land Grand Fleet
 species:
 - animal
 - cyborg
