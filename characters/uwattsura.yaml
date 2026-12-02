@@ -15,6 +15,7 @@ first_appearance:
 occupations:
 - name: Waiters
   status: current
+  revealed_chapter: 936
 - name: Prisoner Mine Chief Guard
   status: current
   revealed_chapter: 936
