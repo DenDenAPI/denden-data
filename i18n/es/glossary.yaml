@@ -1,5 +1,5 @@
 aliases:
-  '''Gangster'' Gastino': Gastino 'Gánster'
+  '''Gangster'' Gastino': «Gánster» Gastino
   Ancient Robot: Robot antiguo
   Bridge Warrior Monk: Monje guerrero del puente
   Captain Porcupinefish: Capitán Pez Erizo
@@ -13,13 +13,13 @@ aliases:
   Granny Nyon: Abuela Nyon
   Hooded Visitor: Visitante encapuchado
   Iron Giant: Gigante de Hierro
-  Kamazo the Manslayer: Kamazo el Asesino de Hombres
+  Kamazo the Manslayer: Kamazo el Asesino
   Man in the Tavern: Hombre de la taberna
   Masked Man: Hombre enmascarado
   Master Demon: Maestro Demonio
   Mother Carmel: Madre Carmel
   Mountain Witch: Bruja de la Montaña
-  One-Legged Toy Soldier: Soldado de juguete cojo
+  One-Legged Toy Soldier: Soldado de juguete de una sola pierna
   Roger's Crewmate: Tripulante de Roger
   Sister Carmel: Hermana Carmel
   Skullface: Cara de Calavera
@@ -123,16 +123,16 @@ crew_statuses:
 crews:
   A O Pirates: Piratas A O
   Acumate Pirates: Piratas de Acumate
-  Alvida Pirates: Piratas de Alvida
+  Alvida Pirates: Banda Pirata de Alvida
   Amber Pirates: Piratas de Ámbar
   Amigo Pirates: Piratas Amigo
   Ancient Pirates: Piratas Antiguos
-  Arlong Pirates: Piratas de Arlong
+  Arlong Pirates: Banda Pirata de Arlong
   BIG Pirates: Piratas BIG
   Banzai Pirates: Piratas Banzai
   Barbar Pirates: Piratas Barbar
   Barrels Pirates: Piratas de Barrels
-  Barto Club: Club de Barto
+  Barto Club: Barto Club
   Bayan Pirates: Piratas de Bayan
   Beardless Pirates: Piratas Barbilampiños
   Beasts Pirates: Piratas Bestia
@@ -150,7 +150,7 @@ crews:
   Bourgeois Pirates: Piratas Burgueses
   Breed Pirates: Piratas de Breed
   Brownbeard Pirates: Piratas de Barbaparda
-  Buggy Pirates: Piratas de Buggy
+  Buggy Pirates: Banda Pirata de Buggy
   Buggy and Alvida Alliance: Alianza de Buggy y Alvida
   Bull's Eye Hit Pirates: Piratas Diana
   Camel Pirates: Piratas de Camel
@@ -159,9 +159,9 @@ crews:
   Cook Pirates: Piratas Cocineros
   Dance Pirates: Piratas del Baile
   Dondoko Pirates: Piratas Dondoko
-  Donquixote Pirates: Piratas Donquixote
+  Donquixote Pirates: Familia Donquixote
   Dr. Gero Sky Pirates: Piratas del Cielo del Dr. Gero
-  Drake Pirates: Piratas de Drake
+  Drake Pirates: Banda Pirata de Drake
   Drayke Pirates: Piratas de Drayke
   Eldoraggo Pirates: Piratas de Eldoraggo
   Endurance Curry Pirates: Piratas del Curry Aguante
@@ -171,7 +171,7 @@ crews:
   Fanged Toad Pirates: Piratas del Sapo Colmilludo
   Festival Pirates: Piratas Festival
   Fire Tank Pirates: Piratas Fire Tank
-  Fischer's Pirates: Piratas de Fischer
+  Fischer's Pirates: Piratas de Fischer's
   Flying Pirates: Piratas Voladores
   Foxy Pirates: Piratas de Foxy
   Gally Pirates: Piratas de Gally
@@ -186,14 +186,14 @@ crews:
   Handai Pirates: Piratas de Handai
   Happo Navy: Armada Happo
   Hawkins Pirates: Piratas de Hawkins
-  Heart Pirates: Piratas del Corazón
+  Heart Pirates: Banda Pirata Heart
   Hokahoka Pirates: Piratas Hokahoka
   Hunger Pirates: Piratas Hambrientos
   Ideo Pirates: Piratas de Ideo
   Insect Pirates: Piratas Insecto
   Jellyfish Pirates: Piratas Medusa
   Kalik Pirates: Piratas de Kalik
-  Kid Pirates: Piratas de Kid
+  Kid Pirates: Banda Pirata de Kid
   Krieg Pirates: Piratas de Krieg
   Kuja Pirates: Piratas Kuja
   Little Pirates: Piratas Pequeños
@@ -210,7 +210,7 @@ crews:
   Naguri Pirates: Piratas Naguri
   Naniwa Pirates: Piratas Naniwa
   New Donquixote Family: Nueva Familia Donquixote
-  New Fish-Man Pirates: Nuevos Piratas Gyojin
+  New Fish-Man Pirates: Banda Pirata de los Nuevos Hombres Pez
   New Giant Warrior Pirates: Nuevos Piratas Guerreros Gigantes
   Night Butterfly Pirates: Piratas Mariposa Nocturna
   Niho Navy: Armada Niho
@@ -225,12 +225,12 @@ crews:
   Puddle Pirates: Piratas Charco
   Pumpkin Pirates: Piratas Calabaza
   Red Arrows Pirates: Piratas Flechas Rojas
-  Red Hair Pirates: Piratas del Pelirrojo
-  Rocks Pirates: Piratas de Rocks
-  Roger Pirates: Piratas de Roger
+  Red Hair Pirates: Banda Pirata del Pelirrojo
+  Rocks Pirates: Banda Pirata de Rocks
+  Roger Pirates: Banda Pirata de Roger
   Rolling Pirates: Piratas Rolling
   Roshio Pirates: Piratas de Roshio
-  Rumbar Pirates: Piratas de Rumbar
+  Rumbar Pirates: Banda Pirata Rumbar
   Saruyama Alliance: Alianza Saruyama
   Sasaki Pirates: Piratas de Sasaki
   Schneider Pirates: Piratas de Schneider
@@ -243,8 +243,8 @@ crews:
   Space Pirates: Piratas Espaciales
   Spade Pirates: Piratas de Picas
   Spicy Spice Pirates: Piratas Especia Picante
-  Straw Hat Grand Fleet: Gran Flota del Sombrero de Paja
-  Straw Hat Pirates: Piratas del Sombrero de Paja
+  Straw Hat Grand Fleet: Gran Banda del Sombrero de Paja
+  Straw Hat Pirates: Banda del Sombrero de Paja
   Sun Pirates: Piratas del Sol
   Sweet Pirates: Piratas Dulces
   Takotopus Pirates: Piratas Takotopus
@@ -260,7 +260,7 @@ crews:
   Tutor Pirates: Piratas Sabelotodo
   Usopp Pirates: Piratas de Usopp
   Wetton Pirates: Piratas de Wetton
-  Whitebeard Pirates: Piratas de Barbablanca
+  Whitebeard Pirates: Banda de Piratas Barbablanca
   Who's-Who Pirates: Piratas de Who's-Who
   World Pirates: Piratas World
   Yes Pirates: Piratas Yes
@@ -3165,7 +3165,7 @@ organizations:
   Amatsuki Family: Familia Amatsuki
   Bavette Family: Familia Bavette
   Bounty Hunter: Cazarrecompensas
-  Buggy's Delivery: Reparto de Buggy
+  Buggy's Delivery: Buggy's Delivery
   Bürst Lab: Laboratorio Bürst
   Cefran Zaibatsu: Zaibatsu Cefran
   Charlotte Family: Familia Charlotte
@@ -3230,8 +3230,8 @@ organizations:
   Shepherd Family: Familia Shepherd
   Shimotsuki Family: Familia Shimotsuki
   Small Bird Delivery: Correo Pajarito
-  Super Spot-Billed Duck Troops: Tropa de Súper Patos Carolinos
-  Three Great Powers: Tres Grandes Poderes
+  Super Spot-Billed Duck Troops: Escuadrón de Superpatos
+  Three Great Powers: Tres Grandes Potencias
   Thriller Bark Victim's Association: Asociación de Víctimas de Thriller Bark
   Umit Shipping: Naviera Umit
   Uzuki Family: Familia Uzuki
@@ -3294,7 +3294,7 @@ ship_statuses:
 ships:
   Dial Boat: Barco de dials
   Drum Castle Ropeway: Teleférico del Castillo de Drum
-  Fish-Man Karate Dojo: Dojo de Kárate Gyojin
+  Fish-Man Karate Dojo: Dojo de kárate de los hombres-pez
   Flying Dutchman: Holandés Errante
   Flying Gas Balloon: Globo de gas volador
   Iron Pirate "General Franky": Pirata de Hierro «General Franky»
