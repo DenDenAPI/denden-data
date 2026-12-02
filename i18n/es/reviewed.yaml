@@ -208,6 +208,86 @@ fruit_types:
 genders:
 - female
 - male
+locations:
+- 100% Island
+- 2000 Year Island
+- Arabasta Kingdom
+- Atarashi Island
+- Banaro Island
+- Blacksmith Village
+- Boin Archipelago
+- Bunt Kingdom
+- Cacao Island
+- Cactus Island
+- Cactus Saloon
+- Clockwork Island
+- Cocoyasi Village
+- Conomi Islands
+- Corrida Colosseum
+- Crescent Island
+- Dock Island
+- Drum Castle
+- Elbaph
+- Enkai Island
+- Esperia Kingdom
+- Fish-Man District
+- Fish-Man Island
+- Florian Triangle
+- Flower Hill
+- Foosha Village
+- Franky House
+- Fron Island
+- Gartel Island
+- Gates of Justice
+- Gecko Islands
+- Germa Kingdom
+- Gray Terminal
+- Hyoutan Island
+- Ice Island
+- Iceberg Island
+- Ilisia Kingdom
+- Jewel Ice Sheet
+- Kano Country
+- Karai Bari Island
+- Kuen Village
+- Little East Blue
+- Loving Island
+- Mary Geoise
+- Mirro-World
+- Mogaro Kingdom
+- Momoiro Island
+- Moon
+- Mt. Kintoki
+- Mt. Mauri
+- Namakura Island
+- Nanimonai Island
+- Nazawaka City
+- New World
+- Owl Library
+- Pangaea Castle
+- Potato Island
+- Raijin Island
+- Reverse Mountain
+- Risky Red Island
+- Rommel Kingdom
+- Roshwan Kingdom
+- Rubeck Island
+- SMILE Factory
+- Sabaody Archipelago
+- Sabaody Park
+- Shakky's Rip-off Bar
+- Standing Kingdom
+- Swallow Island
+- Sword Obsessed Branch
+- Third Research Institute
+- Tomb of the Kings
+- Twin Cape
+- Vodka Kingdom
+- Wano Country
+- Warship Island
+- Water 7
+- Whole Cake Chateau
+- Whole Cake Island
 organization_statuses:
 - active
 - destroyed
