@@ -33,17 +33,17 @@ arc_kinds:
   cover_story: Historia de portada
   filler: Relleno
   special: Especial
-  story: Historia
+  story: Historia principal
 arcs:
   '"Gang" Bege''s Oh My Family': Oh My Family de "Gang" Bege
-  Ace's Great Blackbeard Search: La gran búsqueda de Barbanegra de Ace
+  Ace's Great Blackbeard Search: Ace a la caza de Barbanegra
   Amazon Lily Arc: Arco de Amazon Lily
   Arabasta Arc: Arco de Arabasta
   Arlong Park Arc: Arco de Arlong Park
   Baratie Arc: Arco del Baratie
   Boss Luffy Historical Special: Especial histórico del Jefe Luffy
   Buggy's Crew Adventure Chronicles: Crónicas de aventuras de la tripulación de Buggy
-  CP9's Independent Report: Informe independiente del CP9
+  CP9's Independent Report: Informe del CP9 fuera de misión
   Caesar Retrieval Arc: Arco de la recuperación de Caesar
   Caribou's Kehihihihi in the New World: El Kehihihihi de Caribou en el Nuevo Mundo
   Cidre Guild Arc: Arco del Gremio Cidre
@@ -51,15 +51,15 @@ arcs:
   Dressrosa Arc: Arco de Dressrosa
   Drum Island Arc: Arco de la Isla de Drum
   Egghead Arc: Arco de Egghead
-  Elbaph Arc: Arco de Elbaph
-  Enel's Great Space Operations: Las grandes operaciones espaciales de Enel
+  Elbaph Arc: Arco de Elbaf
+  Enel's Great Space Operations: La gran operación espacial de Enel
   Enies Lobby Arc: Arco de Enies Lobby
-  Fish-Man Island Arc: Arco de la Isla Gyojin
+  Fish-Man Island Arc: Arco de la Isla de los Hombres Pez
   Foxy's Return Arc: Arco del regreso de Foxy
   From the Decks of the World: Desde las cubiertas del mundo
-  'From the Decks of the World: The 500,000,000 Man Arc': 'Desde las cubiertas del mundo: arco del hombre de 500.000.000'
+  'From the Decks of the World: The 500,000,000 Man Arc': 'Desde las cubiertas del mundo: el hombre de 500 millones'
   G-8 Arc: Arco de G-8
-  Gedatsu's Accidental Blue-Sea Life: La vida accidental de Gedatsu en el Mar Azul
+  Gedatsu's Accidental Blue-Sea Life: La vida descuidada de Gedatsu en el Mar Azul
   Germa 66's Ahh... An Emotionless Excursion: 'Germa 66: Ahh... una excursión sin emociones'
   Goat Island Arc: Arco de la Isla de la Cabra
   Hatchan's Sea-Floor Stroll: El paseo de Hatchan por el fondo del mar
@@ -72,11 +72,11 @@ arcs:
   Little Garden Arc: Arco de Little Garden
   Loguetown Arc: Arco de Loguetown
   Long Ring Long Land Arc: Arco de Long Ring Long Land
-  Marine Rookie Arc: Arco del novato de la Marina
+  Marine Rookie Arc: Arco de los novatos de la Marina
   Marineford Arc: Arco de Marineford
   'Miss Goldenweek''s "Operation: Meet Baroque Works"': '"Operación: encuentro con Baroque Works" de Miss Goldenweek'
   Ocean's Dream Arc: Arco del sueño del océano
-  Oni Child Yamato's Golden Harvest Surrogate Pilgrimage: La peregrinación sustituta de la cosecha dorada de Yamato, la Hija del Oni
+  Oni Child Yamato's Golden Harvest Surrogate Pilgrimage: Yamato y el peregrinaje por encargo a los santuarios de Inari
   Orange Town Arc: Arco de Orange Town
   Post-Arabasta Arc: Arco posterior a Arabasta
   Post-Enies Lobby Arc: Arco posterior a Enies Lobby
@@ -86,27 +86,27 @@ arcs:
   Reverse Mountain Arc: Arco de Reverse Mountain
   Romance Dawn Arc: Arco de Romance Dawn
   Ruluka Island Arc: Arco de la Isla Ruluka
-  Sabaody Archipelago Arc: Arco del Archipiélago Sabaody
+  Sabaody Archipelago Arc: Arco del archipiélago de Sabaody
   Silver Mine Arc: Arco de la Mina de Plata
   Skypiea Arc: Arco de Skypiea
   Solo Journey of Jinbe, Knight of the Sea: El viaje en solitario de Jinbe, el Caballero del Mar
   Spa Island Arc: Arco de Spa Island
-  Straw Hat's Separation Serial: Serie de la separación de los Sombreros de Paja
+  Straw Hat's Separation Serial: Las aventuras de los Sombreros de Paja por separado
   Syrup Village Arc: Arco de la Villa Syrup
-  The Stories of the Self-Proclaimed Straw Hat Grand Fleet: Historias de la autoproclamada Gran Flota de Sombrero de Paja
+  The Stories of the Self-Proclaimed Straw Hat Grand Fleet: Historias de la autoproclamada Gran Flota del Sombrero de Paja
   Thriller Bark Arc: Arco de Thriller Bark
   Uta's Past Arc: Arco del pasado de Uta
   Wano Country Arc: Arco del País de Wano
-  Wapol's Omnivorous Hurrah: El hurra omnívoro de Wapol
+  Wapol's Omnivorous Hurrah: ¡Viva la dieta omnívora de Wapol!
   Warship Island Arc: Arco de la Isla del Buque de Guerra
-  Water 7 Arc: Arco de Water 7
+  Water 7 Arc: Arco de Water Seven
   Where They Are Now: Dónde están ahora
   Whisky Peak Arc: Arco de Whisky Peak
   Whole Cake Island Arc: Arco de Whole Cake Island
   Z's Ambition Arc: Arco de la ambición de Z
   Zou Arc: Arco de Zou
 canons:
-  anime_only: Solo anime
+  anime_only: Solo en el anime
   manga: Manga
   movie: Película
   other: Otro
@@ -3248,7 +3248,7 @@ periods:
   pre_timeskip: Antes del salto temporal
 regions:
   Branch Route 8 (Sun World): Ruta Secundaria 8 (Mundo del Sol)
-  Coral Hill: Coral Hill
+  Coral Hill: Colina de Coral
   East Blue: East Blue
   Grand Line: Grand Line
   North Blue: North Blue
@@ -3257,7 +3257,7 @@ regions:
   Sea Floor: Fondo marino
   Sky Island: Isla del Cielo
   South Blue: South Blue
-  Underworld (Elbaph): Inframundo (Elbaph)
+  Underworld (Elbaph): Inframundo (Elbaf)
   West Blue: West Blue
 relation_kinds:
   alliance: Alianza
@@ -3280,13 +3280,13 @@ sagas:
   Arabasta Saga: Saga de Arabasta
   Dressrosa Saga: Saga de Dressrosa
   East Blue Saga: Saga del East Blue
-  Final Saga: Saga Final
-  Fish-Man Island Saga: Saga de la Isla Gyojin
-  Sky Island Saga: Saga de Skypiea
+  Final Saga: Saga final
+  Fish-Man Island Saga: Saga de la Isla de los Hombres Pez
+  Sky Island Saga: Saga de la Isla del Cielo
   Summit War Saga: Saga de la Guerra de Marineford
   Thriller Bark Saga: Saga de Thriller Bark
   Wano Country Saga: Saga del País de Wano
-  Water 7 Saga: Saga de Water 7
+  Water 7 Saga: Saga de Water Seven
   Whole Cake Island Saga: Saga de Whole Cake Island
 ship_statuses:
   destroyed: Destruido
@@ -3316,7 +3316,9 @@ species:
   dwarf:
   - Enano
   - Enana
-  fish_man: Gyojin
+  fish_man:
+  - Hombre-pez
+  - Mujer-pez
   giant: Gigante
   homie: Homie
   human:
@@ -3325,8 +3327,8 @@ species:
   hybrid:
   - Híbrido
   - Híbrida
-  longarm: Brazos Largos
-  longleg: Piernas Largas
+  longarm: Tribu de brazos largos
+  longleg: Tribu de piernas largas
   lunarian:
   - Lunariano
   - Lunariana
@@ -3340,5 +3342,5 @@ species:
   skypiean:
   - Skypiano
   - Skypiana
-  snakeneck: Cuello de Serpiente
+  snakeneck: Tribu de cuellos de serpiente
   zombie: Zombi
