@@ -1949,7 +1949,7 @@ occupations:
   - Emperatriz de los bajos fondos
   Empress of Amazon Lily: Emperatriz de Amazon Lily
   Empress of the Underworld: Emperatriz de los bajos fondos
-  Ensign: Alférez
+  Ensign: Alférez de fragata
   Environmental Minister:
   - Ministro de Medio Ambiente
   - Ministra de Medio Ambiente
@@ -2326,23 +2326,25 @@ occupations:
   Mansion Owner:
   - Dueño de una mansión
   - Dueña de una mansión
-  Marine: Marine
+  Marine: Miembro de la Marina
   Marine Admiral: Almirante de la Marina
   Marine Captain:
-  - Capitán de la Marina
-  - Capitana de la Marina
+  - Capitán de navío de la Marina
+  - Capitana de navío de la Marina
   Marine Chief Petty Officer:
   - Suboficial jefe de la Marina
   - Suboficial jefa de la Marina
-  Marine Commander: Comandante de la Marina
+  Marine Commander:
+  - Capitán de fragata de la Marina
+  - Capitana de fragata de la Marina
   Marine Commodore:
   - Comodoro de la Marina
   - Comodora de la Marina
-  Marine Ensign: Alférez de la Marina
+  Marine Ensign: Alférez de fragata de la Marina
   Marine Instructor:
   - Instructor de la Marina
   - Instructora de la Marina
-  Marine Lieutenant: Teniente de la Marina
+  Marine Lieutenant: Teniente de navío de la Marina
   Marine Lieutenant Commander:
   - Capitán de corbeta de la Marina
   - Capitana de corbeta de la Marina
@@ -2351,7 +2353,7 @@ occupations:
   Marine Photography Department chief:
   - Jefe del Departamento de Fotografía de la Marina
   - Jefa del Departamento de Fotografía de la Marina
-  Marine Rear Admiral: Contraalmirante de la Marina
+  Marine Rear Admiral: Contralmirante de la Marina
   Marine Seaman First Class:
   - Marinero de primera de la Marina
   - Marinera de primera de la Marina
@@ -2378,19 +2380,21 @@ occupations:
   - Alcalde de Ruluka
   - Alcaldesa de Ruluka
   Mayor of Water 7:
-  - Alcalde de Water 7
-  - Alcaldesa de Water 7
+  - Alcalde de Water Seven
+  - Alcaldesa de Water Seven
   Mayor of Whisky Peak:
   - Alcalde de Whisky Peak
   - Alcaldesa de Whisky Peak
-  Maître d'hôtel: Maître
+  Maître d'hôtel:
+  - Jefe de sala
+  - Jefa de sala
   Mechanic:
   - Mecánico
   - Mecánica
   Medical student: Estudiante de medicina
   Member of the Divine Squad: Miembro del Escuadrón Divino
   Member of the Kouzuki Family Oniwabanshu: Miembro de los Oniwabanshu de la Familia Kozuki
-  Member of the Super Spot-Billed Duck Troops: Miembro de las Tropas de Súper Patos Moteados
+  Member of the Super Spot-Billed Duck Troops: Miembro del Escuadrón de Superpatos
   Mercenaries:
   - Mercenarios
   - Mercenarias
@@ -2403,110 +2407,110 @@ occupations:
   - Cultivador de mandarinas
   - Cultivadora de mandarinas
   Minister of Agar:
-  - Ministro del Agar
-  - Ministra del Agar
+  - Ministro del agar
+  - Ministra del agar
   Minister of Alcohol:
-  - Ministro del Alcohol
-  - Ministra del Alcohol
+  - Ministro del alcohol
+  - Ministra del alcohol
   Minister of Beans:
-  - Ministro de las Judías
-  - Ministra de las Judías
+  - Ministro de las judías
+  - Ministra de las judías
   Minister of Biscuit:
-  - Ministro de las Galletas
-  - Ministra de las Galletas
+  - Ministro de las galletas
+  - Ministra de las galletas
   Minister of Browned Food:
-  - Ministro de los Dorados
-  - Ministra de los Dorados
+  - Ministro de los alimentos dorados
+  - Ministra de los alimentos dorados
   Minister of Butter:
-  - Ministro de la Mantequilla
-  - Ministra de la Mantequilla
+  - Ministro de la mantequilla
+  - Ministra de la mantequilla
   Minister of Candy:
-  - Ministro de los Caramelos
-  - Ministra de los Caramelos
+  - Ministro de los caramelos
+  - Ministra de los caramelos
   Minister of Cheese:
-  - Ministro del Queso
-  - Ministra del Queso
+  - Ministro del queso
+  - Ministra del queso
   Minister of Chocolate:
-  - Ministro del Chocolate
-  - Ministra del Chocolate
+  - Ministro del chocolate
+  - Ministra del chocolate
   Minister of Design:
-  - Ministro de Diseño
-  - Ministra de Diseño
+  - Ministro de diseño
+  - Ministra de diseño
   Minister of Eggs:
-  - Ministro de los Huevos
-  - Ministra de los Huevos
+  - Ministro de los huevos
+  - Ministra de los huevos
   Minister of Essence:
-  - Ministro de las Esencias
-  - Ministra de las Esencias
+  - Ministro de las esencias
+  - Ministra de las esencias
   Minister of Finance:
-  - Ministro de Finanzas
-  - Ministra de Finanzas
+  - Ministro de finanzas
+  - Ministra de finanzas
   Minister of Flour:
-  - Ministro de la Harina
-  - Ministra de la Harina
+  - Ministro de la harina
+  - Ministra de la harina
   Minister of Fries:
-  - Ministro de los Fritos
-  - Ministra de los Fritos
+  - Ministro de los fritos
+  - Ministra de los fritos
   Minister of Fruits:
-  - Ministro de las Frutas
-  - Ministra de las Frutas
+  - Ministro de las frutas
+  - Ministra de las frutas
   Minister of Gelato:
-  - Ministro del Helado
-  - Ministra del Helado
+  - Ministro del helado
+  - Ministra del helado
   Minister of Honey:
-  - Ministro de la Miel
-  - Ministra de la Miel
+  - Ministro de la miel
+  - Ministra de la miel
   Minister of Jam:
-  - Ministro de la Mermelada
-  - Ministra de la Mermelada
+  - Ministro de la mermelada
+  - Ministra de la mermelada
   Minister of Juice:
-  - Ministro del Zumo
-  - Ministra del Zumo
+  - Ministro del zumo
+  - Ministra del zumo
   Minister of Love:
-  - Ministro del Amor
-  - Ministra del Amor
+  - Ministro del amor
+  - Ministra del amor
   Minister of Meringue:
-  - Ministro del Merengue
-  - Ministra del Merengue
+  - Ministro del merengue
+  - Ministra del merengue
   Minister of Mix:
-  - Ministro de las Mezclas
-  - Ministra de las Mezclas
+  - Ministro de las mezclas
+  - Ministra de las mezclas
   Minister of Nuts:
-  - Ministro de los Frutos Secos
-  - Ministra de los Frutos Secos
+  - Ministro de los frutos secos
+  - Ministra de los frutos secos
   Minister of Pie:
-  - Ministro de las Tartas
-  - Ministra de las Tartas
+  - Ministro de las tartas
+  - Ministra de las tartas
   Minister of Puff:
-  - Ministro del Hojaldre
-  - Ministra del Hojaldre
+  - Ministro de los bizcochos esponjosos
+  - Ministra de los bizcochos esponjosos
   Minister of Ryugu Kingdom:
   - Ministro del Reino Ryugu
   - Ministra del Reino Ryugu
   Minister of Seeds:
-  - Ministro de las Semillas
-  - Ministra de las Semillas
+  - Ministro de las semillas
+  - Ministra de las semillas
   Minister of Tableware:
-  - Ministro de la Vajilla
-  - Ministra de la Vajilla
+  - Ministro de la vajilla
+  - Ministra de la vajilla
   Minister of Tasting:
-  - Ministro de la Degustación
-  - Ministra de la Degustación
+  - Ministro de la degustación
+  - Ministra de la degustación
   Minister of Tea:
-  - Ministro del Té
-  - Ministra del Té
+  - Ministro del té
+  - Ministra del té
   Minister of Toppings:
-  - Ministro de las Coberturas
-  - Ministra de las Coberturas
+  - Ministro de las coberturas
+  - Ministra de las coberturas
   Minister of Transport:
-  - Ministro de Transportes
-  - Ministra de Transportes
+  - Ministro de transportes
+  - Ministra de transportes
   Minister of Whipped Cream:
-  - Ministro de la Nata Montada
-  - Ministra de la Nata Montada
+  - Ministro de la nata montada
+  - Ministra de la nata montada
   Minister of Yeast:
-  - Ministro de la Levadura
-  - Ministra de la Levadura
+  - Ministro de la levadura
+  - Ministra de la levadura
   Miss Skypiea: Miss Skypiea
   Miss Universe: Miss Universo
   Mobster: Gánster
@@ -2613,8 +2617,8 @@ occupations:
   - Capitán pirata
   - Capitana pirata
   Pirate Captain/Admiral:
-  - Capitán y almirante pirata
-  - Capitana y almirante pirata
+  - Capitán o almirante pirata
+  - Capitana o almirante pirata
   Pirate Elite Officer: Oficial de élite pirata
   Pirate Executive Officer:
   - Oficial ejecutivo pirata
@@ -2624,9 +2628,7 @@ occupations:
   - Pirata apostadora
   Pirate Guru: Gurú pirata
   Pirate Officer: Oficial pirata
-  Pirate Ship Caretaker:
-  - Cuidador de barco pirata
-  - Cuidadora de barco pirata
+  Pirate Ship Caretaker: Grumete de un barco pirata
   Pirate Smuggler: Pirata contrabandista
   Pirate Special Officer: Oficial especial pirata
   Pirates: Piratas
@@ -2674,8 +2676,8 @@ occupations:
   - Jefe del campo de trabajos forzados
   - Jefa del campo de trabajos forzados
   Prison Warden:
-  - Alcaide de prisión
-  - Alcaidesa de prisión
+  - Alcaide
+  - Alcaidesa
   Prisoner:
   - Prisionero
   - Prisionera
@@ -2720,7 +2722,7 @@ occupations:
   Queen of Totto Land: Reina de Totto Land
   Queen of the Arabasta Kingdom: Reina del Reino de Arabasta
   Queen of the Bestland Kingdom: Reina del Reino de Bestland
-  Queen of the Evil Black Drum Kingdom: Reina del Malvado Reino de Black Drum
+  Queen of the Evil Black Drum Kingdom: Reina del Reino Malvado del Tambor Negro
   Queen of the Frauce Kingdom: Reina del Reino de Frauce
   Queen of the Germa Kingdom: Reina del Reino de Germa
   Queen of the Gingapore Kingdom: Reina del Reino de Gingapore
@@ -2738,7 +2740,7 @@ occupations:
   - Capitana de abordaje de los Piratas de Wetton
   Rain Dinners manager: Gerente de Rain Dinners
   Ramune Saleswoman: Vendedora de ramune
-  Rear Admiral: Contraalmirante
+  Rear Admiral: Contralmirante
   Rebel: Rebelde
   Rebel Army leader: Líder del Ejército Rebelde
   Recon Squad: Escuadrón de reconocimiento
