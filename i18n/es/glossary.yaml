@@ -283,36 +283,36 @@ devil_fruits:
   Bind-Bind Fruit: Fruta Ori Ori
   'Bird-Bird Fruit, Model: Albatross': Fruta Tori Tori, modelo Albatros
   'Bird-Bird Fruit, Model: Eagle': Fruta Tori Tori, modelo Águila
-  'Bird-Bird Fruit, Model: Falcon': Fruta Tori Tori, modelo Halcón
+  'Bird-Bird Fruit, Model: Falcon': Fruta Pájaro Pájaro, modelo Halcón
   'Bird-Bird Fruit, Model: Phoenix': Fruta Tori Tori, modelo Fénix
   Bis-Bis Fruit: Fruta Bisu Bisu
-  Bomb-Bomb Fruit: Fruta Bomu Bomu
+  Bomb-Bomb Fruit: Fruta Bomba Bomba
   Book-Book Fruit: Fruta Buku Buku
   Brain-Brain Fruit: Fruta Nomi Nomi
   Brush-Brush Fruit: Fruta Fude Fude
-  Bubble-Bubble Fruit: Fruta Awa Awa
-  'Bug-Bug Fruit, Model: Hornet': Fruta Mushi Mushi, modelo Suzumebachi
-  'Bug-Bug Fruit, Model: Rhinoceros beetle': Fruta Mushi Mushi, modelo Kabutomushi
+  Bubble-Bubble Fruit: Fruta Espuma Espuma
+  'Bug-Bug Fruit, Model: Hornet': Fruta Mushi Mushi, modelo Avispón
+  'Bug-Bug Fruit, Model: Rhinoceros beetle': Fruta Mushi Mushi, modelo Escarabajo rinoceronte
   Butter-Butter Fruit: Fruta Bata Bata
   Calm-Calm Fruit: Fruta Nagi Nagi
   Castle-Castle Fruit: Fruta Shiro Shiro
-  'Cat-Cat Fruit, Model: Leopard': Fruta Neko Neko, modelo Leopardo
+  'Cat-Cat Fruit, Model: Leopard': Fruta Felino Felino, modelo Leopardo
   'Cat-Cat Fruit, Model: Saber-Toothed Tiger': Fruta Neko Neko, modelo Tigre Dientes de Sable
   Chain-Chain Fruit: Fruta Jara Jara
-  Chop-Chop Fruit: Fruta Bara Bara
+  Chop-Chop Fruit: Fruta Dispersa Dispersa
   Chuni Chuni no Mi: Fruta Chuni Chuni
   Clank-Clank Fruit: Fruta Gasha Gasha
-  Clear-Clear Fruit: Fruta Suke Suke
-  Clone-Clone Fruit: Fruta Mane Mane
+  Clear-Clear Fruit: Fruta Invisible Invisible
+  Clone-Clone Fruit: Fruta Copia Copia
   Color-Color Fruit: Fruta Iro Iro
   Cook-Cook Fruit: Fruta Kuku Kuku
   Cream-Cream Fruit: Fruta Kuri Kuri
   Cube-Cube Fruit: Fruta Kyubu Kyubu
-  Dark-Dark Fruit: Fruta Yami Yami
+  Dark-Dark Fruit: Fruta Oscuridad Oscuridad
   Deri Deri no Mi: Fruta Deri Deri
-  Dice-Dice Fruit: Fruta Supa Supa
+  Dice-Dice Fruit: Fruta Corte Corte
   'Dog-Dog Fruit, Model: Hound': Fruta Inu Inu, modelo Sabueso
-  'Dog-Dog Fruit, Model: Jackal': Fruta Inu Inu, modelo Chacal
+  'Dog-Dog Fruit, Model: Jackal': Fruta Perro Perro, modelo Chacal
   'Dog-Dog Fruit, Model: Nine Tailed Fox': Fruta Inu Inu, modelo Kyubi no Kitsune
   'Dog-Dog Fruit, Model: Okuchi-no-Makami': Fruta Inu Inu, modelo Okuchi no Makami
   'Dog-Dog Fruit, Model: Tanuki': Fruta Inu Inu, modelo Tanuki
@@ -330,7 +330,7 @@ devil_fruits:
   Eleph-Eleph Fruit: Fruta Zou Zou
   'Eleph-Eleph Fruit, Model: Mammoth': Fruta Zou Zou, modelo Mamut
   'Fish-Fish Fruit, Model: Azure Dragon': Fruta Uo Uo, modelo Seiryu
-  Flame-Flame Fruit: Fruta Mera Mera
+  Flame-Flame Fruit: Fruta Fuego Fuego
   Float-Float Fruit: Fruta Fuwa Fuwa
   Garb-Garb Jutsu: Fruta Fuku Fuku
   Gas-Gas Fruit: Fruta Gasu Gasu
@@ -342,8 +342,8 @@ devil_fruits:
   Goe Goe Fruit: Fruta Goe Goe
   Gol-Gol Fruit: Fruta Goru Goru
   Grab-Grab Fruit: Fruta Kote Kote
-  Gum-Gum Fruit: Fruta Gomu Gomu
-  Hana-Hana Fruit: Fruta Hana Hana
+  Gum-Gum Fruit: Fruta Goma Goma
+  Hana-Hana Fruit: Fruta Flor Flor
   Hard-Hard Fruit: Fruta Kachi Kachi
   Heal-Heal Fruit: Fruta Chiyu Chiyu
   Heat-Heat Fruit: Fruta Netsu Netsu
@@ -355,8 +355,8 @@ devil_fruits:
   Horse-Horse Fruit: Fruta Uma Uma
   'Horse-Horse Fruit, Model: Pegasus': Fruta Uma Uma, modelo Pegaso
   Hot-Hot Fruit: Fruta Atsu Atsu
-  Huge-Huge Fruit: Fruta Deka Deka
-  Human-Human Fruit: Fruta Hito Hito
+  Huge-Huge Fruit: Fruta Gigante Gigante
+  Human-Human Fruit: Fruta Hombre Hombre
   'Human-Human Fruit, Model: Buddha': Fruta Hito Hito, modelo Daibutsu
   'Human-Human Fruit, Model: Nika': Fruta Hito Hito, modelo Nika
   'Human-Human Fruit, Model: Onyudo': Fruta Hito Hito, modelo Onyudo
@@ -365,13 +365,13 @@ devil_fruits:
   'Inu Inu no Mi, Model: Bake-danuki': Fruta Inu Inu, modelo Bake-danuki
   Isle-Isle Fruit: Fruta Shima Shima
   Jacket-Jacket Fruit: Fruta Jake Jake
-  Kilo-Kilo Fruit: Fruta Kiro Kiro
+  Kilo-Kilo Fruit: Fruta Kilo Kilo
   Kone Kone no Mi: Fruta Kone Kone
   Kopi Kopi no Mi: Fruta Kopi Kopi
   Kyara Kyara no Mi: Fruta Kyara Kyara
-  Lick-Lick Fruit: Fruta Pero Pero
+  Lick-Lick Fruit: Fruta Chupa Chupa
   Liquid Fruit: Fruta Toro Toro
-  Love-Love Fruit: Fruta Mero Mero
+  Love-Love Fruit: Fruta Dulce Dulce
   Luck-Luck Fruit: Fruta Raki Raki
   Mabo Mabo no Mi: Fruta Mabo Mabo
   Mag-Mag Fruit: Fruta Magu Magu
@@ -390,20 +390,20 @@ devil_fruits:
   Mono Mono no Mi: Fruta Mono Mono
   More-More Fruit: Fruta Moa Moa
   Mosa Mosa no Mi: Fruta Mosa Mosa
-  Munch-Munch Fruit: Fruta Baku Baku
-  'Mutt-Mutt Fruit, Model: Dachshund': Fruta Inu Inu, modelo Dachshund
+  Munch-Munch Fruit: Fruta Devora Devora
+  'Mutt-Mutt Fruit, Model: Dachshund': Fruta Inu Inu, modelo Teckel
   Nemu Nemu no Mi: Fruta Nemu Nemu
   Nepa Nepa no Mi: Fruta Nepa Nepa
   Net-Net Fruit: Fruta Ami Ami
   Nibi Nibi no Mi: Fruta Nibi Nibi
   Nito Nito no Mi: Fruta Nito Nito
   Nori Nori no Mi (Non-Canon): Fruta Nori Nori (no canónica)
-  Op-Op Fruit: Fruta Ope Ope
+  Op-Op Fruit: Fruta Cirugía Cirugía
   Ott-Ott Fruit: Fruta Rako Rako
-  Ox-Ox Fruit: Fruta Ushi Ushi, modelo Bisonte
+  Ox-Ox Fruit: Fruta Toro Toro, modelo Bisonte
   'Ox-Ox Fruit, Model: Giraffe': Fruta Ushi Ushi, modelo Jirafa
   Pasa Pasa no Mi: Fruta Pasa Pasa
-  Paw-Paw Fruit: Fruta Nikyu Nikyu
+  Paw-Paw Fruit: Fruta Pata Pata
   Peke Peke no Mi: Fruta Peke Peke
   Pet-Pet Fruit: Fruta Peto Peto
   Pile-Pile Fruit: Fruta Gocha Gocha
@@ -416,15 +416,15 @@ devil_fruits:
   Push-Push Fruit: Fruta Oshi Oshi
   Return-Return Fruit: Fruta Modo Modo
   Reverse-Reverse Fruit: Fruta Riba Riba
-  Revive-Revive Fruit: Fruta Yomi Yomi
+  Revive-Revive Fruit: Fruta Revive Revive
   Ride-Ride Fruit: Fruta Nori Nori
   Ripe-Ripe Enticement Jutsu: Fruta Juku Juku
   Ripple-Ripple Fruit: Fruta Hira Hira
   Roll-Roll Fruit: Fruta Koro Koro
-  Rumble-Rumble Fruit: Fruta Goro Goro
+  Rumble-Rumble Fruit: Fruta Trueno Trueno
   Rust-Rust Fruit: Fruta Sabi Sabi
   'Sala-Sala Fruit, Model: Axolotl': Fruta Sara Sara, modelo Ajolote
-  Sand-Sand Fruit: Fruta Suna Suna
+  Sand-Sand Fruit: Fruta Arena Arena
   Scrolling Jutsu: Fruta Maki Maki
   Shadow-Shadow Fruit: Fruta Kage Kage
   Shroom-Shroom Fruit: Fruta Noko Noko
@@ -432,8 +432,8 @@ devil_fruits:
   Sick-Sick Fruit: Fruta Shiku Shiku
   Sickle-Sickle Fruit: Fruta Kama Kama
   Sing-Sing Fruit: Fruta Uta Uta
-  Slip-Slip Fruit: Fruta Sube Sube
-  Slow-Slow Fruit: Fruta Noro Noro
+  Slip-Slip Fruit: Fruta Suave Suave
+  Slow-Slow Fruit: Fruta Lento Lento
   Smelt-Smelt Fruit: Fruta Gutsu Gutsu
   Smoke-Smoke Fruit: Fruta Moku Moku
   'Snake-Snake Fruit, Model: Anaconda': Fruta Hebi Hebi, modelo Anaconda
@@ -443,10 +443,10 @@ devil_fruits:
   Snow-Snow Fruit: Fruta Yuki Yuki
   Soot-Soot Fruit: Fruta Susu Susu
   Soul-Soul Fruit: Fruta Soru Soru
-  'Spider-Spider Fruit, Model: Rosamygale Grauvogeli': Fruta Kumo Kumo, modelo Rosamygale Grauvogeli
+  'Spider-Spider Fruit, Model: Rosamygale Grauvogeli': Fruta Kumo Kumo, modelo Rosamygale grauvogeli
   Spike-Spike Fruit: Fruta Toge Toge
   Spin-Spin Fruit: Fruta Guru Guru
-  Spring-Spring Fruit: Fruta Bane Bane
+  Spring-Spring Fruit: Fruta Muelle Muelle
   'Squirrel-Squirrel Fruit, Model: Ice Squirrel Ratatoskr': Fruta Risu Risu, modelo Ratatoskr
   Stick-Stick Fruit: Fruta Beta Beta
   Stitch-Stitch Power: Fruta Nui Nui
@@ -457,7 +457,7 @@ devil_fruits:
   Swamp-Swamp Fruit: Fruta Numa Numa
   Swim-Swim Fruit: Fruta Sui Sui
   The Devil's Fruit: Fruta del Diablo
-  Thorn-Thorn Fruit: Fruta Iba Iba
+  Thorn-Thorn Fruit: Fruta Espina Espina
   Through-Through Fruit: Fruta Nuke Nuke
   Time-Time Ability: Fruta Toki Toki
   Ton-Ton Fruit: Fruta Ton Ton
@@ -470,7 +470,7 @@ devil_fruits:
   Venom-Venom Fruit: Fruta Doku Doku
   Warp-Warp Fruit: Fruta Wapu Wapu
   Wash-Wash Fruit: Fruta Woshu Woshu
-  Wax-Wax Fruit: Fruta Doru Doru
+  Wax-Wax Fruit: Fruta Cera Cera
   Wheel-Wheel Fruit: Fruta Shari Shari
   Whip-Whip Fruit: Fruta Muchi Muchi
   Whisper-Whisper Fruit: Fruta Hiso Hiso
