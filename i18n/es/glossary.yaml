@@ -977,7 +977,7 @@ fruit_meanings:
   Bird: Pájaro
   Bird, Albatross: Pájaro, albatros
   Bird, Nue: Pájaro, nue
-  Bird; Phoenix (Immortal Bird): Pájaro; fénix (ave inmortal)
+  Bird; Phoenix (Immortal Bird): Pájaro, fénix (ave inmortal)
   Biscuit: Galleta
   Bomb: Bomba
   Book: Libro
@@ -992,7 +992,7 @@ fruit_meanings:
   Candy: Caramelo
   Castle: Castillo
   Cat: Gato
-  Character: Carácter
+  Character: Personaje
   Chilly: Helado
   Chubby or plump: Rechoncho o regordete
   Clothing: Ropa
@@ -1009,19 +1009,19 @@ fruit_meanings:
   Dog: Perro
   Dog, Hound: Perro, sabueso
   Dog, Tanuki: Perro, tanuki
-  Dog; Large-Mouthed True/Pure God: Perro; verdadero dios de la gran boca
-  Dog; Monster raccoon dog: Perro; tanuki monstruoso
-  Dog; Nine-tailed fox: Perro; zorro de nueve colas
+  Dog; Large-Mouthed True/Pure God: Perro, verdadero dios de la gran boca
+  Dog; Monster raccoon dog: Perro, tanuki monstruoso
+  Dog; Nine-tailed fox: Perro, zorro de nueve colas
   Door: Puerta
   Dragon, Brachiosaurus: Dragón, braquiosaurio
   Dragon, Dinosaur: Dragón, dinosaurio
   Dragon, Kirin/Qilin: Dragón, kirin/qilin
   Dragon, Nidhöggr: Dragón, Nidhöggr
-  Dragon, Pteranodon: Dragón, pteranodon
+  Dragon, Pteranodon: Dragón, pteranodonte
   Egg: Huevo
   Elephant: Elefante
   Encouragement: Ánimo
-  Escape: Huida
+  Escape: Atravesar; escabullirse
   Fall in Love: Enamorarse
   Fish, Azure Dragon: Pez, dragón azul
   Flap; Flutter: Aleteo; revoloteo
@@ -1042,25 +1042,25 @@ fruit_meanings:
   Heat wave: Ola de calor
   Hobby: Afición
   Hollow: Hueco
-  Homing: Rastreo
+  Homing: Guiado automático hacia un objetivo
   Hormones: Hormonas
   Horse: Caballo
-  Horse; Pegasus: Caballo; pegaso
+  Horse; Pegasus: Caballo, Pegaso
   Hot: Caliente
   Huge: Enorme
   Human: Humano
   Human, Big Monk: Humano, gran monje
   Human, Great Buddha: Humano, Gran Buda
-  Human; Nika: Humano; Nika
+  Human; Nika: Humano, Nika
   Imitation: Imitación
-  Insect; Hornet: Insecto; avispón
-  Insect; Rhinoceros Beetle: Insecto; escarabajo rinoceronte
+  Insect; Hornet: Insecto, avispón
+  Insect; Rhinoceros Beetle: Insecto, escarabajo rinoceronte
   Island: Isla
   Jacket: Chaqueta
   Jangling: Tintineo
   Kilo from Kilogram: Kilo, de kilogramo
   Knead: Amasar
-  Lamp Chimney; Sound of smoke/steam: Chimenea de lámpara; sonido de humo o vapor
+  Lamp Chimney; Sound of smoke/steam: Tubo de vidrio de una lámpara; bocanada de humo o vapor
   Lucky: Suerte
   Magic: Magia
   Magma: Magma
@@ -1077,10 +1077,10 @@ fruit_meanings:
   More: Más
   Mushroom: Seta
   Net: Red
-  Nitro: Nitro
-  Operation: Operación
-  Paper: Papel
-  Paw: Zarpa
+  Nitro: Nitroglicerina
+  Operation: Operación quirúrgica
+  Paper: Crujido del papel
+  Paw: Almohadilla de la pata
   Peketan: Peketan
   Pet: Mascota
   Phantom: Fantasma
@@ -1089,15 +1089,15 @@ fruit_meanings:
   Pocket: Bolsillo
   Poison: Veneno
   Push: Empujar
-  Raise Up: Elevar
-  Resurrection: Resurrección
+  Raise Up: Criar; hacer crecer
+  Resurrection: Inframundo; resurrección
   Return: Regreso
   Reverse: Inversión
   Ride: Montar
   Rubber: Goma
   Rupture: Ruptura
   Rust: Óxido
-  Salamander: Salamandra
+  Salamander: Salamandra, ajolote
   Sand: Arena
   Scattered; in pieces: Disperso; en pedazos
   Scroll: Pergamino
@@ -1110,11 +1110,11 @@ fruit_meanings:
   Sick: Enfermo
   Sickle: Hoz
   Sleep: Sueño
-  Slowly; Sluggishly: Lentamente; perezosamente
+  Slowly; Sluggishly: Lentamente; con torpeza
   Smooth: Liso
-  Smooth Swim: Nado suave
+  Smooth Swim: Desplazarse con fluidez
   Snake: Serpiente
-  Snake; Eight-Headed Snake: Serpiente; serpiente de ocho cabezas
+  Snake; Eight-Headed Snake: Serpiente, serpiente de ocho cabezas
   Snow: Nieve
   Song: Canción
   Soot: Hollín
@@ -1122,11 +1122,11 @@ fruit_meanings:
   Sound: Sonido
   Sound of Chomping: Sonido de masticar
   Sound of Thunder: Sonido del trueno
-  Sound of a liquid with a syrupy consistency: Sonido de un líquido con consistencia de jarabe
-  Sound of billowing smoke: Sonido de humo que se arremolina
+  Sound of a liquid with a syrupy consistency: Líquido espeso que fluye
+  Sound of billowing smoke: Humo que se arremolina
   Sound of boiling: Sonido de ebullición
   Sound of cutting: Sonido de corte
-  Sound of fire burning: Sonido de fuego ardiendo
+  Sound of fire burning: Llamas que arden con fuerza
   Sound of heavy stomps: Sonido de pisadas fuertes
   Sound of knocking stones together to create a fire: Sonido de golpear piedras para hacer fuego
   Sound of licking: Sonido de lamer
@@ -1134,14 +1134,14 @@ fruit_meanings:
   Sound of rolling: Sonido de rodar
   Sound of rotating: Sonido de girar
   Sound of scissors: Sonido de tijeras
-  Sound of shaking: Sonido de temblor
+  Sound of shaking: Sacudidas; tambaleo
   Sparkle: Destello
-  Spider: Araña
+  Spider: Araña, Rosamygale grauvogeli
   Spike; Thorn: Púa; espina
   Spring: Muelle
-  Squeeze: Apretar
-  Squirrel, Ratatoskr: Ardilla, Ratatoskr
-  Squish: Aplastar
+  Squeeze: Exprimir; escurrir
+  Squirrel, Ratatoskr: Ardilla, Ratatoskr (ardilla de hielo)
+  Squish: Blando y deformable
   Sticky: Pegajoso
   Stone: Piedra
   Straw: Paja
@@ -1153,7 +1153,7 @@ fruit_meanings:
   Thorn: Espina
   Time: Tiempo
   Ton: Tonelada
-  Tuning: Afinación
+  Tuning: Afinación; ajuste
   Turtle: Tortuga
   Vision: Visión
   Warp: Teletransporte
