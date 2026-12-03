@@ -1523,7 +1523,7 @@ occupations:
   Archaeologist:
   - Arqueólogo
   - Arqueóloga
-  Arlong Pirates' pet: Mascota de los Piratas de Arlong
+  Arlong Pirates' pet: Mascota de la Banda Pirata de Arlong
   Arms Shop Proprietor:
   - Propietario de una armería
   - Propietaria de una armería
@@ -1542,8 +1542,8 @@ occupations:
   - Asesinas
   Assistant: Ayudante
   Assistant Fish-Man Karate Instructor:
-  - Instructor ayudante de kárate gyojin
-  - Instructora ayudante de kárate gyojin
+  - Instructor ayudante de kárate de los hombres pez
+  - Instructora ayudante de kárate de los hombres pez
   Assistant-Manager: Subgerente
   Attendant: Asistente
   Babysitter:
@@ -1637,12 +1637,14 @@ occupations:
   - Dueño de un burdel
   - Dueña de un burdel
   Bull Rental Salesman:
-  - Vendedor de alquiler de toros
-  - Vendedora de alquiler de toros
+  - Encargado del alquiler de toros
+  - Encargada del alquiler de toros
   Bus driver:
   - Conductor de autobús
   - Conductora de autobús
-  Butler: Mayordomo
+  Butler:
+  - Mayordomo
+  - Mayordoma
   CP0 Chief:
   - Jefe del CP0
   - Jefa del CP0
@@ -1683,17 +1685,17 @@ occupations:
   - Capitán de seguridad del Reino de Drum
   - Capitana de seguridad del Reino de Drum
   Captain of the Civilian Guard:
-  - Capitán de la Guardia Civil
-  - Capitana de la Guardia Civil
+  - Capitán de la guardia ciudadana
+  - Capitana de la guardia ciudadana
   Captain of the Fifth Ship of the Straw Hat Grand Fleet:
-  - Capitán del quinto barco de la Gran Flota de Sombrero de Paja
-  - Capitana del quinto barco de la Gran Flota de Sombrero de Paja
+  - Capitán del quinto barco de la Gran Banda del Sombrero de Paja
+  - Capitana del quinto barco de la Gran Banda del Sombrero de Paja
   Captain of the First Ship of the Straw Hat Grand Fleet:
-  - Capitán del primer barco de la Gran Flota de Sombrero de Paja
-  - Capitana del primer barco de la Gran Flota de Sombrero de Paja
+  - Capitán del primer barco de la Gran Banda del Sombrero de Paja
+  - Capitana del primer barco de la Gran Banda del Sombrero de Paja
   Captain of the Fourth Ship of the Straw Hat Grand Fleet:
-  - Capitán del cuarto barco de la Gran Flota de Sombrero de Paja
-  - Capitana del cuarto barco de la Gran Flota de Sombrero de Paja
+  - Capitán del cuarto barco de la Gran Banda del Sombrero de Paja
+  - Capitana del cuarto barco de la Gran Banda del Sombrero de Paja
   Captain of the Freedom Fighters:
   - Capitán de los Luchadores por la Libertad
   - Capitana de los Luchadores por la Libertad
@@ -1710,8 +1712,8 @@ occupations:
   - Capitán del Mimawarigumi
   - Capitana del Mimawarigumi
   Captain of the Musketeers:
-  - Capitán de los Mosqueteros
-  - Capitana de los Mosqueteros
+  - Capitán del Escuadrón de Mosqueteros de Inuarashi
+  - Capitana del Escuadrón de Mosqueteros de Inuarashi
   Captain of the Orochi Oniwabanshu:
   - Capitán de los Oniwabanshu de Orochi
   - Capitana de los Oniwabanshu de Orochi
@@ -1722,20 +1724,20 @@ occupations:
   - Capitán de la Unidad Científica
   - Capitana de la Unidad Científica
   Captain of the Second Ship of the Straw Hat Grand Fleet:
-  - Capitán del segundo barco de la Gran Flota de Sombrero de Paja
-  - Capitana del segundo barco de la Gran Flota de Sombrero de Paja
+  - Capitán del segundo barco de la Gran Banda del Sombrero de Paja
+  - Capitana del segundo barco de la Gran Banda del Sombrero de Paja
   Captain of the Seventh Ship of the Straw Hat Grand Fleet:
-  - Capitán del séptimo barco de la Gran Flota de Sombrero de Paja
-  - Capitana del séptimo barco de la Gran Flota de Sombrero de Paja
+  - Capitán del séptimo barco de la Gran Banda del Sombrero de Paja
+  - Capitana del séptimo barco de la Gran Banda del Sombrero de Paja
   Captain of the Sixth Ship of the Straw Hat Grand Fleet:
-  - Capitán del sexto barco de la Gran Flota de Sombrero de Paja
-  - Capitana del sexto barco de la Gran Flota de Sombrero de Paja
+  - Capitán del sexto barco de la Gran Banda del Sombrero de Paja
+  - Capitana del sexto barco de la Gran Banda del Sombrero de Paja
   Captain of the Super Spot-Billed Duck Troops:
-  - Capitán de las Tropas de Súper Patos Moteados
-  - Capitana de las Tropas de Súper Patos Moteados
+  - Capitán del Escuadrón de Superpatos
+  - Capitana del Escuadrón de Superpatos
   Captain of the Third Ship of the Straw Hat Grand Fleet:
-  - Capitán del tercer barco de la Gran Flota de Sombrero de Paja
-  - Capitana del tercer barco de la Gran Flota de Sombrero de Paja
+  - Capitán del tercer barco de la Gran Banda del Sombrero de Paja
+  - Capitana del tercer barco de la Gran Banda del Sombrero de Paja
   Captain of the Tontatta Pirates:
   - Capitán de los Piratas Tontatta
   - Capitana de los Piratas Tontatta
@@ -1746,8 +1748,8 @@ occupations:
   - Cuidador de Monkey D. Luffy, Portgas D. Ace y Sabo
   - Cuidadora de Monkey D. Luffy, Portgas D. Ace y Sabo
   Caretaker of Sheep's House:
-  - Cuidador de la Casa de Sheep
-  - Cuidadora de la Casa de Sheep
+  - Cuidador de la Casa de las Ovejas
+  - Cuidadora de la Casa de las Ovejas
   Caribou Pirates' steed: Montura de los Piratas de Caribou
   Carpenter:
   - Carpintero
@@ -1787,8 +1789,8 @@ occupations:
   - Suboficial jefe
   - Suboficial jefa
   Chief Warden:
-  - Alcaide jefe
-  - Alcaidesa jefa
+  - Alcaide
+  - Alcaidesa
   Chief of Shandia:
   - Jefe de los Shandia
   - Jefa de los Shandia
@@ -1826,8 +1828,8 @@ occupations:
   - Dueña de una tienda de ropa
   Co-Head of the World Government: Codirigente del Gobierno Mundial
   Coating Mechanic:
-  - Mecánico de recubrimiento
-  - Mecánica de recubrimiento
+  - Técnico en revestimiento de barcos
+  - Técnica en revestimiento de barcos
   Colonel:
   - Coronel
   - Coronela
@@ -1847,12 +1849,10 @@ occupations:
   Commander of Royal Guards: Comandante de la Guardia Real
   Commander of the Divine Soldiers: Comandante de los Soldados Divinos
   Commander of the Krieg Pirates' second unit: Comandante de la segunda unidad de los Piratas de Krieg
-  Commander of the Musketeers: Comandante de los Mosqueteros
+  Commander of the Musketeers: Comandante del Escuadrón de Mosqueteros de Inuarashi
   Commander of the Spider Mice: Comandante de los Ratones Araña
   Commander-in-Chief: Comandante en jefe
-  Commissioned Marine Officer:
-  - Oficial titulado de la Marina
-  - Oficial titulada de la Marina
+  Commissioned Marine Officer: Oficial de la Marina
   Commodore:
   - Comodoro
   - Comodora
@@ -1897,8 +1897,8 @@ occupations:
   - Profesora de baile
   De Facto Ruler of Kuri: Gobernante de facto de Kuri
   De Facto Ruler of Udon: Gobernante de facto de Udon
-  De-facto Leader of Fish-Man District: Líder de facto del Distrito Gyojin
-  Dealer: Traficante
+  De-facto Leader of Fish-Man District: Líder de facto del Distrito de los Hombres Pez
+  Dealer: Crupier
   Debt Collector:
   - Cobrador de deudas
   - Cobradora de deudas
