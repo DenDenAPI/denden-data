@@ -1913,8 +1913,8 @@ occupations:
   - Excavador
   - Excavadora
   Director of the Marine Bureau of Investigation:
-  - Director de la Oficina de Investigación de la Marina
-  - Directora de la Oficina de Investigación de la Marina
+  - Director de la Oficina de Investigación Criminal de la Marina
+  - Directora de la Oficina de Investigación Criminal de la Marina
   Dishwashers: Lavaplatos
   Dismantler:
   - Desguazador
@@ -1935,9 +1935,7 @@ occupations:
   Dyer:
   - Tintorero
   - Tintorera
-  East Army Captain of the Revolutionary Army:
-  - Capitán del Ejército del Este del Ejército Revolucionario
-  - Capitana del Ejército del Este del Ejército Revolucionario
+  East Army Captain of the Revolutionary Army: Comandante del Ejército del Este del Ejército Revolucionario
   East Army Commander of the Revolutionary Army: Comandante del Ejército del Este del Ejército Revolucionario
   East Army Deputy Commander: Subcomandante del Ejército del Este
   Elementary school students:
@@ -2009,10 +2007,10 @@ occupations:
   - Primer oficial de la Armada Happo
   - Primera oficial de la Armada Happo
   First Sky Priestess: Primera Sacerdotisa del Cielo
-  Fish-Man Jujutsu Martial Artist: Artista marcial de jiu-jitsu gyojin
+  Fish-Man Jujutsu Martial Artist: Practicante de jiu-jitsu de los hombres pez
   Fish-Man Karate Instructor:
-  - Instructor de kárate gyojin
-  - Instructora de kárate gyojin
+  - Instructor de kárate de los hombres pez
+  - Instructora de kárate de los hombres pez
   Fisherman:
   - Pescador
   - Pescadora
@@ -2040,7 +2038,7 @@ occupations:
   Fugitive:
   - Fugitivo
   - Fugitiva
-  G Army Commander of the Revolutionary Army: Comandante del Ejército G del Ejército Revolucionario
+  G Army Commander of the Revolutionary Army: Comandante del Ejército de Grand Line del Ejército Revolucionario
   Gan Fall's Pet: Mascota de Gan Fall
   Gangster: Gánster
   Gasparde's right hand man: Mano derecha de Gasparde
@@ -2120,8 +2118,8 @@ occupations:
   - Artillero
   - Artillera
   Gym Teacher:
-  - Profesor de gimnasia
-  - Profesora de gimnasia
+  - Profesor de educación física
+  - Profesora de educación física
   Hairstylist:
   - Peluquero
   - Peluquera
@@ -2144,8 +2142,8 @@ occupations:
   - Jefe de banquetes
   - Jefa de banquetes
   Head of G-5:
-  - Jefe de G-5
-  - Jefa de G-5
+  - Jefe de la base G-5
+  - Jefa de la base G-5
   Head of a bandit gang:
   - Jefe de una banda de bandidos
   - Jefa de una banda de bandidos
@@ -2181,8 +2179,8 @@ occupations:
   Hotel owner:
   - Dueño de un hotel
   - Dueña de un hotel
-  Housefather: Padre de familia
-  Housemother: Madre de familia
+  Housefather: Cuidador del orfanato
+  Housemother: Cuidadora del orfanato
   Housewife: Ama de casa
   Iceburg's pet: Mascota de Iceburg
   Idol: Ídolo
@@ -2240,7 +2238,7 @@ occupations:
   King of Esperia: Rey de Esperia
   King of Sorbet Kingdom: Rey del Reino de Sorbet
   King of the Ballywood Kingdom: Rey del Reino de Ballywood
-  King of the Evil Black Drum Kingdom: Rey del Malvado Reino de Black Drum
+  King of the Evil Black Drum Kingdom: Rey del Reino Malvado del Tambor Negro
   King of the Germa Kingdom: Rey del Reino de Germa
   King of the Goa Kingdom: Rey del Reino de Goa
   King of the Roshwan Kingdom: Rey del Reino de Roshwan
@@ -2252,10 +2250,10 @@ occupations:
   Kingsbird: Kingsbird
   Knight:
   - Caballero
-  - Dama caballero
+  - Caballera
   Knight of God:
   - Caballero de Dios
-  - Dama caballero de Dios
+  - Caballera de Dios
   Kuja warrior:
   - Guerrero kuja
   - Guerrera kuja
@@ -2321,8 +2319,8 @@ occupations:
   - Magistrada
   Maid: Sirvienta
   Major Inspector/Special Inspector:
-  - Inspector mayor e inspector especial
-  - Inspectora mayor e inspectora especial
+  - Inspector especial
+  - Inspectora especial
   Manager: Gerente
   Manservant: Criado
   Mansion Owner:
