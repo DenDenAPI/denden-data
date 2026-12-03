@@ -481,18 +481,18 @@ episode_kinds:
   regular: Normal
   special: Especial
 epithets:
-  '"Ball Fingers" Gerotini': Gerotini "Dedos de Bola"
-  '"Blood-Splatterer" Coribou': Coribou "Salpicasangre"
+  '"Ball Fingers" Gerotini': Gerotini "Dedos Esféricos"
+  '"Blood-Splatterer" Coribou': Coribou "Salpicado de Sangre"
   '"Calico" Yorki': Yorki "Calicó"
-  '"Catcher-Killing" Babe': Babe "Matareceptores"
+  '"Catcher-Killing" Babe': Babe "Matarreceptores"
   '"Crimson Lotus" Zabal': Zabal "Loto Carmesí"
   '"Crimson" Bolster': Bolster "Carmesí"
-  '"Cyborg" Franky': Franky "el Cyborg"
+  '"Cyborg" Franky': Franky "el Cíborg"
   '"Demon Bamboo" Vergo': Vergo "Bambú Demoníaco"
   '"Diamond" Jozu': Jozu "Diamante"
   '"Doctor" Sarbay': Sarbay "Doctor"
   '"Executioner" Roshio': Roshio "Verdugo"
-  '"Fire Fist" Ace': Ace "Puño de Fuego"
+  '"Fire Fist" Ace': Ace el Puño de Fuego
   '"Gentle" Tama': Tama "la Amable"
   '"Grudge" Kardia': Kardia "Rencor"
   '"Heavy Drinker" Vasco Shot': Vasco Shot "Gran Bebedor"
@@ -502,26 +502,26 @@ epithets:
   '"Jump Power Talk" Atsushi': Atsushi "Charla de Poder de Salto"
   '"Knight of the Sea" Jinbe': Jinbe "Caballero del Mar"
   '"Memorial Blade" Fugar': Fugar "Hoja Conmemorativa"
-  '"Mountain Beard" Jarul': Jarul "Barba de Montaña"
+  '"Mountain Beard" Jarul': Jarul "Barbamontaña"
   '"One-Two" Jango': Jango "Uno-Dos"
   '"Police-Killer" Riley Brothers': Hermanos Riley "Matapolicías"
   '"Rebar" Smooge': Smooge "Varilla de Acero"
   '"Rope-Tugging" Chappe': Chappe "Tirador de Cuerda"
   '"Rumors in the Wind" Taro': Taro "Rumores en el Viento"
-  '"Salvage King" Masira': Masira "Rey del Rescate"
+  '"Salvage King" Masira': Masira "Rey del Reflote"
   '"Shy" Shiro': Shiro "el Tímido"
-  '"Skull Birthmark" Koruri': Koruri "Marca de Calavera"
+  '"Skull Birthmark" Koruri': Koruri "Marca de Nacimiento con Forma de Calavera"
   '"Sonar King" Shoujou': Shoujou "Rey del Sonar"
   '"Spider" Sarutobi': Sarutobi "Araña"
   '"Three-Tongued" Demalo Black': Demalo Black "Tres Lenguas"
   '"Tin-Plate" Wapol': Wapol "Hojalata"
-  '"Town-Collapser" Drophy': Drophy "Derrumbapueblos"
+  '"Town-Collapser" Drophy': Drophy "Tumbadora de Ciudades"
   '"Trembling" Pururu': Pururu "Temblorosa"
   '"Two-Pistol" Pete': Pete "Dos Pistolas"
-  '"Waterfall Beard" Jorul': Jorul "Barba de Cascada"
+  '"Waterfall Beard" Jorul': Jorul "Barbacatarata"
   '"Winter Cuisine" Komakkov': Komakkov "Cocina de Invierno"
-  8-Man Power: Fuerza de 8 Hombres
-  Absalom of the Graveyard: Absalom del Cementerio
+  8-Man Power: Fuerza de Ocho Hombres
+  Absalom of the Graveyard: Absalom el del Cementerio
   Accursed Prince: Príncipe Maldito
   Aloof Red: Rojo Distante
   Anarchy Pirate: Pirata Anárquico
@@ -529,25 +529,25 @@ epithets:
   Annoying Baritone: Barítono Molesto
   Antlion: Hormiga León
   Arlong the Saw: Arlong la Sierra
-  Axe-Hand Morgan: Morgan Mano de Hacha
-  Bandit Nine: Bandido Nueve
+  Axe-Hand Morgan: Morgan el del Brazo de Hacha
+  Bandit Nine: Los Nueve Bandidos
   Baron Omatsuri: Barón Omatsuri
   Baron Tamago: Barón Tamago
-  Bartolomeo the Cannibal: Bartolomeo el Caníbal
+  Bartolomeo the Cannibal: Bartolomeo el Insolente
   Beast Breaker: Rompebestias
   Beast Cannon: Cañón Bestia
-  Beast Tamer: Domador de Bestias
+  Beast Tamer: Domador de Fieras
   Beautiful Bounty Hunter: Bello Cazarrecompensas
   Beautiful Girl: Chica Hermosa
   Bellamy the Hyena: Bellamy la Hiena
   Benevolent King of the Waves: Rey Benevolente de las Olas
   Bentham of the Wild: Bentham el Salvaje
   Berserker: Berserker
-  Bewitching Kunoichi: Kunoichi Hechicera
+  Bewitching Kunoichi: Kunoichi Hechizante
   Big Eater:
   - Gran Comilón
   - Gran Comilona
-  Big Giant Squid King: Gran Rey Calamar Gigante
+  Big Giant Squid King: Gran Rey de los Calamares Gigantes
   Big Knife Sarquiss: Sarquiss Gran Cuchillo
   Big Mom: Big Mom
   Big News: Grandes Noticias
@@ -556,7 +556,7 @@ epithets:
   Biscuit Knight: Caballero de las Galletas
   Black Arm Zephyr: Zephyr Brazo Negro
   Black Cage Hina: Hina la Jaula Negra
-  Black Leg: Pierna Negra
+  Black Leg: Pies Negros
   Blackbeard: Barbanegra
   Blood-Writing Omasa: Omasa Escritura de Sangre
   Blue-Winged Din: Din Alas Azules
@@ -576,14 +576,14 @@ epithets:
   Captain: Capitán
   Captain John: Capitán John
   Careless Tsurube: Tsurube el Descuidado
-  Cat Burglar: Gata Ladrona
+  Cat Burglar: Especialista en Robar a los Piratas
   Cavendish of the White Horse: Cavendish del Caballo Blanco
   Chaka the Jackal: Chaka el Chacal
   Champion: Campeón
   Chaser: Perseguidor
   Chesskippa the Hanger-on: Chesskippa el Parásito
   Child of the Revolution: Hijo de la Revolución
-  Chinjao the Drill: Chinjao el Taladro
+  Chinjao the Drill: Chinjao el del Taladro
   Colossal Battleship: Acorazado Colosal
   Commander Scarlet: Comandante Scarlet
   Continent-Puller: Arrastracontinentes
@@ -598,7 +598,7 @@ epithets:
   Crescent Moon Hunter:
   - Cazador de la Luna Creciente
   - Cazadora de la Luna Creciente
-  Crescent-Moon Gally: Gally Luna Creciente
+  Crescent-Moon Gally: Gally el de la Luna Creciente
   Cunning: Astuto
   Daddy the Father: Daddy el Padre
   Dance Dance: Dance Dance
@@ -607,17 +607,17 @@ epithets:
   Deadly Bullet of Dressrosa: Bala Mortal de Dressrosa
   Death God: Dios de la Muerte
   Deathless: Inmortal
-  Deep-Sea Currents: Corrientes de las Profundidades
-  Demon Heir: Heredero Demonio
+  Deep-Sea Currents: Corriente Profunda del Océano
+  Demon Heir: Heredero del Demonio
   Demon King of Songs: Rey Demonio de las Canciones
   Demon Lady: Dama Demonio
   Demon Sheriff: Sheriff Demonio
   Dengeki Blue: Dengeki Blue
   Desert King: Rey del Desierto
-  Destruction Cannon: Cañón de Destrucción
+  Destruction Cannon: Cañón Destructivo
   Determined Doni: Doni el Decidido
   Devil: Demonio
-  Devil Child: Niña Demonio
+  Devil Child: Hija del Demonio
   Devil Marin the Witch: Marin la Bruja Demonio
   Dice: Dados
   Diva Ann: Diva Ann
@@ -639,14 +639,14 @@ epithets:
   Emperor of the Fashion World: Emperador del Mundo de la Moda
   Endless Knives: Cuchillos Infinitos
   Eric the Whirlwind: Eric el Torbellino
-  Evening Shower: Chaparrón Vespertino
+  Evening Shower: Lluvia Vespertina
   Evil Spirit: Espíritu Maligno
   Extremely Heinous: Extremadamente Atroz
   Father-Killing Princess: Princesa Parricida
   Fen Bock of the Gourd: Fen Bock de la Calabaza
   Fickle: Voluble
   Fiery Carmen: Carmen la Ardiente
-  Fish-Man Karate User Dandy: Dandy Usuario de Kárate Gyojin
+  Fish-Man Karate User Dandy: Dandy el Karateca de los Hombres Pez
   Flag-Bearer of Freedom:
   - Abanderado de la Libertad
   - Abanderada de la Libertad
@@ -659,7 +659,7 @@ epithets:
   Full Power Shishilian: Shishilian a Plena Potencia
   Furious Medicine: Medicina Furiosa
   Gad the Whirling Tide: Gad la Marea Giratoria
-  Gang: Banda
+  Gang: Gánster
   Garp the Fist: Garp el Puño
   Garride of the Rose: Garride de la Rosa
   Garuda: Garuda
@@ -668,7 +668,7 @@ epithets:
   Gem of the Border: Joya de la Frontera
   General Gasparde: General Gasparde
   General Hotdog: General Hotdog
-  Genius Surgeon: Cirujano Genio
+  Genius Surgeon: Cirujano Genial
   Genius Tactician: Estratega Genial
   Gentlemanly Jackie: Jackie el Caballeroso
   Ghost Princess: Princesa Fantasma
@@ -700,7 +700,7 @@ epithets:
   Handsome: Guapo
   Harbinger: Heraldo
   Harry of a Thousand Needles: Harry de las Mil Agujas
-  Hawk Eyes Mihawk: Mihawk Ojos de Halcón
+  Hawk Eyes Mihawk: Mihawk Ojo de Halcón
   Heaby the Poison Snake: Heaby la Serpiente Venenosa
   Heavenly Yaksha: Yaksha Celestial
   Hei the Flash Flood: Hei la Riada
@@ -708,20 +708,20 @@ epithets:
   Helsing of the Wooden Sword: Helsing de la Espada de Madera
   Hera the Thundercloud: Hera la Nube de Tormenta
   Hero: Héroe
-  Hero of Slaves: Héroe de los Esclavos
+  Hero of Slaves: Héroe de la Liberación de los Esclavos
   Hero of the Marines: Héroe de la Marina
-  Hippie the Skull Curry: Hippie el Curry de Calavera
+  Hippie the Skull Curry: Hippie Calavera de Curry
   Holy Mother: Santa Madre
   Horse of Fortune: Caballo de la Fortuna
   Hot Air Wilder: Wilder Aire Caliente
   Hotdog the Mad Dog: Hotdog el Perro Rabioso
-  Humming Brook: Brook el Tarareador
+  Humming Brook: Brook el Canturreador
   Hundredth Dan Hack: Hack Centésimo Dan
   Hyena Three: Hiena Tres
   Hyougoro of the Flower: Hyogoro de la Flor
   Ice Witch: Bruja de Hielo
   Idiot Lord: Señor Idiota
-  Igniting Linaria: Linaria la Incendiaria
+  Igniting Linaria: Linaria la Inflamable
   Illusionist: Ilusionista
   Incarnation of Love: Encarnación del Amor
   Indoor Mihar: Mihar la Casera
