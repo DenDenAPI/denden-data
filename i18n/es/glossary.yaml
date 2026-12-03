@@ -2766,14 +2766,14 @@ occupations:
   - Revolucionario
   - Revolucionaria
   Revolutionary Army Intelligence Controller:
-  - Controlador de inteligencia del Ejército Revolucionario
-  - Controladora de inteligencia del Ejército Revolucionario
+  - Encargado de inteligencia del Ejército Revolucionario
+  - Encargada de inteligencia del Ejército Revolucionario
   Revolutionary Army Officer: Oficial del Ejército Revolucionario
   Revolutionary Army member: Miembro del Ejército Revolucionario
   Revolutionist commander:
   - Comandante revolucionario
   - Comandante revolucionaria
-  Riku Royal Army: Ejército Real de Riku
+  Riku Royal Army: Miembro del Ejército Real de Riku
   Riku Royal Army Captain:
   - Capitán del Ejército Real de Riku
   - Capitana del Ejército Real de Riku
@@ -2805,12 +2805,12 @@ occupations:
   - Capitán de rescate naval
   - Capitana de rescate naval
   Samurai: Samurái
-  Sand-Sand Clan Vice-Leader: Vicelíder del Clan Suna Suna
-  Sand-Sand Clan leader: Líder del Clan Suna Suna
+  Sand-Sand Clan Vice-Leader: Segunda al mando de la Banda Arena Arena
+  Sand-Sand Clan leader: Líder de la Banda Arena Arena
   Saul's Assistant: Ayudante de Saul
   Scheduler:
-  - Planificador
-  - Planificadora
+  - Encargado del horario
+  - Encargada del horario
   Scholar:
   - Erudito
   - Erudita
@@ -2832,7 +2832,7 @@ occupations:
   Sea King: Rey del Mar
   Sea Urchin Armor Spine Squad Commander: Comandante del Escuadrón Espina Armadura de Erizo
   Sea monster: Monstruo marino
-  Seaman Recruit: Recluta de marinería
+  Seaman Recruit: Recluta de la Marina
   Second-in-command of the Neo Marines:
   - Segundo al mando de los Neo Marines
   - Segunda al mando de los Neo Marines
@@ -2841,8 +2841,8 @@ occupations:
   - Secretaria
   Security Guard: Guardia de seguridad
   Senior Captain of the Grand Fleet:
-  - Capitán superior de la Gran Flota
-  - Capitana superior de la Gran Flota
+  - Capitán principal de la Gran Banda del Sombrero de Paja
+  - Capitana principal de la Gran Banda del Sombrero de Paja
   Senior Officer: Oficial superior
   Sergeant: Sargento
   Servant:
@@ -2889,8 +2889,8 @@ occupations:
   - Zapatero
   - Zapatera
   Shoeshiner: Limpiabotas
-  Shogun: Shogun
-  Shogun of Wano Country: Shogun del País de Wano
+  Shogun: Sogún
+  Shogun of Wano Country: Sogún del País de Wano
   Shopkeeper:
   - Tendero
   - Tendera
@@ -2917,8 +2917,8 @@ occupations:
   - Cocinera de soba
   Soccer Player: Futbolista
   Soldier: Soldado
-  Soldier Zombie: Zombi Soldado
-  Soldier Zombies: Zombis Soldado
+  Soldier Zombie: Zombi soldado
+  Soldier Zombies: Zombis soldado
   Soldiers: Soldados
   Songstress: Cantante
   Sorcerer:
@@ -2939,7 +2939,7 @@ occupations:
   Special Operations Adviser:
   - Asesor de Operaciones Especiales
   - Asesora de Operaciones Especiales
-  Special Zombie: Zombi Especial
+  Special Zombie: Zombi especial
   Speedboat captain:
   - Capitán de lancha rápida
   - Capitana de lancha rápida
@@ -2983,7 +2983,7 @@ occupations:
   Sunday stationmaster of the Shift Station:
   - Jefe de estación dominical de la Estación Shift
   - Jefa de estación dominical de la Estación Shift
-  Super Big Great Fleet Admiral: Súper Gran Almirante de la Gran Flota
+  Super Big Great Fleet Admiral: Super gran almirante de la Gran Flota
   Supreme Commander of Germa 66:
   - Comandante supremo de Germa 66
   - Comandante suprema de Germa 66
@@ -2997,7 +2997,7 @@ occupations:
   - Jefe de los Zombis Sorpresa
   - Jefa de los Zombis Sorpresa
   Surprise Zombies Commander: Comandante de los Zombis Sorpresa
-  Sweet Commander: Comandante Dulce
+  Sweet Commander: General dulce
   Swordsman:
   - Espadachín
   - Espadachina
@@ -3015,7 +3015,7 @@ occupations:
   Tea House Owner:
   - Dueño de una casa de té
   - Dueña de una casa de té
-  Tea House Poster Girl: Chica imagen de la casa de té
+  Tea House Poster Girl: Camarera emblemática de la casa de té
   Tea Merchant: Comerciante de té
   Teacher:
   - Profesor
@@ -3039,7 +3039,9 @@ occupations:
   Torturer:
   - Torturador
   - Torturadora
-  Trainee Swordsman: Aprendiz de espadachín
+  Trainee Swordsman:
+  - Aprendiz de espadachín
+  - Aprendiz de espadachina
   Transportation: Transporte
   Traveler:
   - Viajero
@@ -3129,7 +3131,7 @@ occupations:
   - Presidente del Periódico de Economía Mundial
   - Presidenta del Periódico de Economía Mundial
   World Noble: Noble Mundial
-  World-Famous Rock Star: Estrella de rock mundial
+  World-Famous Rock Star: Estrella del rock de fama mundial
   Wrestler:
   - Luchador
   - Luchadora
@@ -3158,8 +3160,8 @@ occupations:
   - Falso adivino
   - Falsa adivina
   'guardian of the Ryu Ryu no Mi, Model: Nidhöggr':
-  - Guardián de la Ryu Ryu no Mi, modelo Nidhöggr
-  - Guardiana de la Ryu Ryu no Mi, modelo Nidhöggr
+  - Guardián de la Fruta Ryu Ryu, modelo Nidhöggr
+  - Guardiana de la Fruta Ryu Ryu, modelo Nidhöggr
   pet: Mascota
 organization_statuses:
   active: Activa
