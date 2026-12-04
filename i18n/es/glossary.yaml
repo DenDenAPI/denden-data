@@ -67,7 +67,7 @@ arcs:
   Impel Down Arc: Arco de Impel Down
   Jango's Dance Paradise: El paraíso del baile de Jango
   Jaya Arc: Arco de Jaya
-  Levely Arc: Arco del Levely
+  Levely Arc: Arco del Congreso Mundial
   Little East Blue Arc: Arco del Pequeño East Blue
   Little Garden Arc: Arco de Little Garden
   Loguetown Arc: Arco de Loguetown
@@ -135,7 +135,7 @@ crews:
   Barto Club: Barto Club
   Bayan Pirates: Piratas de Bayan
   Beardless Pirates: Piratas Barbilampiños
-  Beasts Pirates: Piratas Bestia
+  Beasts Pirates: Banda Pirata de las Cien Bestias
   Beautiful Pirates: Piratas Bellos
   Bellamy Pirates: Piratas de Bellamy
   Big Helmet Pirates: Piratas del Gran Yelmo
@@ -179,7 +179,7 @@ crews:
   Gasparde Pirates: Piratas de Gasparde
   Gecko Pirates: Piratas de Gecko
   Germ Pirates: Piratas Germen
-  Giant Warrior Pirates: Piratas Guerreros Gigantes
+  Giant Warrior Pirates: Banda Pirata de los Gigantes
   Golden Lion Pirates: Piratas del León Dorado
   Gyro Pirates: Piratas de Gyro
   Hailey Pirates: Piratas de Hailey
@@ -241,7 +241,7 @@ crews:
   Simon Pirates: Piratas de Simon
   Social Club: Club Social
   Space Pirates: Piratas Espaciales
-  Spade Pirates: Piratas de Picas
+  Spade Pirates: Spade Pirates
   Spicy Spice Pirates: Piratas Especia Picante
   Straw Hat Grand Fleet: Gran Banda del Sombrero de Paja
   Straw Hat Pirates: Banda del Sombrero de Paja
@@ -1229,7 +1229,7 @@ locations:
   Doerena Kingdom: Reino de Doerena
   Door Hoverka Colosseum: Coliseo Door Hoverka
   Drum Castle: Castillo de Drum
-  Drum Island: Isla de Drum
+  Drum Island: Isla de Tambor
   Drum Rockies: Montañas Rocosas de Drum
   Eight Nine Island: Isla Eight Nine
   Eigis Kingdom: Reino de Eigis
@@ -1844,7 +1844,7 @@ occupations:
   Combatant: Combatiente
   Commander: Comandante
   Commander of G-5 Unit 01: Comandante de la Unidad 01 de G-5
-  Commander of Knights of God: Comandante de los Caballeros de Dios
+  Commander of Knights of God: Comandante de la Caballería Divina
   Commander of Parties: Comandante de Fiestas
   Commander of Royal Guards: Comandante de la Guardia Real
   Commander of the Divine Soldiers: Comandante de los Soldados Divinos
@@ -2988,8 +2988,8 @@ occupations:
   - Comandante supremo de Germa 66
   - Comandante suprema de Germa 66
   Supreme Commander of Knights of God:
-  - Comandante supremo de los Caballeros de Dios
-  - Comandante suprema de los Caballeros de Dios
+  - Comandante supremo de la Caballería Divina
+  - Comandante suprema de la Caballería Divina
   Supreme Commander of the Revolutionary Army:
   - Comandante supremo del Ejército Revolucionario
   - Comandante suprema del Ejército Revolucionario
@@ -3208,7 +3208,7 @@ organizations:
   Ikidaore Family: Familia Ikidaore
   International Philanthropy Federation: Federación Filantrópica Internacional
   Inuarashi Musketeer Squad: Escuadrón de Mosqueteros de Inuarashi
-  Knights of God: Caballeros de Dios
+  Knights of God: Caballería Divina
   Kouzuki Family: Familia Kozuki
   Kurokoma Family: Familia Kurokoma
   Kurozumi Family: Familia Kurozumi
